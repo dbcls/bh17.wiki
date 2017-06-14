@@ -1,0 +1,52 @@
+== Long talk candidates ==
+
+* Toshiaki Katayama
+ * Introduction to the 10th NBDC/DBCLS BioHackathon
+* Evan Bolton
+ * Advances in PubChem data linking: towards knowledge discovery
+* Michel Dumontier   
+ * Advancing Biomedical Knowledge Reuse with FAIR
+* Jerven Bolleman   
+ * UniProt: a decade on the semantic web, challenges and successes 
+* Tudor Groza 
+ * Clinical Deep Phenotyping and its applications
+* Mark Wilkinson   
+ * Hacking Data Interoperability - FAIR outcomes from BioHack 2015 & 2016.
+* Erick Antezana   
+ * Agrisemantics: harnessing the Semantic Web technologies for the benefit of Agriculture, Food and Nutrition
+* Thomas Liener      
+ * Updates from the EBI RDF platform
+* Sebastian Burgstaller-Muehlbacher   
+ * Citation Graph Visualization, or how to tackle the publication avalanche (with Wikidata)
+* Núria Queralt-Rosinach   
+ * Discovery over a NGLY1 deficiency knowledge graph
+* Pier Luigi Buttigieg
+ * Linking ecological ontologies to the Sustainable Development Agenda for 2030
+* Sarala Wimalaratne      
+ * Identifiers.org
+* Erik Garrison      
+ * Enabling practical pan-genomics with the variation graph toolkit
+* Robert Hoehndorf      
+ * Learning from linked data, ontologies, and text
+* Pjotr Prins         
+ * Making GeneNetwork FAIR and creating a Journal of Open Data
+
+== Lightning talk candidates ==
+
+* Juan Banda
+ * A SmartAPI for Spontaneous Reporting Systems
+* Raoul Jean Pierre Bonnal
+ * Single Cell and Linked Data
+* Claus Weiland 
+ * Deep Learning to mobilize trait data from multimodal data sources (preliminary title)
+* Atsuko Yamaguchi
+ * TBD
+* Hirokazu Chiba
+ * TBD
+* Tazro Ohta
+ *  Standardize experimental protocol description for reproducible science
+* Bono Hidemasa
+ * Facilitating the use of public high-throughput sequencing data for omics research
+* Kawashima Shuichi
+ * TBD
+
