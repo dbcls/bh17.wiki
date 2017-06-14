@@ -1,4 +1,4 @@
-== Long talk candidates ==
+## Long talk candidates
 
 * Toshiaki Katayama
  * Introduction to the 10th NBDC/DBCLS BioHackathon
@@ -31,7 +31,7 @@
 * Pjotr Prins         
  * Making GeneNetwork FAIR and creating a Journal of Open Data
 
-== Lightning talk candidates ==
+## Lightning talk candidates
 
 * Juan Banda
  * A SmartAPI for Spontaneous Reporting Systems
