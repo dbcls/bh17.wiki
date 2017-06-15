@@ -30,6 +30,8 @@
   * Learning from linked data, ontologies, and text
 * Pjotr Prins         
   * Making GeneNetwork FAIR and creating a Journal of Open Data
+* Konrad Karczewski
+  * The ExAC Browser: Displaying reference data information from over 60,000 exomes
 
 ## Lightning talk candidates
 
