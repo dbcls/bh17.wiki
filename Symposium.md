@@ -32,6 +32,8 @@
   * Making GeneNetwork FAIR and creating a Journal of Open Data
 * Konrad Karczewski
   * The ExAC Browser: Displaying reference data information from over 60,000 exomes
+* Adam Novak
+  * The Human Genome Variation Map
 
 ## Lightning talk candidates
 
