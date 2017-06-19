@@ -57,6 +57,8 @@
   * Umaka Suite
 * Toyofumi Fujiwara
   * PubCases
+* Tiffany Callahan
+  * Leveraging Biomedical LOD Resources to Annotate the Function of Uncharacterized Disease-Associated Genes
 * Leyla Garcia
   * Bioschemas
 * Tarcisio Mendes de Farias
