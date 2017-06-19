@@ -53,6 +53,10 @@
   * Facilitating the use of public high-throughput sequencing data for omics research
 * Kawashima Shuichi
   * TBD
+* Yasunori Yamamoto
+  * Umaka Suite
+* Toyofumi Fujiwara
+  * PubCases
 * Leyla Garcia
   * Bioschemas
 * Tarcisio Mendes de Farias
