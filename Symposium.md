@@ -43,16 +43,10 @@
   * Single Cell and Linked Data
 * Claus Weiland 
   * Deep Learning to mobilize trait data from multimodal data sources (preliminary title)
-* Atsuko Yamaguchi
-  * TBD
-* Hirokazu Chiba
-  * TBD
 * Tazro Ohta
   *  Standardize experimental protocol description for reproducible science
 * Bono Hidemasa
   * Facilitating the use of public high-throughput sequencing data for omics research
-* Kawashima Shuichi
-  * TBD
 * Yasunori Yamamoto
   * Umaka Suite
 * Toyofumi Fujiwara
@@ -63,4 +57,10 @@
   * Bioschemas
 * Tarcisio Mendes de Farias
   * The OMA ontology: an extension of the Orthology Ontology
+* Atsuko Yamaguchi
+  * TBD
+* Hirokazu Chiba
+  * TBD
+* Kawashima Shuichi
+  * TBD
 
