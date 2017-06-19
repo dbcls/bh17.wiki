@@ -53,4 +53,8 @@
   * Facilitating the use of public high-throughput sequencing data for omics research
 * Kawashima Shuichi
   * TBD
+* Leyla Garcia
+  * Bioschemas
+* Tarcisio Mendes de Farias
+  * The OMA ontology: an extension of the Orthology Ontology
 
