@@ -22,8 +22,6 @@
   * Discovery over a NGLY1 deficiency knowledge graph
 * Pier Luigi Buttigieg
   * Linking ecological ontologies to the Sustainable Development Agenda for 2030
-* Sarala Wimalaratne      
-  * Identifiers.org
 * Erik Garrison      
   * Enabling practical pan-genomics with the variation graph toolkit
 * Robert Hoehndorf      
