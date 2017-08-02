@@ -12,6 +12,7 @@
   * Clinical Deep Phenotyping and its applications
 * Mark Wilkinson   
   * Hacking Data Interoperability - FAIR outcomes from BioHack 2015 & 2016.
+  * Are we there yet?
 * Erick Antezana   
   * Agrisemantics: harnessing the Semantic Web technologies for the benefit of Agriculture, Food and Nutrition
 * Thomas Liener      
@@ -32,6 +33,16 @@
   * The ExAC Browser: Displaying reference data information from over 60,000 exomes
 * Adam Novak
   * The Human Genome Variation Map
+* Kiyoko F. Aoki-Kinoshita
+  * Integrating Glycoinformatics with Public Web Resources
+* Hiroshi Mori
+  * Integrating Glycoinformatics with Public Web Resources
+* Julien Mariethoz
+  * Glycomics@ExPASy
+* Atsushi Shimizu
+  * Tohoku Medical Megabank Project: Large-Scale Genome Cohort Study
+* Toshiyuki Yokoyama
+  * A Graph Genome Browser
 
 ## Lightning talk candidates
 
@@ -41,14 +52,6 @@
   * Single Cell and Linked Data
 * Claus Weiland 
   * Deep Learning to mobilize trait data from multimodal data sources (preliminary title)
-* Tazro Ohta
-  *  Standardize experimental protocol description for reproducible science
-* Bono Hidemasa
-  * Facilitating the use of public high-throughput sequencing data for omics research
-* Yasunori Yamamoto
-  * Umaka Suite
-* Toyofumi Fujiwara
-  * PubCases
 * Tiffany Callahan
   * Leveraging Biomedical LOD Resources to Annotate the Function of Uncharacterized Disease-Associated Genes
 * Leyla Garcia
@@ -57,10 +60,27 @@
   * The OMA ontology: an extension of the Orthology Ontology
 * David Steinberg
   * Databases for RNA Expression Analysis
+* Orion Buske
+  * Structured data for patient matchmaking
+* Ryota Yamanaka
+  * Linked ICGC - Cancer Genome RDF Data and its Usage
+* Naohisa Goto
+  * BioRuby
+
+## 10 years of DBCLS
+
+* Tazro Ohta
+  *  Standardize experimental protocol description for reproducible science
+* Bono Hidemasa
+  * Facilitating the use of public high-throughput sequencing data for omics research
+* Yasunori Yamamoto
+  * Umaka Suite
+* Toyofumi Fujiwara
+  * PubCases
 * Atsuko Yamaguchi
-  * TBD
+  * LOD Surfer
 * Hirokazu Chiba
-  * TBD
+  * SPANG: a SPARQL client for generating and reusing queries
 * Kawashima Shuichi
   * TBD
 
