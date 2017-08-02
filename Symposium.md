@@ -78,7 +78,7 @@
 * Toyofumi Fujiwara
   * PubCases
 * Atsuko Yamaguchi
-  * LOD Surfer
+  * LOD Surfer: a search tool based on class-class relationships on LOD
 * Hirokazu Chiba
   * SPANG: a SPARQL client for generating and reusing queries
 * Kawashima Shuichi
