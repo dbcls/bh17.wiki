@@ -36,11 +36,9 @@
 * Kiyoko F. Aoki-Kinoshita
   * Integrating Glycoinformatics with Public Web Resources
 * Hiroshi Mori
-  * Integrating Glycoinformatics with Public Web Resources
+  * MicrobeDB.jp: integrating microbial genome and metagenome data using semantic web technology
 * Julien Mariethoz
   * Glycomics@ExPASy
-* Hiroshi Mori
-  * MicrobeDB.jp: integrating microbial genome and metagenome data using semantic web technology
 * Atsushi Shimizu
   * Tohoku Medical Megabank Project: Large-Scale Genome Cohort Study
 * Toshiyuki Yokoyama
