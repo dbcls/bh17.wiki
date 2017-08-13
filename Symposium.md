@@ -84,7 +84,7 @@
 * Yasunori Yamamoto
   * Umaka Suite
 * Toyofumi Fujiwara
-  * PubCases
+  * PubCases: a diagnosis assistant tool for rare diseases using published case reports
 * Atsuko Yamaguchi
   * LOD Surfer: a search tool based on class-class relationships on LOD
 * Hirokazu Chiba
