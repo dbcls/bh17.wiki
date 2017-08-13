@@ -85,6 +85,8 @@
   * LOD Surfer: a search tool based on class-class relationships on LOD
 * Hirokazu Chiba
   * SPANG: a SPARQL client for generating and reusing queries
+* Jin-Dong Kim
+  * Linking Literature Resources with Data
 * Kawashima Shuichi
   * TBD
 
