@@ -43,6 +43,8 @@
   * Tohoku Medical Megabank Project: Large-Scale Genome Cohort Study
 * Toshiyuki Yokoyama
   * A Graph Genome Browser
+* Bill Baumgartner
+  * Integrating text-mined assertions into the Knowledge Base of Biology
 
 ## Lightning talk candidates
 
@@ -66,6 +68,8 @@
   * Linked ICGC - Cancer Genome RDF Data and its Usage
 * Naohisa Goto
   * BioRuby
+* Alexander Garcia
+  * Linked experimental protocols
 
 ## 10 years of DBCLS
 
