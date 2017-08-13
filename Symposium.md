@@ -43,6 +43,8 @@
   * Tohoku Medical Megabank Project: Large-Scale Genome Cohort Study
 * Toshiyuki Yokoyama
   * A Graph Genome Browser
+* Hiroyuki Mishima
+  * Building and Application of AMED's Genomic Variation Database
 * Bill Baumgartner
   * Integrating text-mined assertions into the Knowledge Base of Biology
 
