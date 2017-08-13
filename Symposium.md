@@ -68,6 +68,8 @@
   * Linked ICGC - Cancer Genome RDF Data and its Usage
 * Naohisa Goto
   * BioRuby
+* Soichi Ogishima
+  * Integration of Genomic and Clinical Data in the Tohoku Medical Megabank project
 * Alexander Garcia
   * Linked experimental protocols
 
