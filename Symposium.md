@@ -76,8 +76,6 @@
   * Integration of Genomic and Clinical Data in the Tohoku Medical Megabank project
 * Alexander Garcia
   * Linked experimental protocols
-* Rutger Vos
-  * TBD
 
 ## 10 years of DBCLS
 
