@@ -47,6 +47,8 @@
   * Building and Application of AMED's Genomic Variation Database
 * Bill Baumgartner
   * Integrating text-mined assertions into the Knowledge Base of Biology
+* Chunlei Wu
+  * BioThings API: building a biological API ecosystem
 
 ## Lightning talk candidates
 
@@ -74,6 +76,8 @@
   * Integration of Genomic and Clinical Data in the Tohoku Medical Megabank project
 * Alexander Garcia
   * Linked experimental protocols
+* Rutger Vos
+  * TBD
 
 ## 10 years of DBCLS
 
