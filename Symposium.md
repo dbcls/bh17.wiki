@@ -76,6 +76,8 @@
   * Integration of Genomic and Clinical Data in the Tohoku Medical Megabank project
 * Alexander Garcia
   * Linked experimental protocols
+* Hajime Suzuki
+  * minialign: fast and accurate alignment tool for PacBio and Nanopore long reads
 
 ## 10 years of DBCLS
 
