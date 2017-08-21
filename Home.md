@@ -1,6 +1,12 @@
 Welcome to the BioHackathon 2017, let's celebrate BH's 10th anniversary!
 
-### Checkpoint
+## Projects
+
+- Create your project page on this wiki and put a link here
+
+## Logistics
+
+### Check point
 
 - The bus from Morioka Station departs AM 11:30 from the Morioka Station West Gate Bus Terminal
 
