@@ -1,26 +1,47 @@
-Welcome to the BioHackathon 2017 Wiki, happy 10th anniversary!
+Welcome to the BioHackathon 2017, let's celebrate BH's 10th anniversary!
 
 ### Checkpoint
 
-- Monday Bus from Morioka Station to the Hackathon Venue departs PM XX:XX. The last Shinkansen to get the bus departs PM XX:XX from Tokyo Station.
+- The bus from Morioka Station departs AM 11:30 from the Morioka Station West Gate Bus Terminal
+
+### Location
+
+- Symposium venue: https://www.jst.go.jp/EN/location/index.html#Tokyo
+- Reception: http://www.tokyogp.com/english/index.html
+- Hackathon venue: http://www.japanican.com/en/hotel/detail/2327001/
 
 ### Schedule
 
+- Fri, 8 Sep
+  - Arrival
+  - Feel free to organize group dinner in Tokyo, use bh17.slack.com !
+  - Invited participants stay at Tokyo Green Palace
 - Sat, 9 Sep
-  - Symposium in Tokyo
+  - Symposium Day 1 @ JST Science Plaza
+    - 8:30am at the hotel lobby
+    - Registration opens 9am
+  - Reception party @ Tokyo Green Palace
+    - 6pm-
 - Sun, 10 Sep
-  - Symposium in Tokyo
+  - Symposium Day 2 @ JST Science Plaza
+  - Tokyo deep night :)
 - Mon, 11 Sep
-  - Move to Morioka, Iwate
-  - Hackathon in Morioka
+  - Move to Tokyo Station
+  - 9am: Shinkansen superexpress to Morioka Station
+  - 11:30am: Bus to [Koiwai Farm](https://www.tripadvisor.com/Attraction_Review-g1120422-d1424335-Reviews-Koiwai_Farm-Shizukuishi_cho_Iwate_gun_Iwate_Prefecture_Tohoku.html)
+  - Bus to the hackathon venue
+  - Hackathon starts
 - Tue, 12 Sep
-  - Hackathon in Morioka
+  - Hack day 2
 - Wed, 13 Sep
-  - Hackathon in Morioka
+  - Hack day 3
+  - Banquet
 - Thu, 14 Sep
-  - Hackathon in Morioka
+  - Hack day 4
 - Fri, 15 Sep
-  - Hackathon in Morioka
+  - Hack day 5
 - Sat, 16 Sep
-  - Writathon in Morioka
-  - Back to Tokyo
+  - Writathon
+  - Bus to Morioka station
+  - Shinkansen express to Tokyo
+
