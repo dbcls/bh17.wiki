@@ -12,36 +12,53 @@ Welcome to the BioHackathon 2017, let's celebrate BH's 10th anniversary!
 
 ### Schedule
 
-- Fri, 8 Sep
-  - Arrival
-  - Feel free to organize group dinner in Tokyo, use bh17.slack.com !
-  - Invited participants stay at Tokyo Green Palace
-- Sat, 9 Sep
-  - Symposium Day 1 @ JST Science Plaza
-    - 8:30am at the hotel lobby
-    - Registration opens 9am
-  - Reception party @ Tokyo Green Palace
-    - 6pm-
-- Sun, 10 Sep
-  - Symposium Day 2 @ JST Science Plaza
-  - Tokyo deep night :)
-- Mon, 11 Sep
-  - Move to Tokyo Station
-  - 9am: Shinkansen superexpress to Morioka Station
-  - 11:30am: Bus to [Koiwai Farm](https://www.tripadvisor.com/Attraction_Review-g1120422-d1424335-Reviews-Koiwai_Farm-Shizukuishi_cho_Iwate_gun_Iwate_Prefecture_Tohoku.html)
-  - Bus to the hackathon venue
-  - Hackathon starts
-- Tue, 12 Sep
-  - Hack day 2
-- Wed, 13 Sep
-  - Hack day 3
-  - Banquet
-- Thu, 14 Sep
-  - Hack day 4
-- Fri, 15 Sep
-  - Hack day 5
-- Sat, 16 Sep
-  - Writathon
-  - Bus to Morioka station
-  - Shinkansen express to Tokyo
+#### Fri, 8 Sep
+
+- Arrival
+- Feel free to organize group dinner in Tokyo, use bh17.slack.com !
+- Invited participants stay at Tokyo Green Palace
+
+#### Sat, 9 Sep
+
+- Symposium Day 1 @ JST Science Plaza
+  - 8:30am at the hotel lobby
+  - Registration opens 9am
+- Reception party @ Tokyo Green Palace
+  - 6pm-
+
+#### Sun, 10 Sep
+
+- Symposium Day 2 @ JST Science Plaza
+- Tokyo deep night :)
+
+#### Mon, 11 Sep
+
+- Move to Tokyo Station
+- 9am: Shinkansen superexpress to Morioka Station
+- 11:30am: Bus to the lunch venue [Koiwai Farm](https://www.tripadvisor.com/Attraction_Review-g1120422-d1424335-Reviews-Koiwai_Farm-Shizukuishi_cho_Iwate_gun_Iwate_Prefecture_Tohoku.html)
+- Bus to the hackathon venue
+- Hackathon starts
+
+#### Tue, 12 Sep
+
+- Hack day 2
+
+#### Wed, 13 Sep
+
+- Hack day 3
+- Banquet at the hackathon venue
+
+#### Thu, 14 Sep
+
+- Hack day 4
+
+#### Fri, 15 Sep
+
+- Hack day 5
+
+#### Sat, 16 Sep
+
+- Writathon
+- Bus to Morioka station
+- Shinkansen express to Tokyo
 
