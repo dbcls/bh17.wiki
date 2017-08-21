@@ -4,7 +4,9 @@ Welcome to the BioHackathon 2017, let's celebrate BH's 10th anniversary!
 
 - Create your project page on this wiki and put a link here
 
-## Logistics
+## Hackathon info
+
+Use mailing list or bh17.slack.com to contact the organizers.
 
 ### Check point
 
@@ -21,14 +23,14 @@ Welcome to the BioHackathon 2017, let's celebrate BH's 10th anniversary!
 #### Fri, 8 Sep
 
 - Arrival
-- Feel free to organize group dinner in Tokyo, use bh17.slack.com !
+- Feel free to organize group dinner in Tokyo, use [slack](https://bh17.slack.com)!
 - Invited participants stay at Tokyo Green Palace
 
 #### Sat, 9 Sep
 
 - Symposium Day 1 @ JST Science Plaza
-  - 8:30am at the hotel lobby
-  - Registration opens 9am
+  - 8:30 am at the hotel lobby
+  - Registration opens 9 am
 - Reception party @ Tokyo Green Palace
   - 6pm-
 
@@ -40,8 +42,8 @@ Welcome to the BioHackathon 2017, let's celebrate BH's 10th anniversary!
 #### Mon, 11 Sep
 
 - Move to Tokyo Station
-- 9am: Shinkansen superexpress to Morioka Station
-- 11:30am: Bus to the lunch venue [Koiwai Farm](https://www.tripadvisor.com/Attraction_Review-g1120422-d1424335-Reviews-Koiwai_Farm-Shizukuishi_cho_Iwate_gun_Iwate_Prefecture_Tohoku.html)
+- 9 am: Shinkansen superexpress to Morioka Station
+- 11:30 am: Bus to the lunch venue [Koiwai Farm](https://www.tripadvisor.com/Attraction_Review-g1120422-d1424335-Reviews-Koiwai_Farm-Shizukuishi_cho_Iwate_gun_Iwate_Prefecture_Tohoku.html)
 - Bus to the hackathon venue
 - Hackathon starts
 
