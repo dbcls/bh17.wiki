@@ -8,72 +8,79 @@ Welcome to the BioHackathon 2017, let's celebrate BH's 10th anniversary!
 
 Use the [mailing list](http://groups.google.com/group/biohackathon) or [bh17.slack.com](https://bh17.slack.com) to contact the organizers.
 
-### Check point
+## Schedule at a glance
 
-- The charter bus from the Morioka station will depart around 11:30AM from the Morioka Station West Gate Bus Terminal on Sep 11. Don't miss it!
-
-### Location
+### Locations
 
 - Symposium venue: https://www.jst.go.jp/EN/location/#Tokyo
 - Reception venue: http://www.tokyogp.com/english/
 - Hackathon venue: http://www.japanican.com/en/hotel/detail/2327001/
 
-### Schedule
+### Check points
 
-#### Fri, 8 Sep
+- The charter bus will depart around 07:30 from the Hotel Tokyo Green Palace on Sep 11
+- The charter bus will depart around 11:30 from the Morioka Station West Gate Bus Terminal on Sep 11
+- The charter bus will depart around 12:30 from the Hotel Taikan on Sep 16
 
-- Arrival to Tokyo, invited participants will stay at Tokyo Green Palace
+### Time table
+
+#### Fri, Sep 8
+
+- Arrival to Tokyo, invited participants will stay at the Hotel Tokyo Green Palace
 - Feel free to organize group dinner in Tokyo, use [slack](https://bh17.slack.com)!
 
-#### Sat, 9 Sep
+#### Sat, Sep 9 - Symposium Day 1 @ JST Science Plaza, Tokyo
 
-- Symposium Day 1 @ JST Science Plaza
-  - 08:30 Gather at the hotel lobby
-  - 09:00 Registration opens
-  - 10:00 Symposium starts
-  - 18:00 Reception party @ Tokyo Green Palace
+- 08:30 Gather at the hotel lobby
+- 09:00 Registration opens
+- 10:00 Symposium starts
+- 18:00 Reception party @ Tokyo Green Palace
 
-#### Sun, 10 Sep
+#### Sun, Sep 10 - Symposium Day 2
 
-- Symposium Day 2 @ JST Science Plaza
-  - 09:30 Symposium starts
-  - 18:00 Tokyo deep night :)
+- 09:30 Symposium starts
+- 18:00 Tokyo deep night :)
 
-#### Mon, 11 Sep
+#### Mon, Sep 11 - Hackathon Day 1 @ Hotel Taikan, Iwate
 
-- Hackathon Day 1 @ Hotel Taikan, Morioka
-  - 07:00 Check-out and gather at the hotel lobby (Tokyo Green Palace)
-  - 07:30 Charter bus departs for the Tokyo station
-  - 09:08 Take a Shinkansen super express (Hayabusa/Komachi #9)
-  - 11:21 Arrive at the Morioka station
-  - 11:30 Charter bus departs to the lunch venue [Koiwai Farm](https://www.tripadvisor.com/Attraction_Review-g1120422-d1424335-Reviews-Koiwai_Farm-Shizukuishi_cho_Iwate_gun_Iwate_Prefecture_Tohoku.html)
-  - 14:30 Charter bus departs to the Hotel Taikan (hackathon venue)
-  - 15:00 Hackathon starts
+- 07:00 Check-out and gather at the hotel lobby (Tokyo Green Palace)
+- 07:30 Bus to the Tokyo station
+- 09:08 Shinkansen super express (Hayabusa/Komachi #9)
+  - 11:21 Arrive to Morioka
+- 11:30 Bus to the [Koiwai Farm](https://www.tripadvisor.com/Attraction_Review-g1120422-d1424335-Reviews-Koiwai_Farm-Shizukuishi_cho_Iwate_gun_Iwate_Prefecture_Tohoku.html) for lunch
+- 14:30 Bus to the Hotel Taikan
+- 15:00 Hackathon starts
 
-#### Tue, 12 Sep
+#### Tue, Sep 12 - Hackathon Day 2
 
-- Hackathon Day 2
+- 12:00 Lunch
+- 19:00 Dinner
 
-#### Wed, 13 Sep
+#### Wed, Sep 13 - Hackathon Day 3
 
-- Hackathon Day 3
-  - 15:00 Mid-term wrap up starts
-  - 18:00 Banquet at the hackathon venue
+- 12:00 Lunch
+- 15:00 Midterm wrap up starts
+- 19:00 Banquet dinner
 
-#### Thu, 14 Sep
+#### Thu, Sep 14 - Hackathon Day 4
 
-- Hackathon Day 4
+- 12:00 Lunch
+- 19:00 Dinner
 
-#### Fri, 15 Sep
+#### Fri, Sep 15 - Hackathon Day 5
 
-- Hackathon Day 5
-  - 14:00 Wrap up starts
+- 12:00 Lunch
+- 14:00 Wrap up starts
+- 19:00 Dinner
 
-#### Sat, 16 Sep
+#### Sat, Sep 16 - Writethon
 
-- Writethon
-  - 12:30 Charter bus departs to the Morioka station
-  - 13:00 Lunch around the station
-  - 13:50 Take a Shinkansen super express (Hayabusa/Komachi #20) or
-  - 14:50 Take a Shinkansen super express (Hayabusa/Komachi #22)
+- 09:00 Write up a draft paper
+- 12:30 Bus to the Morioka station
+- 13:00 Lunch around the station
+- 13:50 Shinkansen super express (Hayabusa/Komachi #20)
+  - 16:04 Arrive to Tokyo
+- 14:50 or Shinkansen super express (Hayabusa/Komachi #22)
+  - 17:04 Arrive to Tokyo
+- Tokyo last night :)
 
