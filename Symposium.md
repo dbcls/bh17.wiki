@@ -63,7 +63,7 @@
 * Leyla Garcia
   * Bioschemas
 * Tarcisio Mendes de Farias
-  * The OMA ontology: an extension of the Orthology Ontology
+  * Storing and Querying Evolutionary Relationships Among Millions of Genes in the Orthologous Matrix (OMA) Using RDF
 * David Steinberg
   * Databases for RNA Expression Analysis
 * Orion Buske
