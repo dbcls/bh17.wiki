@@ -1,19 +1,20 @@
 Welcome to the BioHackathon 2017, let's celebrate BH's 10th anniversary!
 
+## Hackathon info
+
+Use the [mailing list](http://groups.google.com/group/biohackathon) or [bh17.slack.com](https://bh17.slack.com) to contact the organizers.
+
 ## Slack
 
-We've set up a slack team for the upcoming BioHackathon 2017. Feel free to use this to meet people or ask anything to the organizers.
+We've set up a slack team for the BioHackathon 2017. You will get an invitation to the team by sending your email from the link below.
 
-Everyone can join the team, even if you are not going to attend the hackathon. You will get an invitation to the team by sending your email from the link below.
-https://goo.gl/forms/de0GW4HyKQC2zYHE2
+* https://goo.gl/forms/de0GW4HyKQC2zYHE2
+
+Feel free to use this to meet people or ask anything to the organizers.
 
 ## Projects
 
 - Create your project page on this wiki and put a link here
-
-## Hackathon info
-
-Use the [mailing list](http://groups.google.com/group/biohackathon) or [bh17.slack.com](https://bh17.slack.com) to contact the organizers.
 
 ## Schedule at a glance
 
