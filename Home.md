@@ -1,5 +1,12 @@
 Welcome to the BioHackathon 2017, let's celebrate BH's 10th anniversary!
 
+## Slack
+
+We've set up a slack team for the upcoming BioHackathon 2017. Feel free to use this to meet people or ask anything to the organizers.
+
+Everyone can join the team, even if you are not going to attend the hackathon. You will get an invitation to the team by sending your email from the link below.
+https://goo.gl/forms/de0GW4HyKQC2zYHE2
+
 ## Projects
 
 - Create your project page on this wiki and put a link here
