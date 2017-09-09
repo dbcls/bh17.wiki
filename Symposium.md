@@ -26,7 +26,7 @@ Afternoon session 2
 DBCLS 10th anniversary session
 
 - [NBDC RDF portal, Kawashima Shuichi](https://www.dropbox.com/s/4q5p4nsd4d7mysa/BioHackathon2017-RDFPortal-skwsm.pdf?dl=0)
-- [Umaka Suite, Yasunori Yamamoto](https://figshare.com/articles/BH17_LT_by_yamamoto/5393878/2)
+- [Umaka Suite, Yasunori Yamamoto](https://doi.org/10.6084/m9.figshare.5393878.v5)
 - [LOD Surfer: a search tool based on class-class relationships on LOD, Atsuko Yamaguchi](https://docs.google.com/presentation/d/1RW4jGuObGZr8IekC1kk10u72dPvuWeXxsBe2nHAb9Zo/edit#slide=id.p)
 - [SPANG: a SPARQL client for generating and reusing queries, Hirokazu Chiba](https://drive.google.com/file/d/0ByTbcYGPh8DiWVRUdjFtVW5MaUE/view?usp=sharing)
 - [Standardize experimental protocol description for reproducible science, Tazro Ohta](https://speakerdeck.com/inutano/standardize-experimental-protocol-description-for-reproducible-science)
