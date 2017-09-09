@@ -27,7 +27,7 @@ DBCLS 10th anniversary session
 
 - [NBDC RDF portal, Kawashima Shuichi]()
 - [Umaka Suite, Yasunori Yamamoto](https://figshare.com/articles/BH17_LT_by_yamamoto/5393878/2)
-- [LOD Surfer: a search tool based on class-class relationships on LOD, Atsuko Yamaguchi]()
+- [LOD Surfer: a search tool based on class-class relationships on LOD, Atsuko Yamaguchi](https://docs.google.com/presentation/d/1RW4jGuObGZr8IekC1kk10u72dPvuWeXxsBe2nHAb9Zo/edit#slide=id.p)
 - [SPANG: a SPARQL client for generating and reusing queries, Hirokazu Chiba](https://drive.google.com/file/d/0ByTbcYGPh8DiWVRUdjFtVW5MaUE/view?usp=sharing)
 - [Standardize experimental protocol description for reproducible science, Tazro Ohta](https://speakerdeck.com/inutano/standardize-experimental-protocol-description-for-reproducible-science)
 - [Facilitating the use of public high-throughput sequencing data for omics research, Hidemasa Bono](https://figshare.com/articles/Facilitating_the_use_of_public_high-throughput_sequencing_data_for_omics_research/5393875/1)
