@@ -41,7 +41,7 @@ Morning session
 - [Hacking Data Interoperability - FAIR outcomes from BioHack 2015 & 2016, Mark Wilkinson]()
 - [Advancing Biomedical Knowledge Reuse with FAIR, Michel Dumontier]()
 - [Making GeneNetwork FAIR and creating a Journal of Open Data, Pjotr Prins]()
-- [BioThings API: building a biological API ecosystem, Chunlei Wu]()
+- [BioThings and SmartAPI: building an ecosystem of interoperable biological knowledge APIs, Chunlei Wu]()
 - [Integrating Glycoinformatics with Public Web Resources, Kiyoko F. Aoki-Kinoshita]()
 - [Linking ecological ontologies to the Sustainable Development Agenda for 2030, Pier Luigi Buttigieg]()
 - [MicrobeDB.jp: integrating microbial genome and metagenome data using semantic web technology, Hiroshi Mori]()
