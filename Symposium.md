@@ -14,7 +14,7 @@ Afternoon session 1
 
 - [Advances in PubChem data linking: towards knowledge discovery, Evan Bolton]()
 - [Updates from the EBI RDF platform, Thomas Liener]()
-- [Integrating Glycoinformatics with Public Web Resources, Kiyoko F. Aoki-Kinoshita]()
+- [Agrisemantics: harnessing the Semantic Web technologies for the benefit of Agriculture, Food and Nutrition, Erick Antezana]()
 - [Glycomics@ExPASy, Julien Mariethoz](https://prezi.com/view/yfGeVyAibyt5a53vr7N4/)
 
 Afternoon session 2
@@ -42,7 +42,7 @@ Morning session
 - [Advancing Biomedical Knowledge Reuse with FAIR, Michel Dumontier]()
 - [Making GeneNetwork FAIR and creating a Journal of Open Data, Pjotr Prins]()
 - [BioThings API: building a biological API ecosystem, Chunlei Wu]()
-- [Agrisemantics: harnessing the Semantic Web technologies for the benefit of Agriculture, Food and Nutrition, Erick Antezana]()
+- [Integrating Glycoinformatics with Public Web Resources, Kiyoko F. Aoki-Kinoshita]()
 - [Linking ecological ontologies to the Sustainable Development Agenda for 2030, Pier Luigi Buttigieg]()
 - [MicrobeDB.jp: integrating microbial genome and metagenome data using semantic web technology, Hiroshi Mori]()
 
