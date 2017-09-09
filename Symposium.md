@@ -4,29 +4,39 @@ Symposium schedule is [here](http://2017.biohackathon.org/symposium)
 
 ## Day 1
 
+Morning session
+
 - [Introduction to the 10th NBDC/DBCLS BioHackathon, Toshiaki Katayama]()
 - [Tohoku Medical Megabank Project: Large-Scale Genome Cohort Study, Atsushi Shimizu]()
 - [UniProt: a decade on the semantic web, challenges and successes, Jerven Bolleman]()
+
+Afternoon session 1
 
 - [Advances in PubChem data linking: towards knowledge discovery, Evan Bolton]()
 - [Updates from the EBI RDF platform, Thomas Liener]()
 - [Integrating Glycoinformatics with Public Web Resources, Kiyoko F. Aoki-Kinoshita]()
 - [Glycomics@ExPASy, Julien Mariethoz](https://prezi.com/p/0bgeklhm3er2/)
 
+Afternoon session 2
+
 - [Enabling practical pan-genomics with the variation graph toolkit, Erik Garrison]()
 - [The Human Genome Variation Map, Adam Novak]()
 - [A Graph Genome Browser, Toshiyuki Yokoyama]()
 
+DBCLS 10th anniversary session
+
 - [NBDC RDF portal, Kawashima Shuichi]()
 - [Umaka Suite, Yasunori Yamamoto]()
 - [LOD Surfer: a search tool based on class-class relationships on LOD, Atsuko Yamaguchi]()
-- [SPANG: a SPARQL client for generating and reusing queries, Hirokazu Chiba]()
+- [SPANG: a SPARQL client for generating and reusing queries, Hirokazu Chiba](https://drive.google.com/file/d/0ByTbcYGPh8DiWVRUdjFtVW5MaUE/view?usp=sharing)
 - [Standardize experimental protocol description for reproducible science, Tazro Ohta]()
 - [Facilitating the use of public high-throughput sequencing data for omics research, Hidemasa Bono]()
 - [Linking Literature Resources with Data, Jin-Dong Kim]()
 - [PubCases: a diagnosis assistant tool for rare diseases using published case reports, Toyofumi Fujiwara]()
 
 ## Day 2
+
+Morning session
 
 - [Hacking Data Interoperability - FAIR outcomes from BioHack 2015 & 2016, Mark Wilkinson]()
 - [Advancing Biomedical Knowledge Reuse with FAIR, Michel Dumontier]()
@@ -36,14 +46,20 @@ Symposium schedule is [here](http://2017.biohackathon.org/symposium)
 - [Linking ecological ontologies to the Sustainable Development Agenda for 2030, Pier Luigi Buttigieg]()
 - [MicrobeDB.jp: integrating microbial genome and metagenome data using semantic web technology, Hiroshi Mori]()
 
+Afternoon session 1
+
 - [The ExAC Browser: Displaying reference data information from over 60,000 exomes, Konrad Karczewski]()
 - [Clinical Deep Phenotyping and its applications, Tudor Groza]()
 - [Discovery over a NGLY1 deficiency knowledge graph, Núria Queralt-Rosinach]()
 - [Building and Application of AMED's Genomic Variation Database, Hiroyuki Mishima]()
 
+Afternoon session 2
+
 - [Citation Graph Visualization, or how to tackle the publication avalanche (with Wikidata), Sebastian Burgstaller-Muehlbacher]()
 - [Learning from linked data, ontologies, and text, Robert Hoehndorf]()
 - [Integrating text-mined assertions into the Knowledge Base of Biology, Bill Baumgartner]()
+
+LTs
 
 - [Linked experimental protocols, Alexander Garcia]()
 - [A SmartAPI for Spontaneous Reporting Systems, Juan Banda]()
