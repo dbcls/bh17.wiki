@@ -11,7 +11,7 @@ Symposium schedule is [here](http://2017.biohackathon.org/symposium)
 - [Advances in PubChem data linking: towards knowledge discovery, Evan Bolton]()
 - [Updates from the EBI RDF platform, Thomas Liener]()
 - [Integrating Glycoinformatics with Public Web Resources, Kiyoko F. Aoki-Kinoshita]()
-- [Glycomics@ExPASy, Julien Mariethoz]()
+- [Glycomics@ExPASy, Julien Mariethoz](https://prezi.com/p/0bgeklhm3er2/)
 
 - [Enabling practical pan-genomics with the variation graph toolkit, Erik Garrison]()
 - [The Human Genome Variation Map, Adam Novak]()
