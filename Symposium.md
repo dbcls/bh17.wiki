@@ -15,7 +15,7 @@ Afternoon session 1
 - [Advances in PubChem data linking: towards knowledge discovery, Evan Bolton]()
 - [Updates from the EBI RDF platform, Thomas Liener]()
 - [Integrating Glycoinformatics with Public Web Resources, Kiyoko F. Aoki-Kinoshita]()
-- [Glycomics@ExPASy, Julien Mariethoz](https://prezi.com/p/0bgeklhm3er2/)
+- [Glycomics@ExPASy, Julien Mariethoz](https://prezi.com/view/yfGeVyAibyt5a53vr7N4/)
 
 Afternoon session 2
 
