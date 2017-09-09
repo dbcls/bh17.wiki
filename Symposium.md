@@ -20,7 +20,7 @@ Afternoon session 1
 Afternoon session 2
 
 - [Enabling practical pan-genomics with the variation graph toolkit, Erik Garrison]()
-- [The Human Genome Variation Map, Adam Novak]()
+- [The Human Genome Variation Map, Adam Novak](https://ipfs.io/ipfs/QmcH924G11SgqpMXzZSexxFAF3EXwyh41BHmm2ez2MsjQ4)
 - [A Graph Genome Browser, Toshiyuki Yokoyama]()
 
 DBCLS 10th anniversary session
