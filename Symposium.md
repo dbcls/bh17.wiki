@@ -32,7 +32,7 @@ DBCLS 10th anniversary session
 - [Standardize experimental protocol description for reproducible science, Tazro Ohta](https://speakerdeck.com/inutano/standardize-experimental-protocol-description-for-reproducible-science)
 - [Facilitating the use of public high-throughput sequencing data for omics research, Hidemasa Bono](https://figshare.com/articles/Facilitating_the_use_of_public_high-throughput_sequencing_data_for_omics_research/5393875/1)
 - [Linking Literature Resources with Data, Jin-Dong Kim]()
-- [PubCases: a diagnosis assistant tool for rare diseases using published case reports, Toyofumi Fujiwara]()
+- [PubCases: a diagnosis assistant tool for rare diseases using published case reports, Toyofumi Fujiwara](https://doi.org/10.6084/m9.figshare.5393884.v1)
 
 ## Day 2
 
