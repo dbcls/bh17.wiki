@@ -26,7 +26,7 @@ Afternoon session 2
 DBCLS 10th anniversary session
 
 - [NBDC RDF portal, Kawashima Shuichi]()
-- [Umaka Suite, Yasunori Yamamoto]()
+- [Umaka Suite, Yasunori Yamamoto](https://figshare.com/articles/BH17_LT_by_yamamoto/5393878/2)
 - [LOD Surfer: a search tool based on class-class relationships on LOD, Atsuko Yamaguchi]()
 - [SPANG: a SPARQL client for generating and reusing queries, Hirokazu Chiba](https://drive.google.com/file/d/0ByTbcYGPh8DiWVRUdjFtVW5MaUE/view?usp=sharing)
 - [Standardize experimental protocol description for reproducible science, Tazro Ohta]()
