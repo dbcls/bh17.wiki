@@ -8,13 +8,13 @@ Morning session
 
 - [Introduction to the 10th NBDC/DBCLS BioHackathon, Toshiaki Katayama]()
 - [Tohoku Medical Megabank Project: Large-Scale Genome Cohort Study, Atsushi Shimizu]()
-- [UniProt: a decade on the semantic web, challenges and successes, Jerven Bolleman]()
+- [UniProt: a decade on the semantic web, challenges and successes, Jerven Bolleman](https://drive.google.com/file/d/0B8mM-SWGkJZHemNrMmt3d1BLc0U/view?usp=sharing)
 
 Afternoon session 1
 
 - [Advances in PubChem data linking: towards knowledge discovery, Evan Bolton]()
 - [Updates from the EBI RDF platform, Thomas Liener]()
-- [Agrisemantics: harnessing the Semantic Web technologies for the benefit of Agriculture, Food and Nutrition, Erick Antezana]()
+- [Agrisemantics: harnessing the Semantic Web technologies for the benefit of Agriculture, Food and Nutrition, Erick Antezana](https://drive.google.com/file/d/0B8mM-SWGkJZHWHJ2UWwxbFlCYlE/view?usp=sharing)
 - [Glycomics@ExPASy, Julien Mariethoz](https://prezi.com/view/yfGeVyAibyt5a53vr7N4/)
 
 Afternoon session 2
