@@ -39,7 +39,7 @@ DBCLS 10th anniversary session
 Morning session
 
 - [Hacking Data Interoperability - FAIR outcomes from BioHack 2015 & 2016, Mark Wilkinson]()
-- [Advancing Biomedical Knowledge Reuse with FAIR, Michel Dumontier]()
+- [Advancing Biomedical Knowledge Reuse with FAIR, Michel Dumontier](https://www.slideshare.net/micheldumontier/advancing-biomedical-knowledge-reuse-with-fair)
 - [Making GeneNetwork FAIR and creating a Journal of Open Data, Pjotr Prins]()
 - [BioThings and SmartAPI: building an ecosystem of interoperable biological knowledge APIs, Chunlei Wu]()
 - [Integrating Glycoinformatics with Public Web Resources, Kiyoko F. Aoki-Kinoshita]()
