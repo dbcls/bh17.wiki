@@ -75,4 +75,4 @@ LTs
 - [Linked ICGC - Cancer Genome RDF Data and its Usage, Ryota Yamanaka]()
 - [Leveraging Biomedical LOD Resources to Annotate the Function of Uncharacterized Disease-Associated Genes, Tiffany Callahan]()
 - [Deep Learning to mobilize trait data from multimodal data sources (preliminary title), Claus Weiland ]()
-- [Single Cell and Linked Data, Raoul Jean Pierre Bonnal]()
+- [Single Cell and Linked Data, Raoul Jean Pierre Bonnal](https://drive.google.com/open?id=0BzH-F4VRcHY7Z25XVXcyZjFqR3M)
