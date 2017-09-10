@@ -7,8 +7,8 @@ Symposium schedule is [here](http://2017.biohackathon.org/symposium)
 Morning session
 
 - [Introduction to the 10th NBDC/DBCLS BioHackathon](https://docs.google.com/presentation/d/1_tOVDrZfGfe3PCvnqQ6QM5WfAURx9Nc1VQOllBfHgm8/edit?usp=sharing), Toshiaki Katayama
-- [Tohoku Medical Megabank Project: Large-Scale Genome Cohort Study, Atsushi Shimizu]()
-- [UniProt: a decade on the semantic web, challenges and successes, Jerven Bolleman](https://drive.google.com/file/d/0B8mM-SWGkJZHemNrMmt3d1BLc0U/view?usp=sharing)
+- [Tohoku Medical Megabank Project: Large-Scale Genome Cohort Study](), Atsushi Shimizu
+- [UniProt: a decade on the semantic web, challenges and successes](https://drive.google.com/file/d/0B8mM-SWGkJZHemNrMmt3d1BLc0U/view?usp=sharing), Jerven Bolleman
   - [BioHackathon award 2017](https://docs.google.com/presentation/d/1oWcybTFKvk2hzyFQLV0xmSy14caevZdAZad7YgNKAWY/edit?usp=sharing) was given to Jerven Bolleman by BH organizers
 
 Afternoon session 1
