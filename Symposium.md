@@ -69,7 +69,7 @@ LTs
 - [BioRuby](), Naohisa Goto
 - [Bioschemas](https://drive.google.com/open?id=0B0fE3oOZIq44dlR0eEJ1Wk56MEE), Leyla Garcia
 - [Storing and Querying Evolutionary Relationships Among Millions of Genes in the Orthologous Matrix (OMA) Using RDF](https://drive.google.com/file/d/0B8mM-SWGkJZHeEN4NWEwZEtuV00/view?usp=sharing), Tarcisio Mendes de Farias
-- [minialign: fast and accurate alignment tool for PacBio and Nanopore long reads](), Hajime Suzuki
+- [minialign: fast and accurate alignment tool for PacBio and Nanopore long reads](https://drive.google.com/open?id=0B-rZZgNwXPU4MmJkMEdqRVlJTzg), Hajime Suzuki
 - [Noctua, Models, and the Greater Web](https://docs.google.com/presentation/d/1Ok1IagRr8w90gxdklSwLHWLW10ldfiATJY3LNPfPdKU/edit?usp=sharing), Seth Carbon
 - [GA4GH and Human Cell Atlas](https://docs.google.com/a/ucsc.edu/presentation/d/1ALEvQTsXGQo6OdQli-v1FxilyVtnmEZ4BkrfRY8z0CU/edit?usp=sharing), David Steinberg
 - [Structured data for patient matchmaking](https://docs.google.com/presentation/d/1XgjBWHMYnsGVUbr2DvzwFGHcAofC9VJ3_o2ajatz4v0/edit?usp=sharing), Orion Buske
