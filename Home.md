@@ -51,8 +51,8 @@ Feel free to use this to meet people or ask anything to the organizers.
 
 #### Mon, Sep 11 - Hackathon Day 1 @ Hotel Taikan, Iwate
 
-- 07:00 Check-out and gather at the hotel lobby (Tokyo Green Palace)
-- 07:30 Bus to the Tokyo station
+- 07:40 Check-out and gather at the hotel lobby (Tokyo Green Palace)
+- 08:00 Bus to the Tokyo station
 - 09:08 Shinkansen super express (Hayabusa/Komachi #9)
   - 11:21 Arrive to Morioka
   - or join us at the *West* bus terminal at Morioka station
