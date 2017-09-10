@@ -59,7 +59,7 @@ Afternoon session 1
 Afternoon session 2
 
 - [Citation Graph Visualization, or how to tackle the publication avalanche (with Wikidata)](), Sebastian Burgstaller-Muehlbacher
-- [Learning from linked data, ontologies, and text](), Robert Hoehndorf
+- [Learning from linked data, ontologies, and text](http://lc2.eu/b.pdf), Robert Hoehndorf
 - [Integrating text-mined assertions into the Knowledge Base of Biology](), Bill Baumgartner
 
 LTs
