@@ -73,7 +73,7 @@ LTs
 - [Noctua, Models, and the Greater Web](https://docs.google.com/presentation/d/1Ok1IagRr8w90gxdklSwLHWLW10ldfiATJY3LNPfPdKU/edit?usp=sharing), Seth Carbon
 - [GA4GH and Human Cell Atlas](https://docs.google.com/a/ucsc.edu/presentation/d/1ALEvQTsXGQo6OdQli-v1FxilyVtnmEZ4BkrfRY8z0CU/edit?usp=sharing), David Steinberg
 - [Structured data for patient matchmaking](https://docs.google.com/presentation/d/1XgjBWHMYnsGVUbr2DvzwFGHcAofC9VJ3_o2ajatz4v0/edit?usp=sharing), Orion Buske
-- [Linked ICGC - Cancer Genome RDF Data and its Usage](), Ryota Yamanaka
+- [Linked ICGC - Cancer Genome RDF Data and its Usage](https://docs.google.com/presentation/d/1XfIg6zf1sSwpdEeCcnhXUMBreZhf7wu6GpF1EA_otyM/edit?usp=sharing), Ryota Yamanaka
 - [Leveraging Biomedical LOD Resources to Annotate the Function of Uncharacterized Disease-Associated Genes](https://www.dropbox.com/s/coa5ncruk8oz3fw/Callahan_Biohackathon_2017.pdf), Tiffany Callahan
 - [Deep Learning to mobilize trait data from multimodal data sources](), Claus Weiland
 - [Single Cell and Linked Data](https://drive.google.com/open?id=0BzH-F4VRcHY7QVJhR0dqY0E0Smc), Raoul Jean Pierre Bonnal
