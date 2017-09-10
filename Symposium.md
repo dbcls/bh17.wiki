@@ -44,7 +44,7 @@ Morning session
 - [Advancing Biomedical Knowledge Reuse with FAIR, Michel Dumontier](https://www.slideshare.net/micheldumontier/advancing-biomedical-knowledge-reuse-with-fair)
 - [Making GeneNetwork FAIR and creating a Journal of Open Data, Pjotr Prins]()
 - [BioThings and SmartAPI: building an ecosystem of interoperable biological knowledge APIs, Chunlei Wu](https://www.slideshare.net/ChunleiWu/biothings-and-smartapi-building-an-ecosystem-of-interoperable-biological-knowledge-apis)
-- [Integrating Glycoinformatics with Public Web Resources, Kiyoko F. Aoki-Kinoshita]()
+- [Integrating Glycoinformatics with Public Web Resources, Kiyoko F. Aoki-Kinoshita](https://prezi.com/view/GMKJnpmDwt4dVDocnN6A/)
 - [Linking ecological ontologies to the Sustainable Development Agenda for 2030, Pier Luigi Buttigieg]()
 - [MicrobeDB.jp: integrating microbial genome and metagenome data using semantic web technology, Hiroshi Mori]()
 
