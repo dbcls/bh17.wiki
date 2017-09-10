@@ -74,6 +74,6 @@ LTs
 - [GA4GH and Human Cell Atlas](https://docs.google.com/a/ucsc.edu/presentation/d/1ALEvQTsXGQo6OdQli-v1FxilyVtnmEZ4BkrfRY8z0CU/edit?usp=sharing), David Steinberg
 - [Structured data for patient matchmaking](https://docs.google.com/presentation/d/1XgjBWHMYnsGVUbr2DvzwFGHcAofC9VJ3_o2ajatz4v0/edit?usp=sharing), Orion Buske
 - [Linked ICGC - Cancer Genome RDF Data and its Usage](), Ryota Yamanaka
-- [Leveraging Biomedical LOD Resources to Annotate the Function of Uncharacterized Disease-Associated Genes](), Tiffany Callahan
+- [Leveraging Biomedical LOD Resources to Annotate the Function of Uncharacterized Disease-Associated Genes](https://www.dropbox.com/s/coa5ncruk8oz3fw/Callahan_Biohackathon_2017.pdf), Tiffany Callahan
 - [Deep Learning to mobilize trait data from multimodal data sources](), Claus Weiland
 - [Single Cell and Linked Data](https://drive.google.com/open?id=0BzH-F4VRcHY7M1hfLUh4Mk5NdFU), Raoul Jean Pierre Bonnal
