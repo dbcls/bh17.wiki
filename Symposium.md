@@ -70,7 +70,7 @@ LTs
 - [Storing and Querying Evolutionary Relationships Among Millions of Genes in the Orthologous Matrix (OMA) Using RDF, Tarcisio Mendes de Farias]()
 - [minialign: fast and accurate alignment tool for PacBio and Nanopore long reads, Hajime Suzuki]()
 - [Noctua, Models, and the Greater Web, Seth Carbon](https://docs.google.com/presentation/d/1Ok1IagRr8w90gxdklSwLHWLW10ldfiATJY3LNPfPdKU/edit?usp=sharing)
-- [GA4GH and Human Cell Atlas, David Steinberg](https://drive.google.com/open?id=0B1cUP66BrK2eUVpDdmJkODRzUU0)
+- [GA4GH and Human Cell Atlas, David Steinberg](https://docs.google.com/a/ucsc.edu/presentation/d/1ALEvQTsXGQo6OdQli-v1FxilyVtnmEZ4BkrfRY8z0CU/edit?usp=sharing)
 - [Structured data for patient matchmaking, Orion Buske](https://docs.google.com/presentation/d/1XgjBWHMYnsGVUbr2DvzwFGHcAofC9VJ3_o2ajatz4v0/edit?usp=sharing)
 - [Linked ICGC - Cancer Genome RDF Data and its Usage, Ryota Yamanaka]()
 - [Leveraging Biomedical LOD Resources to Annotate the Function of Uncharacterized Disease-Associated Genes, Tiffany Callahan]()
