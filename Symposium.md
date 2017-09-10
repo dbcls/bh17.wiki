@@ -71,7 +71,7 @@ LTs
 - [minialign: fast and accurate alignment tool for PacBio and Nanopore long reads, Hajime Suzuki]()
 - [Noctua, Models, and the Greater Web, Seth Carbon](https://docs.google.com/presentation/d/1Ok1IagRr8w90gxdklSwLHWLW10ldfiATJY3LNPfPdKU/edit?usp=sharing)
 - [Databases for RNA Expression Analysis, David Steinberg]()
-- [Structured data for patient matchmaking, Orion Buske]()
+- [Structured data for patient matchmaking, Orion Buske](https://docs.google.com/presentation/d/1XgjBWHMYnsGVUbr2DvzwFGHcAofC9VJ3_o2ajatz4v0/edit?usp=sharing)
 - [Linked ICGC - Cancer Genome RDF Data and its Usage, Ryota Yamanaka]()
 - [Leveraging Biomedical LOD Resources to Annotate the Function of Uncharacterized Disease-Associated Genes, Tiffany Callahan]()
 - [Deep Learning to mobilize trait data from multimodal data sources (preliminary title), Claus Weiland ]()
