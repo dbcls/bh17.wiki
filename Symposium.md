@@ -52,8 +52,8 @@ Afternoon session 1
 
 - [The ExAC Browser: Displaying reference data information from over 60,000 exomes, Konrad Karczewski]()
 - [Clinical Deep Phenotyping and its applications, Tudor Groza]()
-- [Discovery over a NGLY1 deficiency knowledge graph, Núria Queralt-Rosinach]()
 - [Building and Application of AMED's Genomic Variation Database, Hiroyuki Mishima]()
+- [Discovery over a NGLY1 deficiency knowledge graph, Núria Queralt-Rosinach](https://drive.google.com/file/d/0B8mM-SWGkJZHYVZxd2RUZ3FBN0U/view?usp=sharing)
 
 Afternoon session 2
 
