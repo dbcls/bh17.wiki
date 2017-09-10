@@ -63,11 +63,11 @@ Afternoon session 2
 
 LTs
 
-- [Linked experimental protocols, Alexander Garcia]()
-- [A SmartAPI for Spontaneous Reporting Systems, Juan Banda]()
+- [Linked experimental protocols, Alexander Garcia](https://drive.google.com/file/d/0B8mM-SWGkJZHU0RFd3oyb1dSblk/view?usp=sharing)
+- [A SmartAPI for Spontaneous Reporting Systems, Juan Banda](https://drive.google.com/file/d/0B8mM-SWGkJZHa2Z6UGdqbVluUGc/view?usp=sharing)
 - [BioRuby, Naohisa Goto]()
 - [Bioschemas, Leyla Garcia](https://drive.google.com/open?id=0B0fE3oOZIq44dlR0eEJ1Wk56MEE)
-- [Storing and Querying Evolutionary Relationships Among Millions of Genes in the Orthologous Matrix (OMA) Using RDF, Tarcisio Mendes de Farias]()
+- [Storing and Querying Evolutionary Relationships Among Millions of Genes in the Orthologous Matrix (OMA) Using RDF, Tarcisio Mendes de Farias](https://drive.google.com/file/d/0B8mM-SWGkJZHeEN4NWEwZEtuV00/view?usp=sharing)
 - [minialign: fast and accurate alignment tool for PacBio and Nanopore long reads, Hajime Suzuki]()
 - [Noctua, Models, and the Greater Web, Seth Carbon](https://docs.google.com/presentation/d/1Ok1IagRr8w90gxdklSwLHWLW10ldfiATJY3LNPfPdKU/edit?usp=sharing)
 - [GA4GH and Human Cell Atlas, David Steinberg](https://docs.google.com/a/ucsc.edu/presentation/d/1ALEvQTsXGQo6OdQli-v1FxilyVtnmEZ4BkrfRY8z0CU/edit?usp=sharing)
