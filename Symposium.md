@@ -2,6 +2,8 @@ Symposium schedule is [here](http://2017.biohackathon.org/symposium)
 
 # Slides
 
+Speakers, if your slides can be made open to public, please link at this page.
+
 ## Day 1
 
 Morning session
