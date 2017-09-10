@@ -12,7 +12,7 @@ Morning session
 
 Afternoon session 1
 
-- [Advances in PubChem data linking: towards knowledge discovery, Evan Bolton]()
+- [Advances in PubChem data linking: towards knowledge discovery, Evan Bolton](https://docs.google.com/presentation/d/11Hb2rocwnLul8C6tsdPTYf4H3kPc4gr-cmM8Eq_i-3k/edit?usp=sharing)
 - [Updates from the EBI RDF platform, Thomas Liener]()
 - [Agrisemantics: harnessing the Semantic Web technologies for the benefit of Agriculture, Food and Nutrition, Erick Antezana](https://drive.google.com/file/d/0B8mM-SWGkJZHWHJ2UWwxbFlCYlE/view?usp=sharing)
 - [Glycomics@ExPASy, Julien Mariethoz](https://prezi.com/view/yfGeVyAibyt5a53vr7N4/)
