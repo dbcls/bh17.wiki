@@ -67,7 +67,7 @@ LTs
 - [Bioschemas, Leyla Garcia]()
 - [Storing and Querying Evolutionary Relationships Among Millions of Genes in the Orthologous Matrix (OMA) Using RDF, Tarcisio Mendes de Farias]()
 - [minialign: fast and accurate alignment tool for PacBio and Nanopore long reads, Hajime Suzuki]()
-- [Noctua, models, and the greater web, Seth Carbon]()
+- [Noctua, Models, and the Greater Web, Seth Carbon](https://docs.google.com/presentation/d/1Ok1IagRr8w90gxdklSwLHWLW10ldfiATJY3LNPfPdKU/edit?usp=sharing)
 - [Databases for RNA Expression Analysis, David Steinberg]()
 - [Structured data for patient matchmaking, Orion Buske]()
 - [Linked ICGC - Cancer Genome RDF Data and its Usage, Ryota Yamanaka]()
