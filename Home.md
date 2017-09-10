@@ -55,6 +55,7 @@ Feel free to use this to meet people or ask anything to the organizers.
 - 07:30 Bus to the Tokyo station
 - 09:08 Shinkansen super express (Hayabusa/Komachi #9)
   - 11:21 Arrive to Morioka
+  - or join us at the *West* bus terminal at Morioka station
 - 11:30 Bus to the [Koiwai Farm](https://www.tripadvisor.com/Attraction_Review-g1120422-d1424335-Reviews-Koiwai_Farm-Shizukuishi_cho_Iwate_gun_Iwate_Prefecture_Tohoku.html) for lunch
 - 14:30 Bus to the Hotel Taikan
 - 15:00 Hackathon starts
