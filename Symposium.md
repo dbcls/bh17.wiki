@@ -64,7 +64,7 @@ LTs
 - [Linked experimental protocols, Alexander Garcia]()
 - [A SmartAPI for Spontaneous Reporting Systems, Juan Banda]()
 - [BioRuby, Naohisa Goto]()
-- [Bioschemas, Leyla Garcia]()
+- [Bioschemas, Leyla Garcia](https://drive.google.com/open?id=0B0fE3oOZIq44dlR0eEJ1Wk56MEE)
 - [Storing and Querying Evolutionary Relationships Among Millions of Genes in the Orthologous Matrix (OMA) Using RDF, Tarcisio Mendes de Farias]()
 - [minialign: fast and accurate alignment tool for PacBio and Nanopore long reads, Hajime Suzuki]()
 - [Noctua, Models, and the Greater Web, Seth Carbon](https://docs.google.com/presentation/d/1Ok1IagRr8w90gxdklSwLHWLW10ldfiATJY3LNPfPdKU/edit?usp=sharing)
