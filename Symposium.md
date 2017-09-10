@@ -66,7 +66,7 @@ LTs
 
 - [Linked experimental protocols](https://drive.google.com/file/d/0B8mM-SWGkJZHU0RFd3oyb1dSblk/view?usp=sharing), Alexander Garcia
 - [A SmartAPI for Spontaneous Reporting Systems](https://drive.google.com/file/d/0B8mM-SWGkJZHa2Z6UGdqbVluUGc/view?usp=sharing), Juan Banda
-- [BioRuby](), Naohisa Goto
+- [BioRuby](https://drive.google.com/file/d/0B6_2f0nebL3aRmxmX2JPcEdrSUk/view?usp=sharing), Naohisa Goto
 - [Bioschemas](https://drive.google.com/open?id=0B0fE3oOZIq44dlR0eEJ1Wk56MEE), Leyla Garcia
 - [Storing and Querying Evolutionary Relationships Among Millions of Genes in the Orthologous Matrix (OMA) Using RDF](https://drive.google.com/file/d/0B8mM-SWGkJZHeEN4NWEwZEtuV00/view?usp=sharing), Tarcisio Mendes de Farias
 - [minialign: fast and accurate alignment tool for PacBio and Nanopore long reads](https://drive.google.com/open?id=0B-rZZgNwXPU4MmJkMEdqRVlJTzg), Hajime Suzuki
