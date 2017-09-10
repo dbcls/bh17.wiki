@@ -26,7 +26,7 @@ Feel free to use this to meet people or ask anything to the organizers.
 
 ### Check points
 
-- The charter bus will depart around 07:30 from the Hotel Tokyo Green Palace on Sep 11
+- The charter bus will depart around 08:00 from the Hotel Tokyo Green Palace on Sep 11
 - The charter bus will depart around 11:30 from the Morioka Station West Gate Bus Terminal on Sep 11
 - The charter bus will depart around 12:30 from the Hotel Taikan on Sep 16
 
