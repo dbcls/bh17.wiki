@@ -4,5 +4,5 @@
 
 ### GlycoEpitope links to GlyTouCan done!
 ### Discussed GlyComb development integrating GlyTouCan and jPOST
-[https://www.dropbox.com/s/8y1hr2b67zefbqe/IMG_8343.JPG?dl=0]
+![](https://www.dropbox.com/s/8y1hr2b67zefbqe/IMG_8343.JPG?dl=0)
 
