@@ -6,6 +6,8 @@ The FAIR principles dictate the features that are needed to digital resources fi
 * Mark Wilkinson
 
 ## outcomes of interest
+* an objective set of metrics
+* documentation that justifies the metrics
 
 ## tasks
 
