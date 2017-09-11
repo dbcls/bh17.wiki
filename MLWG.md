@@ -26,7 +26,7 @@
 * Generate SPARQL queries from Natural Language
   * training data could come from http://bioqueries.uma.es/tracker
 
-## Background and Literature
+## Background, Literature, Tutorials
 
 * RDF and heterogeneous graphs:
   * [A Review of Relational Machine Learning for Knowledge Graphs](https://arxiv.org/abs/1503.00759)
@@ -37,4 +37,4 @@
   * [All things to Vec, curated list](https://github.com/MaxwellRebo/awesome-2vec)
 
 * Images:
-  
+  * [Tutorial](https://github.com/visipedia/tf_classification/wiki/CUB-200-Image-Classification)
