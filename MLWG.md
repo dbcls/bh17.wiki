@@ -37,4 +37,4 @@
   * [All things to Vec, curated list](https://github.com/MaxwellRebo/awesome-2vec)
 
 * Images:
-  * [Tutorial](https://github.com/visipedia/tf_classification/wiki/CUB-200-Image-Classification)
+  * [Nice Tutorial](https://github.com/visipedia/tf_classification/wiki/CUB-200-Image-Classification)
