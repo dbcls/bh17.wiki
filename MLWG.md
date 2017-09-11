@@ -3,3 +3,8 @@
 ## Members
 
 ## Projects
+
+* FAIR models
+  * Get inspiration from BioModels and their annotations, apply to machine learning models
+  * Wrapping in RDF/OWL libraries?
+    * Test [OWLReady](https://pypi.python.org/pypi/Owlready)
