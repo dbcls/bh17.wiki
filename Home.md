@@ -17,7 +17,9 @@ Feel free to use this to meet people or ask anything to the organizers.
 * [BH17 topics](http://tinyurl.com/bh17topics)
 
 * [[FAIR metrics|fairmetrics]]
-* 
+
+* [[FAIR-Projection|FAIR Projection]]
+ 
 - Create your project page on this wiki and put a link here
 
 ## Schedule at a glance
