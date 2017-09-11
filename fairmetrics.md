@@ -13,6 +13,9 @@ The FAIR principles dictate the features that are needed to make digital resourc
 * documentation that justifies the metrics
 
 ## Tasks
+* writing (where? e.g. in a repo?)
+* coding
+* testing
 
 ## Links
 * [[fairmetrics.org|http://fairmetrics.org]]
