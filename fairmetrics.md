@@ -9,4 +9,4 @@ The FAIR principles dictate the features that are needed to digital resources fi
 
 ## tasks
 
-## links[fairmetrics.org|http://fairmetrics.org]]
+## [[fairmetrics.org|http://fairmetrics.org]]
