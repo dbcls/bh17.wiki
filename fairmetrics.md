@@ -1,0 +1,11 @@
+# FAIR Metrics
+The FAIR principles dictate the features that are needed to digital resources findable, accessible, interoperable, and reusable. However, there is need to establish a concrete set of metrics and computational framework to (semi)automatically assess the FAIRness of a digital resource. In this hackathon, we will build on our previous work in creating a framework for developing metrics, a set of metrics, and applying them to a set of digital resources. 
+
+## members
+* Michel Dumontier
+* Mark Wilkinson
+
+# outcomes of interest
+
+# tasks
+
