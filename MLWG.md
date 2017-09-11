@@ -3,10 +3,11 @@
 ## Members
 
 * Rob
+* Michel
 
 ## Projects
 
-* FAIR model repository
+* FAIR ML model repository
   * Get inspiration from BioModels and their annotations, apply to machine learning models
   * Wrapping ML models in RDF/OWL libraries?
     * Test [OWLReady](https://pypi.python.org/pypi/Owlready) for Python support
