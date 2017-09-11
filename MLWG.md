@@ -19,7 +19,7 @@
 
 * RDF data
   * generate embeddings for small-scale graph
-  * test [[Fair Accessor]]s to make available with dataset
+  * test [[Fair Accessor]]s to make feature vectors available with dataset
   * play with visualization/queries based on embeddings
 
 ## Background and Literature
