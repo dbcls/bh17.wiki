@@ -68,6 +68,7 @@ Feel free to use this to meet people or ask anything to the organizers.
 
 #### Tue, Sep 12 - Hackathon Day 2
 
+- 07:00-10:00, Breakfast @ 10th floor
 - 12:00 Lunch
 - 19:00 Dinner
 
