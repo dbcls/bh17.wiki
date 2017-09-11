@@ -9,6 +9,7 @@ The FAIR principles dictate the features that are needed to make digital resourc
 
 ## Outcomes of interest
 * an objective set of metrics
+* computational framework to (semi)automatically assess FAIRness 
 * documentation that justifies the metrics
 
 ## Tasks
