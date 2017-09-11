@@ -13,6 +13,9 @@ We've set up a slack team for the BioHackathon 2017. You will get an invitation 
 Feel free to use this to meet people or ask anything to the organizers.
 
 ## Projects
+
+* [BH17 topics](http://tinyurl.com/bh17topics)
+
 * [[FAIR metrics|fairmetrics]]
 * 
 - Create your project page on this wiki and put a link here
