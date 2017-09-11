@@ -10,5 +10,8 @@
   - What the relationship each data such as Taxnonomy, Protein, Glycosilation site, Tissue, Structure(glycan) and Disease.
   - How to use D2RQ mapper?
 
+- SNFG Legend Generator
+  - create Web Page done
+  - creating generator docker image  
 
  
