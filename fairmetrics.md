@@ -5,7 +5,8 @@ The FAIR principles dictate the features that are needed to digital resources fi
 * Michel Dumontier
 * Mark Wilkinson
 
-# outcomes of interest
+## outcomes of interest
 
-# tasks
+## tasks
 
+## links[fairmetrics.org|http://fairmetrics.org]]
