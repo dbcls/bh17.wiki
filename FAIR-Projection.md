@@ -11,3 +11,4 @@ __FAIR Projection requires 8 pieces of information:__
 
 With this data, it should be possible to automatically generate FAIR Projector code for that data, generate the RML model for that Projector, and generate the DCAT Distribution block to submit to the Linked Data Platform server that hosts the (a) FAIR Accessor for that data (and submit the Distribution automatically if the LDP Server is known - e.g. the public FAIR Data Point.
 
+[[Reference Implementation|https://peerj.com/articles/cs-110/]]
