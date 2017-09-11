@@ -23,6 +23,9 @@
   * play with visualization/queries based on embeddings, i.e., determine what can we do with them to improve data quality, access and visualization
   * test how to make feature vectors available together with a dataset ([[Fair Accessor]]s)
 
+* Generate SPARQL queries from Natural Language
+  * training data could come from http://bioqueries.uma.es/tracker
+
 ## Background and Literature
 
 * RDF and heterogeneous graphs:
