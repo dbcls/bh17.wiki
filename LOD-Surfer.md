@@ -8,7 +8,7 @@ LOD Surfer is a search system to obtain data from LOD based on class-class relat
 - 3. The user selects output class.
 - 4. Then, a set of instances in the output class related the input set of classes.
 
-LOD Surfer searches output instances by finding paths of properties from the input class to the output class.
+LOD Surfer searches instances in the output class by finding paths of properties from the input class to the output class.
 
 # What we did
 ## Day 1 (Sep 11)
