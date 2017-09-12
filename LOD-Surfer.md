@@ -14,5 +14,5 @@ LOD Surfer find paths from the input class to the output class by traversing cla
 ## Day 1 (Sep 11)
 
 ### Clarifying problems in a search method using SPARQL Builder metadata
-- How to process property "subClassOf"
-
+- How to process the property "subClassOf"
+  - Details: To avoid high order description such as "a class is an instance of another class", subClassOf is sometimes used as type. For such datasets, our method can not find any data because our method search "instances".
