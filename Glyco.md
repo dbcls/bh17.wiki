@@ -21,3 +21,67 @@
   - generating WURCS using MolfileToWURCS2.0 (https://github.com/glycoinfo/MolfileToWURCS2.0).
 
 ## Day 2
+
+- Disucussed GlycoSuite RDF development (daisuke, julien, jerven) 
+  - Glycosylation site including in Glycosuite database.
+  - We drew position graph for make sample RDF.
+
+  
+<img src="https://user-images.githubusercontent.com/4487545/30324048-8bdc0d96-97fa-11e7-9d10-6f23db21b2dc.JPG" width="420px">
+<img src="https://user-images.githubusercontent.com/4487545/30324283-721b6658-97fb-11e7-8bcc-cf46288de2f6.JPG" width="420px">
+
+- Development sample RDF (Saccharide, Glycosylation site, Protein)
+
+```
+@prefix : <http://anonymous>.
+@prefix faldo: <http://biohackathon.org/resource/faldo#>.
+@prefix glyconnect: <http://biohackathon.org/resource/glyconnect#>.
+@prefix gcs: <http://biohackathon.org/resource/glyconnect/structure/>.
+@prefix gcgs: <http://biohackathon.org/resource/glyconnect/glycosylation_site/>.
+@prefix gcl: <http://biohackathon.org/resource/glyconnect/>.
+@prefix gcp: <http://biohackathon.org/resource/protein/>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix up: <http://www.uniprot.org/core/> .
+
+### Saccharide
+gcs:8118 
+	a :Saccharide;
+	:glycosylates gcgs:730_1424.
+
+gcs:8048 
+	a :Saccharide;
+	rdfs:seeAlso <https://glytoucan.org/Structures/Glycans/G22208HN>;
+	:glycosylates gcgs:730_1424.
+
+gcs:8128 
+	a :Saccharide;
+	:glycosylates gcgs:730_869.
+
+### Glycosylation_site
+gcgs:730_869 
+	a :Glycosylation_site;
+	faldo:location gcl:730_869.
+
+gcgs:730_1424 
+	a :Glycosylation_site;
+	faldo:location gcl:730_1424.
+
+### Exact Position.
+gcl:730_869 
+	a faldo:ExactPosition;
+	faldo:position "869"^^xsd:int;
+	rdfs:seeAlso <http://www.uniprot.org/blast/?about=P01023[872]>;
+	faldo:reference gcp:730.
+
+gcl:730_1424 
+	a faldo:ExactPosition;
+	faldo:position "1424"^^xsd:int;
+	faldo:reference gcp:730.
+
+### Protein
+gcp:730 
+	a up:Protein;
+	rdfs:label "Alpha-2-macroglobulin";
+	rdfs:seeAlso <http://purl.uniprot.org/uniprot/P01023>.
+```
