@@ -13,7 +13,7 @@ LOD Surfer searches instances in the output class by finding paths of properties
 # What we did
 ## Day 1 (Sep 11)
 
-### Clarifying problems in a search method using SPARQL Builder metadata
+### Clarifying problems in a search on class-class relationships
 - How to process the property "subClassOf"
   - Details: To avoid high order descriptions such as "a class is an instance of another class", subClassOf is sometimes used instead of type (e.g. chemical compounds, diseases). For such datasets, our method can not find any data because our method searches "instances".
   - Discussion: For selected class by a user, subclasses of the class should be considered together with instances. For example, if class A has subclass B, C and an instance a, LOD surfer should find paths of triples not only from a, but also subclasses B and C (as they were instances of A). To enable such search, we should improve SPARQL Builder metadata. 
