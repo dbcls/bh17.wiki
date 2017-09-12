@@ -3,8 +3,8 @@
 ## What is LOD Surfer
 LOD Surfer is a search system to obtain data from LOD based on class-class relationships. Typical usage is:
 
-- 1. A user first inputs a set of instances of a certain class. 
-- 2. LOD Surfer suggests classes that are reachable from the input class.
+- 1. A user first inputs a certain class or a set of instances of a certain class. 
+- 2. LOD Surfer suggests classes that are reachable from the class input by the user.
 - 3. The user selects output class.
 - 4. Then, a set of instances in the output class related the input set of classes.
 
