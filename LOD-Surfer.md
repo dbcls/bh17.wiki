@@ -23,4 +23,5 @@ LOD Surfer searches output instances by finding paths of properties from the inp
 
 ## Day 2 (Sep 12)
 ### Specification of LOD Surfer metadata 
+
 ### Design of Web API
