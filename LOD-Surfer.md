@@ -8,13 +8,13 @@ LOD Surfer is a search system to obtain data from LOD based on class-class relat
 - 3. The user selects output class.
 - 4. Then, a set of instances in the output class related the input set of classes.
 
-LOD Surfer find paths of properties from the input class to the output class.
+LOD Surfer searches output instances by finding paths of properties from the input class to the output class.
 
 # What we did
 ## Day 1 (Sep 11)
 
 ### Clarifying problems in a search method using SPARQL Builder metadata
 - How to process the property "subClassOf"
-  - Details: To avoid high order descriptions such as "a class is an instance of another class", subClassOf is sometimes used instead of type. For such datasets, our method can not find any data because our method search "instances".
-  - Discussion: Allowing to accept classes 
+  - Details: To avoid high order descriptions such as "a class is an instance of another class", subClassOf is sometimes used instead of type (e.g. chemical compounds, diseases). For such datasets, our method can not find any data because our method search "instances".
+  - Discussion: For selected class by a user, subclasses of the class should be considered together with instances. For example, if class A has subclass B, C and an instance a, LOD surfer should find paths of triples not only from a, but also subclasses B and C. To enable such search, we should improve SPARQL Builder metadata. 
 
