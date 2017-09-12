@@ -14,4 +14,9 @@
   - create Web Page done
   - creating generator docker image  
 
- 
+- Immune Epitope Database (IEDB) links to GlyuTouCan
+  1. download molecular structure (sdfile) from ChEBI ftp-site (ftp://ftp.ebi.ac.uk/pub/databases/chebi/SDF/).
+  2. convert to WURCS. 
+  - ChEBI SDFile is not standard format, modified atomic symbols (R1, R2, R3, R4, R5, R#).
+  - generating WURCS using MolfileToWURCS2.0 (https://github.com/glycoinfo/MolfileToWURCS2.0).
+
