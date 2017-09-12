@@ -85,3 +85,8 @@ gcp:730
 	rdfs:label "Alpha-2-macroglobulin";
 	rdfs:seeAlso <http://purl.uniprot.org/uniprot/P01023>.
 ```
+
+- SNFG Legend Generator
+  - Create Legend Generator docker image done
+  - Generator can create PowerPoint file, but all function does not work
+  - Sample System deploy at [RINGS2](https://rings.glycoinfo.org/snfg_legend_generator/new)
