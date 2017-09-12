@@ -8,10 +8,11 @@ LOD Surfer is a search system to obtain data from LOD based on class-class relat
 - The user selects output class.
 - Then, a set of instances in the output class related the input set of classes.
 
-
+LOD Surfer find paths from the input class to the output class by traversing class-property-class relations.
 
 # What we did
 ## Day 1 (Sep 11)
 
 ### Clarifying problems in a search method using SPARQL Builder metadata
-- How to process classes datasets 
+- How to process property "subClassOf"
+
