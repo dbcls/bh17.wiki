@@ -1,4 +1,4 @@
-# What is LOD Surfer
+# LOD Surfer at BH17
 
 # What we did
 ## Day 1 (Sep 11)
