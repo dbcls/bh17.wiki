@@ -28,6 +28,8 @@ Feel free to use this to meet people or ask anything to the organizers.
 
 * [[iMETHYL RDF]]
 
+* [[OrhtologyOntology|Orhtology Ontology]]
+
 - Create your project page on this wiki and put a link here
 
 ## Schedule at a glance
@@ -107,4 +109,3 @@ Feel free to use this to meet people or ask anything to the organizers.
 - 14:50 or Shinkansen super express (Hayabusa/Komachi #22)
   - 17:04 Arrive to Tokyo
 - Tokyo last night :)
-
