@@ -32,4 +32,4 @@ See https://github.com/LODSurfer/lodsurfer-metadata
 See https://github.com/LODSurfer/lodsurfer-api
 
 ## Day 3 (Sep 13)
-
+hack hack hack & midterm wrapup
