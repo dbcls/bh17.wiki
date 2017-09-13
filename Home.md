@@ -79,7 +79,7 @@ Feel free to use this to meet people or ask anything to the organizers.
 #### Wed, Sep 13 - Hackathon Day 3
 
 - 12:00 Lunch
-- 15:00 Midterm wrap up starts
+- 17:00 Midterm wrap up starts
 - 19:00 Banquet dinner
 
 #### Thu, Sep 14 - Hackathon Day 4
