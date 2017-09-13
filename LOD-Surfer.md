@@ -27,6 +27,9 @@ LOD Surfer searches instances in the output class by finding paths of properties
 
 ## Day 2 (Sep 12)
 ### Specification of LOD Surfer metadata 
-
+See https://github.com/LODSurfer/lodsurfer-metadata
 ### Design of Web API
 See https://github.com/LODSurfer/lodsurfer-api
+
+## Day 3 (Sep 13)
+
