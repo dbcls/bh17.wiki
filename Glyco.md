@@ -33,7 +33,7 @@
 - Development sample RDF (Saccharide, Glycosylation site, Protein)
 
 ```
-@prefix : <http://anonymous>.
+@prefix glycan: <http://purl.jp/bio/12/glyco/glycan#> .
 @prefix faldo: <http://biohackathon.org/resource/faldo#>.
 @prefix glyconnect: <http://biohackathon.org/resource/glyconnect#>.
 @prefix gcs: <http://biohackathon.org/resource/glyconnect/structure/>.
@@ -43,29 +43,33 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix up: <http://www.uniprot.org/core/> .
+@prefix foaf:  <http://xmlns.com/foaf/0.1/> .
 
 ### Saccharide
 gcs:8118 
-	a :Saccharide;
-	:glycosylates gcgs:730_1424.
+	a glycan:Saccharide;
+	glycan:glycosylates gcgs:730_1424.
 
 gcs:8048 
-	a :Saccharide;
+	a glycan:Saccharide;
 	rdfs:seeAlso <https://glytoucan.org/Structures/Glycans/G22208HN>;
-	:glycosylates gcgs:730_1424.
+	foaf:primaryTopic <https://glytoucan.org/Structures/Glycans/G22208HN>;
+	glycan:glycosylates gcgs:730_1424.
 
 gcs:8128 
-	a :Saccharide;
-	:glycosylates gcgs:730_869.
+	a glycan:Saccharide;
+	glycan:glycosylates gcgs:730_869.
+
 
 ### Glycosylation_site
 gcgs:730_869 
-	a :Glycosylation_site;
+	a glycan:Glycosylation_site;
 	faldo:location gcl:730_869.
 
 gcgs:730_1424 
-	a :Glycosylation_site;
+	a glycan:Glycosylation_site;
 	faldo:location gcl:730_1424.
+
 
 ### Exact Position.
 gcl:730_869 
@@ -78,6 +82,7 @@ gcl:730_1424
 	a faldo:ExactPosition;
 	faldo:position "1424"^^xsd:int;
 	faldo:reference gcp:730.
+
 
 ### Protein
 gcp:730 
