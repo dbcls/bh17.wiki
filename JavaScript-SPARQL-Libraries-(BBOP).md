@@ -10,7 +10,20 @@ The purpose of this project is to get the main Noctua curation tool communicatin
 
 ### Goals
 
-- [ ] create and release bbop-manager SPARQL endpoint library (bbop-manager-sparql)
-- [ ] create and release bbop-response library (bbop-response-sparql)
-- [ ] get familiar with the lay of SPARQL in JavaScript
-- [ ] SPARQL template usage.
+- [X] repair and update bbop-rest-manager to support requirements of SPARQL endpoint interaction
+  - https supports in nodejs
+  - fix issues with GET/POST in some implementations
+  - add fine-grained header controls to most implementations
+  - tests, tests, tests
+  - new release: https://www.npmjs.com/package/bbop-rest-manager of https://github.com/berkeleybop/bbop-rest-manager
+- [X] create and release bbop-manager SPARQL endpoint library (bbop-manager-sparql)
+  - all work on this package at https://www.npmjs.com/package/bbop-manager-sparql , from https://github.com/berkeleybop/bbop-manager-sparql
+- [X] <strike>create and release bbop-response library (bbop-response-sparql)</strike>
+  - decided it was not necessary at this point, considering the current simplicity of what we need; we'll just use the basic JSON returns and https://github.com/berkeleybop/bbop-rest-response
+- [X] get familiar with the lay of SPARQL in JavaScript
+  - various tutorials, searches, and asks
+- [X] SPARQL template usage
+  - working on informal template spec for use in Noctua and GO
+    - Examples: https://github.com/berkeleybop/bbop-manager-sparql/tree/master/examples
+  - examples released in package
+- [ ] touch bases with Hirokazu Chiba (of SPANG)
