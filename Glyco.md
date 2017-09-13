@@ -92,3 +92,7 @@ gcp:730
   - Create Legend Generator docker image done
   - Generator can create PowerPoint file, but all function does not work
   - Sample System deploy at [RINGS2](https://rings.glycoinfo.org/snfg_legend_generator/new)
+
+- Immune Epitope Database (IEDB) links to GlyuTouCan
+  2. convert to WURCS done. 
+  3. mapping ChEBI and GlyTouCan done.
