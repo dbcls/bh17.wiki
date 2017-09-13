@@ -1,3 +1,3 @@
-1. Updated the Orthology Ontology (22 main modifications, such as inclusion of pairwise relations)
+1. Updated the Orthology Ontology (checked if we can define domain and range more properly, reconsidered the set of properties, and made 22 main modifications)
 2. Defined a draft version of a Life Science Cross Reference Ontology to enhance interoperability among life science databases
 3. Started a definition of a query set and a correspondent logical rule set to infer Orthology Ontology property assertions such as hasOrtholog, hasParalog, hasXenolog, hasInParalog, hasOutParalog and hasHomolog.
