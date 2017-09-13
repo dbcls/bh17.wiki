@@ -17,7 +17,7 @@ This task has innumerable possible sub-tasks, but the core one that we’d like 
 
 #### Tickets
 
-- https://github.com/geneontology/noctua/issues/494 OPEN
+- https://github.com/geneontology/noctua/issues/494 STARTED
 - https://github.com/geneontology/noctua/issues/465 OPEN
 - https://github.com/geneontology/noctua/issues/308 OPEN
 - https://github.com/geneontology/noctua/issues/426 OPEN
