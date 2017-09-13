@@ -1,5 +1,32 @@
+### Participants
 
+Seth Carbon, Sebastian (interested), Kiyoko (interested)
 
-Accomplished tasks:
+### Description
 
-* The Noctua CLI client (https://github.com/geneontology/noctua-repl) now has a embedded SPARQL methods for endpoint exploration and prototyping.
+The world is full of rich resources for curators that fall outside the core dataset maintained by the Gene Ontology datastores. We’d like to start utilizing external SPARQL endpoints to support the curation process.
+
+This task has innumerable possible sub-tasks, but the core one that we’d like to try as a test bed is pulling in PubMed information (authors, year, abstract) during input, possibly using Wikidata.
+
+### Additional context
+
+#### Software
+
+- Noctua: http://noctua.geneontology.org / https://github.com/geneontology/noctua
+- Noctua CLI client: https://github.com/geneontology/noctua-repl
+
+#### Tickets
+
+- https://github.com/geneontology/noctua/issues/308 OPEN
+
+### Goals
+
+- [X] Look at best way to get PubMed info
+  - Some searching and talking, will go with Wikidata initially
+- [X] Get the Noctua CLI client an embedded SPARQL method set for endpoint exploration and prototyping
+- [ ] Pull data from PubMed into live graph editor interface, using templated queries
+  - looking at ticket https://github.com/geneontology/noctua/issues/308 
+
+### TODO
+
+- [ ] Talk to Sebastian and Kiyoko
