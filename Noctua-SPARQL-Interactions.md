@@ -28,9 +28,9 @@ This task has innumerable possible sub-tasks, but the core one that we’d like 
   - Some searching and talking, will go with Wikidata initially
 - [X] Get the Noctua CLI client an embedded SPARQL method set for endpoint exploration and prototyping
 - [ ] Pull data from PubMed into live graph editor interface, using templated queries
-  - see tickets above
+  - see open tickets above
 - [ ] Further enrich interface / pull other data from other sources (on curator feedback?)
-  - see tickets above
+  - see open tickets above
 
 ### TODO
 
