@@ -27,9 +27,11 @@ SQL > checkpoint;
 http://localhost:8890/sparql
 
 ### Query 1
+```
 SELECT (COUNT(*) AS ?count)  
 FROM <http://iwate-megabank.org/imethyl>  
 WHERE  
 {  
   ?s ?p ?o  
 }  
+```
