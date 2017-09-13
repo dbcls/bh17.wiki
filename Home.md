@@ -24,6 +24,8 @@ Feel free to use this to meet people or ask anything to the organizers.
 
 * [[LOD Surfer]]
 
+* [[Open Data Journal]]
+
 - Create your project page on this wiki and put a link here
 
 ## Schedule at a glance
