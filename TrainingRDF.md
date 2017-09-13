@@ -9,7 +9,8 @@
 
 # 
 ### Virtuoso起動
-$ (/path/to/install/directory/)bin/virtuoso -f &
+$ cd (/path/to/install/directory/)var/lib/virtuoso/db
+$ (/path/to/install/directory/)bin/virtuoso-t -f &
 ### isql(コマンドラインツール)起動
 $ (/path/to/install/directory/)bin/isql 1111 dba dba
 ### データインポート
