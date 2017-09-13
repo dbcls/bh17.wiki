@@ -26,6 +26,7 @@ This task has innumerable possible sub-tasks, but the core one that we’d like 
 - [X] Get the Noctua CLI client an embedded SPARQL method set for endpoint exploration and prototyping
 - [ ] Pull data from PubMed into live graph editor interface, using templated queries
   - looking at ticket https://github.com/geneontology/noctua/issues/308 
+- [ ] Further enrich interface / pull other data from other sources (on curator feedback?)
 
 ### TODO
 
