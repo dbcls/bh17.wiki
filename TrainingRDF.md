@@ -17,6 +17,5 @@ SQL > log_enable(2,1);
 SQL > DB.DBA.TTLP_MT (file_to_string_output('Mono.WGBS.stats.ttl'), '', 'http://iwate-megabank.org/imethyl');  
 SQL > checkpoint;  
 
-# 
-
-
+# SPARQL入力画面の表示
+http://localhost:8890/sparql
