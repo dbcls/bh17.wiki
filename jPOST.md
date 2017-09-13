@@ -7,7 +7,6 @@
 
 ## Day 2
 
-
 ## Day 3
 - Develop a web interface for admin page to show statistics of data and users.
 
