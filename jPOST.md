@@ -10,6 +10,7 @@
 ## Day 3
 - Develop a web interface for admin page to show statistics of data and users.
 ![screenshot1](https://www.dropbox.com/s/9kpuij9mw7u5akw/admin_02.png?raw=1)
+![screenshot2](https://www.dropbox.com/s/bf2ube7z0iazoel/admin_04.png?raw=1)
 
 ## Day 4
 
