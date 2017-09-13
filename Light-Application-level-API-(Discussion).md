@@ -21,7 +21,7 @@ This is a continuation of work from BH16, BLAH3, and other previous work. Docume
 
 ### Goals
 
-- [ ] The sole goal is to further discussion about the best way to do this, using the above as a possible starting point.
+- [ ] The sole goal is to further discussion about the best way to do this, using the above (LALA) as a possible starting point.
 
 ### Afterward
 
