@@ -10,14 +10,14 @@ Broadly, we’d like to look at transferring users between curation/annotation w
 
 This is a continuation of work from BH16, BLAH3, and other previous work. Documentation is currently centralized here: https://github.com/kltm/lala , with a brief overview intended for a BOSC 2017 BoF: https://github.com/kltm/lala/blob/master/bosc_2017_lightning/abstract.pdf .
 
-#### Previous work
+#### Previous work (invariant)
 
 * https://github.com/geneontology/noctua/issues/283
 * https://github.com/geneontology/noctua/issues/316
 * https://github.com/pubannotation/pubannotation/issues/3
 * https://github.com/geneontology/amigo/issues/422
-- [Biomedical Linked Annotation Hackathon (BLAH) 3](http://blah3.linkedannotation.org/) [presentation](https://docs.google.com/presentation/d/1-3HgoBmnu9p1Alt6myjfLUJIOojIgpskRFh47NjEd5A/edit?usp=sharing) and [work summary](https://docs.google.com/document/d/16DNkAO9YHKZmQjdVxq2B_ULYQDu7jjc0aciVKdTwX8w/edit?usp=sharing)
-- [BioHackathon 16](http://2016.biohackathon.org/), [work summary](https://github.com/dbcls/bh16/wiki/Noctua#add-connections-with-external-markuppaper-annotation-resources-partial)
+* [Biomedical Linked Annotation Hackathon (BLAH) 3](http://blah3.linkedannotation.org/) [presentation](https://docs.google.com/presentation/d/1-3HgoBmnu9p1Alt6myjfLUJIOojIgpskRFh47NjEd5A/edit?usp=sharing) and [work summary](https://docs.google.com/document/d/16DNkAO9YHKZmQjdVxq2B_ULYQDu7jjc0aciVKdTwX8w/edit?usp=sharing)
+* [BioHackathon 16](http://2016.biohackathon.org/), [work summary](https://github.com/dbcls/bh16/wiki/Noctua#add-connections-with-external-markuppaper-annotation-resources-partial)
 
 ### Goals
 
