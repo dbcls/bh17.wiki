@@ -8,10 +8,12 @@ Broadly, we’d like to look at transferring users between curation/annotation w
 
 ### Additional context
 
-This is a continuation of work from BH16, BLAH3, and other previous work. Documentation is currently centralized here: https://github.com/kltm/lala
-
-- 
+This is a continuation of work from BH16, BLAH3, and other previous work. Documentation is currently centralized here: https://github.com/kltm/lala , with a brief overview intended for a BOSC 2017 BoF: https://github.com/kltm/lala/blob/master/bosc_2017_lightning/abstract.pdf .
 
 ### Goals
 
-The sole goal is to further discussion about the best way to do this, using https://github.com/kltm/lala and https://github.com/kltm/lala/blob/master/bosc_2017_lightning/abstract.pdf as a possible starting point.
+- [ ] The sole goal is to further discussion about the best way to do this, using the above as a possible starting point.
+
+### Afterward
+
+TODO
