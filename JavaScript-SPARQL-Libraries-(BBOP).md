@@ -20,7 +20,7 @@ The purpose of this project is to get the main Noctua curation tool communicatin
   - all work and granular information on this package at https://www.npmjs.com/package/bbop-manager-sparql and from https://github.com/berkeleybop/bbop-manager-sparql
 - [X] <strike>create and release bbop-response library (bbop-response-sparql)</strike>
   - decided it was not necessary at this point, considering the current simplicity of what we need; we'll just use the basic JSON returns and https://github.com/berkeleybop/bbop-rest-response
-- [X] get familiar with the lay of SPARQL in JavaScript
+- [X] get familiar with the lay of SPARQL in JavaScript, and SPARWL in general
   - various tutorials, searches, and asks
 - [X] SPARQL template usage
   - working on informal template spec for use in Noctua and GO
