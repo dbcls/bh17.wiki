@@ -26,4 +26,4 @@ The purpose of this project is to get the main Noctua curation tool communicatin
   - working on informal template spec for use in Noctua and GO
     - Examples: https://github.com/berkeleybop/bbop-manager-sparql/tree/master/examples
   - examples released in package
-- [ ] touch bases with Hirokazu Chiba (of SPANG)
+- [ ] touch bases with Hirokazu Chiba (of SPANG) about SPARQL templates
