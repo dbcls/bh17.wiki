@@ -18,6 +18,7 @@ This task has innumerable possible sub-tasks, but the core one that we’d like 
 #### Tickets
 
 - https://github.com/geneontology/noctua/issues/494 OPEN
+- https://github.com/geneontology/noctua/issues/465 OPEN
 - https://github.com/geneontology/noctua/issues/308 OPEN
 - https://github.com/geneontology/noctua/issues/426 OPEN
 
@@ -29,6 +30,7 @@ This task has innumerable possible sub-tasks, but the core one that we’d like 
 - [ ] Pull data from PubMed into live graph editor interface, using templated queries
   - see tickets above
 - [ ] Further enrich interface / pull other data from other sources (on curator feedback?)
+  - see tickets above
 
 ### TODO
 
