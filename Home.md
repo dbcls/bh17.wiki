@@ -28,7 +28,7 @@ Feel free to use this to meet people or ask anything to the organizers.
 
 * [[iMETHYL RDF]]
 
-* [[Orhtology Ontology]]
+* [[Orthology Ontology]]
 
 - Create your project page on this wiki and put a link here
 
