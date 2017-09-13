@@ -8,6 +8,8 @@ The purpose of this project is to get the main Noctua curation tool communicatin
 
 ### Additional context
 
+N/A
+
 ### Goals
 
 - [X] repair and update bbop-rest-manager to support requirements of SPARQL endpoint interaction
