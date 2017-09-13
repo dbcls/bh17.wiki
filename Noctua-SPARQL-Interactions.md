@@ -18,6 +18,7 @@ This task has innumerable possible sub-tasks, but the core one that we’d like 
 #### Tickets
 
 - https://github.com/geneontology/noctua/issues/308 OPEN
+- https://github.com/geneontology/noctua/issues/426 OPEN
 
 ### Goals
 
@@ -25,7 +26,7 @@ This task has innumerable possible sub-tasks, but the core one that we’d like 
   - Some searching and talking, will go with Wikidata initially
 - [X] Get the Noctua CLI client an embedded SPARQL method set for endpoint exploration and prototyping
 - [ ] Pull data from PubMed into live graph editor interface, using templated queries
-  - looking at ticket https://github.com/geneontology/noctua/issues/308 
+  - see tickets above
 - [ ] Further enrich interface / pull other data from other sources (on curator feedback?)
 
 ### TODO
