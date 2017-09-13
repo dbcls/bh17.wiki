@@ -26,6 +26,8 @@ Feel free to use this to meet people or ask anything to the organizers.
 
 * [[Open Data Journal]]
 
+* [[iMETHYL RDF]]
+
 - Create your project page on this wiki and put a link here
 
 ## Schedule at a glance
