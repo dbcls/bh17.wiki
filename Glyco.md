@@ -94,5 +94,5 @@ gcp:730
   - Sample System deploy at [RINGS2](https://rings.glycoinfo.org/snfg_legend_generator/new)
 
 - Immune Epitope Database (IEDB) links to GlyuTouCan
-  2. convert to WURCS done. 
-  3. mapping ChEBI and GlyTouCan done.
+  1. convert to WURCS done. 
+  2. mapping ChEBI and GlyTouCan done.
