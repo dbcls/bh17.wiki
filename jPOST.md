@@ -20,3 +20,4 @@
 
 ## Day 5
 - Leave for the HUPO conference in Dublin
+- Print posters at DBCLS
