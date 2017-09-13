@@ -86,6 +86,7 @@ Feel free to use this to meet people or ask anything to the organizers.
 
 - 12:00 Lunch
 - 17:00 Midterm wrap up starts
+  - https://docs.google.com/document/d/1nulVZl-fDCgRyHpkpPyswxe0CneDS4-EYbxaPY51xS8/edit
 - 19:00 Banquet dinner
 
 #### Thu, Sep 14 - Hackathon Day 4
