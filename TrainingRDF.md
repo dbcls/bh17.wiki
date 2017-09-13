@@ -13,9 +13,9 @@ $ (/path/to/install/directory/)bin/virtuoso -f &
 ### isql(コマンドラインツール)起動
 $ (/path/to/install/directory/)bin/isql 1111 dba dba
 ### データインポート
-SQL > log_enable(2,1);
-SQL > DB.DBA.TTLP_MT (file_to_string_output('Mono.WGBS.stats.ttl'), '', 'http://iwate-megabank.org/imethyl');
-SQL > checkpoint;
+SQL > log_enable(2,1);  
+SQL > DB.DBA.TTLP_MT (file_to_string_output('Mono.WGBS.stats.ttl'), '', 'http://iwate-megabank.org/imethyl');  
+SQL > checkpoint;  
 
 # 
 
