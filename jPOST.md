@@ -19,4 +19,4 @@
 
 
 ## Day 5
-- Departure for the HUPO conference in Dublin
+- Leave for the HUPO conference in Dublin
