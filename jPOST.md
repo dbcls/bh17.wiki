@@ -10,9 +10,10 @@
 - Made a poster for the HUPO conference
 
 ## Day 3
-- Develop a web interface for admin page to show statistics of data and users.
+- Develop a web interface for admin page to show statistics of data and users. (Yu Watanabe)
 ![screenshot1](https://www.dropbox.com/s/9kpuij9mw7u5akw/admin_02.png?raw=1)
 ![screenshot2](https://www.dropbox.com/s/bf2ube7z0iazoel/admin_04.png?raw=1)
+- Develop a TogoStanza to map the quantitative values of proteins to the KEGG Pathway map: underway (Yuki Moriya)
 
 ## Day 4
 
