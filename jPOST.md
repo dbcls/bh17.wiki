@@ -7,7 +7,7 @@
 
 ## Day 2
 - Discussed dataset filtering interface and filtered dataset comparing interface
-- Made a poster for the HUPO conference next week!
+- Made a poster for the HUPO conference next week!　（Project leader said, we need one more poster, on this monday suddenly)
 
 ## Day 3
 - Develop a web interface for admin page to show statistics of data and users. (Yu Watanabe)
