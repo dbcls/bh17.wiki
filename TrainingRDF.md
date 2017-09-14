@@ -35,3 +35,19 @@ WHERE
   ?s ?p ?o  
 }  
 ```
+
+### Query 2
+```
+prefix imt: <http://iwate-megabank.org/imethyl/>  
+prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>  
+  
+SELECT ?s  
+FROM <http://iwate-megabank.org/imethyl>  
+WHERE  
+{  
+  ?s rdf:type imt:CpGMethylation  
+} LIMIT 100  
+```
+
+
+
