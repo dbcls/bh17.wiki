@@ -182,3 +182,13 @@ gcp:285
 - Development of referenced glycan graph 
 
 <img src="https://user-images.githubusercontent.com/4487545/30427744-e68dd78c-998b-11e7-800a-1e009ee37b03.JPG" width="420px">
+
+
+- SNFG Legend Generator can use! [click here](https://rings.glycoinfo.org/snfg_legend_generator/new)
+1. Select symbols, options( rows, cols, name format ) 
+<img src="https://user-images.githubusercontent.com/18185831/30439675-67af7c12-99af-11e7-9364-c586510e7b91.png" width="500px">
+
+2. Click submit. Legend PPowerPoint file download!
+<img src="https://user-images.githubusercontent.com/18185831/30439681-6c9482b8-99af-11e7-88ed-d84e75088f9f.png" width="500px">
+
+
