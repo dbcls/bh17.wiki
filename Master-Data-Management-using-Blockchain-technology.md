@@ -8,6 +8,10 @@
 
 It is a distributed technology allowing users to deal assets (e.g. data) without intermediaries. The deal is recorded into a digital ledger shared among the users taking part in that deal. Such a ledger keeps transparent/open views (e.g. data owner) on each transaction (which would define a concrete block within the entire chain). Each transaction is recorded in such a descentralised ledger, which is replicated across the chain participants. Once a transaction is recorded, using cryptographic techniques, it cannot be modified. Thus, traceability and provenance are often associated to this technology model.
 
+**What is a Smart Contract?**
+
+
+
 **Users**: different users might benefit from this technology indirectly and transparently.  
 
 **Architecture**:
