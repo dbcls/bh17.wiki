@@ -191,4 +191,6 @@ gcp:285
 2. Click submit. Legend PPowerPoint file download!
 <img src="https://user-images.githubusercontent.com/18185831/30439681-6c9482b8-99af-11e7-88ed-d84e75088f9f.png" width="500px">
 
-
+- Immune Epitope Database (IEDB) links to GlyuTouCan
+  1. mapping IEDB and GlyTouCan done. 
+  - 1,908 entries were mapped.
