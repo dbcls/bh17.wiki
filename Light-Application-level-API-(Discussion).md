@@ -1,6 +1,6 @@
 ### Participants
 
-Seth Carbon, 
+Seth Carbon, Jin-Dong Kim
 
 ### Description
 
@@ -21,8 +21,8 @@ This is a continuation of work from BH16, BLAH3, and other previous work. Docume
 
 ### Goals
 
-- [ ] The sole goal is to further discussion about the best way to do this, using the above (LALA) as a possible starting point.
+- [X] The sole goal is to further discussion about the best way to do this, using the above (LALA) as a possible starting point.
 
 ### Afterward
 
-TODO
+User/authorization transference continue to be issues in online annotation apps. It seems that some of the use cases of PubAnnotation are somewhat closer to Noctua use cases than previously; there may be more opportunity to work towards a loose affiliation along the lines of LALA (i.e. fruitful talk with Jin-Dong and Seth about what their doing these days and why).
