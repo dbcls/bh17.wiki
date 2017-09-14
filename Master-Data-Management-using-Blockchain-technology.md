@@ -59,7 +59,9 @@ Participants will get rewarded for their contributions. In this way, a digital e
 - https://www.ethereum.org/ 
 
 #### Hyperledger
-![Hyperledger](https://avatars3.githubusercontent.com/u/7657900?v=4&s=100)
+<img align="left" src="https://avatars3.githubusercontent.com/u/7657900?v=4&s=100">
+"Hyperledger is an open source collaborative effort created to advance cross-industry blockchain technologies. It is a global collaboration, hosted by The Linux Foundation, including leaders in finance, banking, Internet of Things, supply chains, manufacturing and Technology. That is what Hyperledger is about – communities of software developers building blockchain frameworks and platforms."
+
 - https://github.com/hyperledger
 - https://hyperledger-fabric.readthedocs.io/en/latest/blockchain.html
 - https://www.hyperledger.org/
