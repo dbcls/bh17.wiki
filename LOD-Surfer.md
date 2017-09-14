@@ -40,4 +40,4 @@ hack hack hack & midterm wrapup
   - a bug found in search of class-class relationships and fixed (we hope!)
 - Web API
   - a query is decomposed to triple patterns with type or subClassOf
-  - because of time limitation, we search subClassOf only one step. But we will expand the search to all subclasses.
+  - because of time limitation, we search subClassOf only one step. (But we will expand the search to all subclasses in the future.)
