@@ -9,8 +9,6 @@ master data, ontologies, semantic web, blockchain, FAIR, data governance, data s
 Background
 ----------
 
-
-
 Capital-intensive life science R&D, whether in the red, green, or white domains, has a strong need to trace biological materials such as seeds, samples, tissues, specimens, or plants not only for R&D purposes but also to comply with regulations while commercializing biotech products. Nowadays, there are too many databases, which are not typically integrated, storing traceable data around R&D data (e.g. to trace contaminants by driving down the time to find out its origin). Those databases keep different degrees of detail (e.g. data owner, type of data, status of the data); this fact complicates the querybility potential and further data analysis (e.g. QA, labeling). Moreover, keeping trace of biological material and their data from the very beginning - i.e. any form of capture, such as in the lab or in the field - until it makes it to the market is very relevant as the IDs typically change, the actions are not well traced, the users are not recorded, and so forth. Thus, having a technology that could decentralize the management of “transactions” is vital. Such a resource should not rely on a central body that manages the “trust” of information but on the community around it, who should be able to transparently access the data details including the owners of the data as well as its attributes (e.g. location, degree of completeness, degree of quality, specifications, data ownership, IP, privacy regulations). 
 
 ### What is blockchain?
@@ -20,16 +18,6 @@ It is a distributed technology allowing users to transfer assets (e.g. data) wit
 ### What is a Smart Contract?
 
 Smart contracts are digital contracts, agreed upon by the chain participants, that provide controlled manipulation of the ledger. A **consensus** is said to be reached when the ledger contents are in sync in all participants chains. Participants are the ones approving transactions, which will make it into the entire chain. Different users might benefit from this technology indirectly and transparently.  
-
-**Architecture**:
-
-**Roles**: 
-
-* Data owner
-* Data steward
-* ...
-
-**Quantifying knowledge:** The model proposed encompasses a **value** assigned to each piece of data asset. This is inspired by the Bitcoin model where currency gets a **value** according to economic markets. Within the Life Science, value is typically associated with the quality of resources, e.g. highly-curated databases are of great value as they are the result of a quality assurance process.
 
 ### Current solution providers
 
@@ -63,6 +51,18 @@ https://www.mendeley.com/community/blockchain4ls/
 Application
 -----------
 
+**Quantifying knowledge:** The model proposed encompasses a **value** assigned to each piece of data asset. This is inspired by the Bitcoin model where currency gets a **value** according to economic markets. Within the Life Science, value is typically associated with the quality of resources, e.g. highly-curated databases are of great value as they are the result of a quality assurance process.
+
+**Awarding for knowledge:**
+
+Participants will get rewarded for their contributions. In this way, a digital economic model will run where "currency" retributions, known as Shō ("award" in Japanese), are going to be given to participants according to their contributions (e.g. the higher they curate data, the more rewards they get).
+
+![SHŌ](https://user-images.githubusercontent.com/637508/30428227-b9a93fac-998d-11e7-9f85-072f940bda14.png)
+
+**Tested during the BH17**
+
+* https://hyperledger-fabric.readthedocs.io
+
 **Open questions and not yet tackled issues:**
 
 * Define a reward strategy and model for each major data asset
@@ -71,16 +71,7 @@ Application
 * Should there be a global governing body (e.g. analogous to stock exchange) around this "currency"?
 * ...
 
-**Awarding for knowledge:**
-
-Participants will get rewarded for their contributions. In this way, a digital economic model will run where "currency" retributions, known as Shō ("award" in Japanese), are going to be given to participants according to their contributions (e.g. the higher they curate data, the more rewards they get).
-
-![SHŌ](https://user-images.githubusercontent.com/637508/30428227-b9a93fac-998d-11e7-9f85-072f940bda14.png)
-
 **Conclusion**:
 
 Blockchain technology is nowadays more than a buzzword that has been attracting communities who were looking for innovative ways to solve certain problems such as the traceability of data assets. Agriculture is one of those communities that is also expecting to better manage data assets. 
- 
-**Tested during the BH17**
 
-* https://hyperledger-fabric.readthedocs.io
