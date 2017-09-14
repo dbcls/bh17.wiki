@@ -4,9 +4,13 @@
 * Yoko Okabbeppu
 * Shuichi Kawashima
 
+## Introduction
+
+* iMETHYL database http://imethyl.iwate-megabank.org/
+* A multi-omics database, which includes the average, standard deviations, and CpG methylation distributions of monocytes and CD4+ T cells from over 100 Japanese individuals. This dataset is the first population epigenome dataset in the world.
+
 ## Goal 
 
-iMETHYL database http://imethyl.iwate-megabank.org/ includes the average, standard deviations, and CpG methylation distributions of monocytes and CD4+ T cells from over 100 Japanese individuals. This dataset is the first population epigenome dataset in the world.
 Currently summary data of inter-individually variable CpGs based on whole-genome bisulfite sequencing of ~100 Japanese is publicly available. In this Hackathon, we will create the RDFized summary data and submit it to the NBDC RDF Portal.
 
 
@@ -23,5 +27,9 @@ Currently summary data of inter-individually variable CpGs based on whole-genome
 1	10577	73.8636363636363	41.25	72.3504747375225	13.4184631467411	NA	1	0	0	0	0	1	0	1	1	0	0	0
 1	10579	65.0452488687783	47.8243284493284	65.0463135562029	14.3155116982422	NA	1	0	0	0	0	1	0	1	1	0	0	0
 
+## Scheme
+* Use faldo to describe chromosomal position
+* bbb
+* ccc
 
 [[TrainingRDF]]
