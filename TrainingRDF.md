@@ -166,7 +166,7 @@ prefix dct: <http://purl.org/dc/terms/>
 prefix icgc-class: <http://icgc.link/>
 prefix icgc: <http://icgc.link/vocab/>
 
-SELECT ?donor_id ?vital_status ?project_code ?primary_site ?seq_strategy ?chr ?start ?end ?strand ?gene_label ?consequence_type ?aa_mutation
+SELECT DISTINCT ?donor_id ?vital_status ?project_code ?primary_site ?seq_strategy ?chr ?start ?end ?strand ?gene_label ?consequence_type ?aa_mutation
 WHERE {
   ?donor a icgc-class:Donor ;
            icgc:donor_id ?donor_id ;
