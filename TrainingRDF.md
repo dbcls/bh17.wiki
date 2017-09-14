@@ -1,14 +1,14 @@
 
-# Install virtuoso on macOS (Sierra 10.12.6)
-See http://wiki.lifesciencedb.jp/mw/BH12.12/SPARQLthon8/TogoGenome-Virtuoso7
-
 # Obtain test data
 * Original data  
 Methylation variation dataset for monocytes ... download from [here](http://imethyl.iwate-megabank.org/downloads/Mono.WGBS.stats.txt.gz)  
 Methylation variation dataset for CD4+ T cells ... download from [here](http://imethyl.iwate-megabank.org/downloads/CD4T.WGBS.stats.txt.gz)  
 * Small data
 
-# 
+# Install virtuoso on macOS (Sierra 10.12.6)
+See http://wiki.lifesciencedb.jp/mw/BH12.12/SPARQLthon8/TogoGenome-Virtuoso7
+
+# Virtuoso起動 & データインポート
 ### Virtuoso起動
 ```
 $ cd (/path/to/install/directory/)var/lib/virtuoso/db
@@ -152,4 +152,3 @@ WHERE
   FILTER (?chr = ensmbl:hg19.1 && ?pos >= 100000 && ?pos <= 200000)
 } LIMIT 100
 ```
-
