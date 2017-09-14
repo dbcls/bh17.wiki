@@ -22,13 +22,29 @@ Feel free to use this to meet people or ask anything to the organizers.
  
 * [[Glyco]]
 
+* [[iMETHYL RDF]]
+
+* [[JavaScript SPARQL Libraries (BBOP)]]
+
+* [[jPOST]]
+
+* [[Light Application level API (Discussion)]]
+
+* [[Lisp(s) in Bioinformatics (Discussion)]]
+
 * [[LOD Surfer]]
+
+* [[Master Data Management using Blockchain technology]]
+
+* [[MLWG]]
+
+* [[Noctua SPARQL Interactions]]
 
 * [[Open Data Journal]]
 
-* [[iMETHYL RDF]]
-
 * [[Orthology Ontology]]
+
+* [[TrainingRDF]]
 
 * [Variant Facts](https://github.com/buske/variant-subscription-service)
 
