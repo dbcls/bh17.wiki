@@ -19,7 +19,7 @@ This task has innumerable possible sub-tasks, but the core one that we’d like 
 
 - https://github.com/geneontology/noctua/issues/494 CLOSED Day 2
 - https://github.com/geneontology/noctua/issues/465 OPEN
-- https://github.com/geneontology/noctua/issues/308 OPEN
+- https://github.com/geneontology/noctua/issues/308 PROGRESS, paused
 - https://github.com/geneontology/noctua/issues/426 OPEN
 
 ### Goals
@@ -27,7 +27,7 @@ This task has innumerable possible sub-tasks, but the core one that we’d like 
 - [X] Look at best way to get PubMed info
   - Some searching and talking, will go with Wikidata initially
 - [X] Get the Noctua CLI client an embedded SPARQL method set for endpoint exploration and prototyping
-- [ ] Pull data from PubMed into live graph editor interface, using templated queries
+- [X] Pull data from PubMed into live graph editor interface, using templated queries
   - see open tickets above
 - [ ] Further enrich interface / pull other data from other sources (on curator feedback?)
   - see open tickets above
