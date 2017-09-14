@@ -10,6 +10,7 @@
 * A multi-omics database, which includes the average, standard deviations, and CpG methylation distributions of monocytes and CD4+ T cells from over 100 Japanese individuals. This dataset is the first population epigenome dataset in the world.
 
 ![](http://imethyl.iwate-megabank.org/img/ex3.png)
+![](http://imethyl.iwate-megabank.org/img/ex7.png)
 
 ## Goal 
 
