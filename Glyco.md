@@ -176,3 +176,9 @@ gcp:285
 	foaf:primaryTopic <http://identifiers.org/uniprot/P19823>;
 	rdfs:seeAlso <http://purl.uniprot.org/uniprot/P19823>.
 ```
+
+## Day 4
+
+- Development of referenced glycan graph 
+
+<img src="https://user-images.githubusercontent.com/4487545/30427744-e68dd78c-998b-11e7-800a-1e009ee37b03.JPG" width="420px">
