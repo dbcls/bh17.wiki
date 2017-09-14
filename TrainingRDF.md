@@ -1,7 +1,6 @@
 
-# Install virtuoso
+# Install virtuoso on macOS (Sierra 10.12.6)
 See http://wiki.lifesciencedb.jp/mw/BH12.12/SPARQLthon8/TogoGenome-Virtuoso7
-
 
 # Obtain test data
 * Original data 
@@ -48,5 +47,4 @@ WHERE
   ?s rdf:type imt:CpGMethylation  
 } LIMIT 100  
 ```
-
 
