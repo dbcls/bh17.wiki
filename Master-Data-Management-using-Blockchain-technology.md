@@ -93,6 +93,10 @@ Participants will get rewarded for their contributions. In this way, a digital e
 
 ### Tested during the BH17
 - https://hyperledger-fabric.readthedocs.io
+- Easy to install
+- Very good documentation (e.g. tutorials, videos, examples)
+- Supported by Linux Foundation
+- ...
 
 ### Open questions and not yet tackled issues
 - Define a reward strategy and model for each major data asset
