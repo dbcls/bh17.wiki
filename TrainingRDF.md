@@ -79,3 +79,20 @@ WHERE
 } LIMIT 100
 ```
 
+### Query 5
+```
+prefix imt: <http://iwate-megabank.org/imethyl/>
+prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+SELECT (AVG(?medVal) as ?medMean)
+FROM <http://iwate-megabank.org/imethyl>
+WHERE
+{
+  ?met rdf:type imt:CpGMethylation . 
+  ?met imt:hasRI ?riVal .
+  ?met imt:hasMedian ?medVal .
+  FILTER (?riVal >= 30)
+} 
+```
+
+
