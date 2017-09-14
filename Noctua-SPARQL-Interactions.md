@@ -18,7 +18,7 @@ This task has innumerable possible sub-tasks, but the core one that we’d like 
 #### Tickets
 
 - https://github.com/geneontology/noctua/issues/494 CLOSED Day 2
-- https://github.com/geneontology/noctua/issues/496 WORKING
+- https://github.com/geneontology/noctua/issues/496 CLOSED Day 4
 - https://github.com/geneontology/noctua/issues/308 WORKING, BLOCKED by #399
 - https://github.com/geneontology/noctua/issues/426 WORKING, BLOCKED by #399
 - https://github.com/geneontology/noctua/issues/465 OPEN
@@ -30,9 +30,10 @@ This task has innumerable possible sub-tasks, but the core one that we’d like 
 - [X] Get the Noctua CLI client an embedded SPARQL method set for endpoint exploration and prototyping
 - [X] Pull data from PubMed into live graph editor interface, using templated queries
   - see #308 and #426 above
-- [ ] Looking into PMID use and PMID misses with Sebastian
+- [X] Looking into PMID use and PMID misses with Sebastian
   - for a lot of our papers, they do not seem to be in the Wikidata system yet
   - Sebastian suggested an automatic population API (in slack #general); after initial run, we'll look at scripting that in our pipeline somehow
+  - scripts an initial pass, see ticket
 - [ ] Look into templated SPARQL query interface for end-users
 
 ### TODO
