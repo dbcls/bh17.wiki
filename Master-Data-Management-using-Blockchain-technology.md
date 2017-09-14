@@ -18,11 +18,7 @@ It is a distributed technology allowing users to transfer assets (e.g. data) wit
 
 ### What is a Smart Contract?
 
-Smart contracts are digital contracts, agreed upon by the chain participants, that provide controlled manipulation of the ledger.
-
-A **consensus** is said to be reached when the ledger contents are in sync in all participants chains. Participants are the ones approving transactions, which will make it into the entire chain.
-
-**Users**: different users might benefit from this technology indirectly and transparently.  
+Smart contracts are digital contracts, agreed upon by the chain participants, that provide controlled manipulation of the ledger. A **consensus** is said to be reached when the ledger contents are in sync in all participants chains. Participants are the ones approving transactions, which will make it into the entire chain. Different users might benefit from this technology indirectly and transparently.  
 
 **Architecture**:
 
