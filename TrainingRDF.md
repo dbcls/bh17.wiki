@@ -192,3 +192,22 @@ WHERE {
 } 
 ```
 
+
+## ICGC No.2 : 型のキャスト
+```
+prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix owl: <http://www.w3.org/2002/07/owl#>
+prefix dct: <http://purl.org/dc/terms/>
+prefix icgc-class: <http://icgc.link/>
+prefix icgc: <http://icgc.link/vocab/>
+
+SELECT DISTINCT (COUNT(?donor) as $num_donors)
+WHERE {
+  ?donor a icgc-class:Donor;
+           icgc:survival_time ?surT;
+           icgc:donor_id ?donorID.
+  FILTER CONTAINS(?donorID, "DO2").
+  FILTER (xsd:integer(?surT) < 2000)
+} LIMIT 10
+```
