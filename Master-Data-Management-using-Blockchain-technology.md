@@ -68,6 +68,8 @@ Timely processing: no overhead or less overhead as no (or minimal) third-party a
 
 Participants will get rewarded for their contributions. In this way, a digital economic model will run where "currency" retributions, known as Shō ("award" in Japanese), are going to be given to participants according to their contributions (e.g. the higher they curate data, the more rewards they get).
 
+![SHŌ](https://user-images.githubusercontent.com/637508/30428227-b9a93fac-998d-11e7-9f85-072f940bda14.png)
+
 **Conclusion**:
 
 Blockchain technology is nowadays more than a buzzword that has been attracting communities who were looking for innovative ways to solve certain problems such as the traceability of data assets. Agriculture is one of those communities that is also expecting to better manage data assets. 
