@@ -36,16 +36,8 @@ Timely processing: no overhead or less overhead as no (or minimal) third-party a
 - No **use cases** showing real benefit are available
 - It is **not a well understood** technology: there is minimal effort to get this technology concepts digestible by newcomers. Thus, many people don’t trust it.	
 
-Application
------------
-
-### Current solution providers
-
-- Ethereum: https://www.ethereum.org/ 
-- QTUM: https://qtum.org/en/
-- https://ripple.com/
-- https://boscoin.io/en/home/
-- https://hyperledger-fabric.readthedocs.io/en/latest/blockchain.html
+Application: bio-blockchain
+---------------------------
 
 ### Quantifying knowledge
 
@@ -56,6 +48,14 @@ The model proposed encompasses a **value** assigned to each piece of data asset.
 Participants will get rewarded for their contributions. In this way, a digital economic model will run where "currency" retributions, known as Shō ("award" in Japanese), are going to be given to participants according to their contributions (e.g. the higher they curate data, the more rewards they get).
 
 ![SHŌ](https://user-images.githubusercontent.com/637508/30428227-b9a93fac-998d-11e7-9f85-072f940bda14.png)
+
+### Current solution providers
+
+- Ethereum: https://www.ethereum.org/ 
+- QTUM: https://qtum.org/en/
+- https://ripple.com/
+- https://boscoin.io/en/home/
+- https://hyperledger-fabric.readthedocs.io/en/latest/blockchain.html
 
 ### Tested during the BH17
 - https://hyperledger-fabric.readthedocs.io
