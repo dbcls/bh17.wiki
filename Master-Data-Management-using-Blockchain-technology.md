@@ -62,6 +62,7 @@ Participants will get rewarded for their contributions. In this way, a digital e
 
 - https://github.com/hyperledger
 - https://hyperledger-fabric.readthedocs.io/en/latest/blockchain.html
+- https://godoc.org/github.com/hyperledger/fabric
 - https://www.hyperledger.org/
 
 #### Ethereum
