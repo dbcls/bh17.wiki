@@ -58,7 +58,8 @@ Participants will get rewarded for their contributions. In this way, a digital e
 ![SHŌ](https://user-images.githubusercontent.com/637508/30428227-b9a93fac-998d-11e7-9f85-072f940bda14.png)
 "_With shō coin you will show off_"
 
-### Open source blockchain code bases
+Open source blockchain code bases
+---------------------------------
 
 #### Hyperledger
 <img align="right" src="https://avatars3.githubusercontent.com/u/7657900?v=4&s=100">
@@ -69,6 +70,7 @@ Participants will get rewarded for their contributions. In this way, a digital e
 - https://godoc.org/github.com/hyperledger/fabric
 - https://www.hyperledger.org/
 
+---
 #### Ethereum
 <img align="right" src="https://avatars1.githubusercontent.com/u/6250754?v=4&s=100">
 "Ethereum is a decentralized platform that runs smart contracts: applications that run exactly as programmed without any possibility of downtime, censorship, fraud or third party interference. These apps run on a custom built blockchain, an enormously powerful shared global infrastructure that can move value around and represent the ownership of property. This enables developers to create markets, store registries of debts or promises, move funds in accordance with instructions given long in the past (like a will or a futures contract) and many other things that have not been invented yet, all without a middle man or counterparty risk."
@@ -76,6 +78,7 @@ Participants will get rewarded for their contributions. In this way, a digital e
 - https://github.com/ethereum
 - https://www.ethereum.org/ 
 
+---
 #### Storj
 <img align="right" src="https://avatars1.githubusercontent.com/u/6308081?v=4&s=100">
 "We are passionate about decentralization, and we love free and open-source software. Our mission is to rethink cloud storage, to provide the security, privacy, and transparency it’s missing. That's why we are building an open-source cloud platform, that aim to fundamentally change the way people and devices own data."
@@ -83,6 +86,7 @@ Participants will get rewarded for their contributions. In this way, a digital e
 - https://github.com/Storj
 - http://storj.io/
 
+---
 #### Sia
 <img align="right" src="https://avatars3.githubusercontent.com/u/7471422?v=4&s=100">
 "Sia splits apart, encrypts, and distributes your files across a decentralized network. Since you hold the keys, you own your data. No outside company can access or control your files, unlike traditional cloud storage providers. Using the Sia blockchain, Sia creates a decentralized storage marketplace in which hosts compete for your business – this leads to the lowest possible prices. Renters pay using Siacoin, which can also be mined and traded."
@@ -90,6 +94,7 @@ Participants will get rewarded for their contributions. In this way, a digital e
 - https://github.com/nebulouslabs
 - https://sia.tech/
 
+---
 ### Other solution providers
 
 - QTUM: https://qtum.org/en/
@@ -101,16 +106,19 @@ Participants will get rewarded for their contributions. In this way, a digital e
 - Easy to install
 - Very good documentation (e.g. tutorials, videos, examples)
 - Supported by Linux Foundation
-- ...
+- Network is implemented using Go language, clients are (for example) in JavaScript/Node.js
 
-### Open questions and not yet tackled issues
+Open questions and not yet tackled issues
+-----------------------------------------
 - Define a reward strategy and model for each major data asset
 - How to deal with data assets speculation?
 - Trends (e.g. new technologies, new discoveries) will influence the way this "knowledge currency" evolves over time. Which are the variables to take into account?
 - Should there be a global governing body (e.g. analogous to stock exchange) around this "currency"?
 
-### Conclusion
-Blockchain technology is nowadays more than a buzzword that has been attracting communities who were looking for innovative ways to solve certain problems such as the traceability of data assets. Agriculture is one of those communities that is also expecting to better manage data assets. 
+Conclusion
+----------
+Blockchain technology is nowadays more than a buzzword that has been attracting communities who were looking for innovative ways to solve certain problems such as the traceability of data assets. Life sciences R&D is one of those communities that is also expecting to better manage data assets. 
 
-### Literature
+Literature
+----------
 https://www.mendeley.com/community/blockchain4ls/
