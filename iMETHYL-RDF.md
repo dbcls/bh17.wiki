@@ -50,5 +50,5 @@
 * ccc
 
 ## Learning about RDF
-* Thanks to Okabeppu-san, we learned about RDF as described in the below link
+* Thanks to Okabeppu-san, we learned about RDF as described in the below link  
 [[TrainingRDF]]
