@@ -64,6 +64,10 @@ Timely processing: no overhead or less overhead as no (or minimal) third-party a
 * Should there be a global governing body (e.g. analogous to stock exchange) around this "currency"?
 * ...
 
+**Awarding for knowledge:**
+
+
+
 **Conclusion**:
 
 Blockchain technology is nowadays more than a buzzword that has been attracting communities who were looking for innovative ways to solve certain problems such as the traceability of data assets. Agriculture is one of those communities that is also expecting to better manage data assets. 
