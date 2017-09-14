@@ -33,8 +33,8 @@
 |1	|10579|	65.0452488687783|	47.8243284493284	|65.0463135562029	|14.3155116982422|	NA|	1|	0|	0|	0|	0|	1|	0	|1|	1	|0|	0|	0|
 
 * For each CpG site in the human genome, we have several values  
-** "Chr": chromosome (hg19)  
-** "Pos": position (hg19)  
+* * "Chr": chromosome (hg19)  
+* * "Pos": position (hg19)  
 ** "Median": median methylation value (%) among >100 Japanese subjects  
 ** "RI": reference interval value (%) among >100 Japanese subjects  
 ** "Mean": mean methylation value (%) among >100 Japanese subjects  
