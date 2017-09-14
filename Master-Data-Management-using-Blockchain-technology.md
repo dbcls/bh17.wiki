@@ -19,6 +19,10 @@ It is a distributed technology allowing users to transfer assets (e.g. data) wit
 
 Smart contracts are digital contracts, agreed upon by the chain participants, that provide controlled manipulation of the ledger. A **consensus** is said to be reached when the ledger contents are in sync in all participants chains. Participants are the ones approving transactions, which will make it into the entire chain. Different users might benefit from this technology indirectly and transparently.  
 
+### What are cryptocurrencies?
+
+Cryptocurrencies are just a convention where the participants agree that the transactions on a ledger represent money, i.e., the characteristics of the blockchain, which is supposed to protect against fraud, make it so that the trust issues that normally exist around banking (requiring a lot of government regulations and backing) are addressed algorithmically. BitCoin is the big example, but there are other such cryptocurrencies.
+
 ### Evaluation as of late 2017
 
 #### Pros
