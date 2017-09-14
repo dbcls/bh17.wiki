@@ -32,6 +32,15 @@
 |1	|10577	|73.8636363636363|	41.25|	72.3504747375225|	13.4184631467411	|NA	|1	|0	|0	|0	|0	|1	|0	|1	|1	|0	|0	|0|
 |1	|10579|	65.0452488687783|	47.8243284493284	|65.0463135562029	|14.3155116982422|	NA|	1|	0|	0|	0|	0|	1|	0	|1|	1	|0|	0|	0|
 
+* For each CpG site in the human genome, we have several values
+** "Chr": chromosome (hg19)
+** "Pos": position (hg19)
+** "Median": median methylation value (%) among >100 Japanese subjects
+** "RI": reference interval value (%) among >100 Japanese subjects
+** "Mean": mean methylation value (%) among >100 Japanese subjects
+** "SD": standard deviation value (%) among >100 Japanese subjects
+** "cgID": some CpG sites have cgID
+
 ## Scheme
 * Use faldo to describe chromosomal position
 * bbb
