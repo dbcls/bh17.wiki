@@ -39,4 +39,4 @@ hack hack hack & midterm wrapup
 - crawler
   - a bug found in search of class-class relationships and fixed (we hope!)
 - Web API
-  - a query is decomposed to triple patterns 
+  - a query is decomposed to triple patterns with type or subClassOf
