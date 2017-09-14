@@ -63,6 +63,7 @@ WHERE
 } LIMIT 100
 ```
 
+### Query 4
 ```
 prefix imt: <http://iwate-megabank.org/imethyl/>
 prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
