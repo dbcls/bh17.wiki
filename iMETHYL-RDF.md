@@ -35,11 +35,14 @@
 * For each CpG site in the human genome, we have several values  
   * "Chr": chromosome (hg19)  
   * "Pos": position (hg19)  
-** "Median": median methylation value (%) among >100 Japanese subjects  
-** "RI": reference interval value (%) among >100 Japanese subjects  
-** "Mean": mean methylation value (%) among >100 Japanese subjects  
-** "SD": standard deviation value (%) among >100 Japanese subjects  
-** "cgID": some CpG sites have cgID  
+  * "Median": median methylation value (%) among >100 Japanese subjects  
+  * "RI": reference interval value (%) among >100 Japanese subjects  
+  * "Mean": mean methylation value (%) among >100 Japanese subjects  
+  * "SD": standard deviation value (%) among >100 Japanese subjects  
+  * "cgID": some CpG sites have cgID  
+* We have 2 dataset table 
+  * Monocyte http://purl.obolibrary.org/obo/CL_0000576
+  * CD4+ T cell http://purl.obolibrary.org/obo/CL_0000624
 
 ## Scheme
 * Use faldo to describe chromosomal position
