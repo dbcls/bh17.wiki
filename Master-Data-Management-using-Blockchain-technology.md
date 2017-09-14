@@ -16,6 +16,13 @@ It is a technology allowing users to deal assets (e.g. data) without intermediar
 
 **Quantifying knowledge:** The model proposed encompasses a **value** assigned to each piece of data asset. This is inspired by the Bitcoin model where currency gets a **value** according to economic markets. Within the Life Science, value is typically associated to the quality resources, e.g. highly-curated databases are of great value as they are the result of a quality assurance process.
 
+**Current solution providers:**
+
+* Ethereum: https://www.ethereum.org/ 
+* QTUM: https://qtum.org/en/
+* https://ripple.com/
+* https://boscoin.io/en/home/
+
 **Discussion**: 
 
 **Pros**:
