@@ -42,19 +42,19 @@ A **consensus** is said to be reached when the ledger contents are in sync in al
 
 #### Pros
 
-* **Empowered users**: data scientists have been typically asking for better controlling their assets: data, results, analysis, reports, … and they prefer to have such a control instead of trusting a third-party.
+- **Empowered users**: data scientists have been typically asking for better controlling their assets: data, results, analysis, reports, … and they prefer to have such a control instead of trusting a third-party.
 Timely processing: no overhead or less overhead as no (or minimal) third-party acknowledgment is needed to confirm a transaction.
-* **Transparent logs**: all actions are recorded and no one can alter or delete them
-* **Lower transaction costs** due to fewer parties involved in the process
-* **Blockchains** make your data [F.A.I.R.](https://www.nature.com/articles/sdata201618) 
+- **Transparent logs**: all actions are recorded and no one can alter or delete them
+- **Lower transaction costs** due to fewer parties involved in the process
+- **Blockchains** make your data [F.A.I.R.](https://www.nature.com/articles/sdata201618) 
 
 #### Cons
 
-* ****Security**** aspects have been highlighted as a risk users wouldnt like to face (over 1 bllion bitcoins were stolen/hacked in the last 5 years). 
-* **Performance** of transactions could be an issue while dealing with a large blockchains expected to support several actions per second.
-* **Privacy** of transactions: people might want to keep their actions (and data assets) not known by others.
-* No **use cases** showing real benefit are available
-* It is **not a well understood** technology: there is minimal effort to get this  technology concepts digestible by newcomers. Thus, many people don’t trust it.	
+- **Security** aspects have been highlighted as a risk users wouldn't like to face (over 1 billion bitcoins were stolen/hacked in the last 5 years). 
+- **Performance** of transactions could be an issue while dealing with large blockchains expected to support several actions per second.
+- **Privacy** of transactions: people might want to keep their actions (and data assets) not known by others.
+- No **use cases** showing real benefit are available
+- It is **not a well understood** technology: there is minimal effort to get this technology concepts digestible by newcomers. Thus, many people don’t trust it.	
 
 **Open questions and not yet tackled issues:**
 
