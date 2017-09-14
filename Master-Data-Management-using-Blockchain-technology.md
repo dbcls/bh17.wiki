@@ -22,6 +22,7 @@ It is a technology allowing users to deal assets (e.g. data) without intermediar
 * QTUM: https://qtum.org/en/
 * https://ripple.com/
 * https://boscoin.io/en/home/
+* https://hyperledger-fabric.readthedocs.io/en/latest/blockchain.html
 
 **Discussion**: 
 
