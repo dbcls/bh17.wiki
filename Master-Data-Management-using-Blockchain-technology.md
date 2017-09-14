@@ -64,6 +64,10 @@ Participants will get rewarded for their contributions. In this way, a digital e
 ![SHŌ](https://user-images.githubusercontent.com/637508/30428227-b9a93fac-998d-11e7-9f85-072f940bda14.png)
 "_With shō coin you will show off_"
 
+### Architecture
+
+![blockchain_architecture](https://user-images.githubusercontent.com/637508/30440849-aa9c40de-99b2-11e7-8955-db7c911c61cd.png)
+
 Open source blockchain code bases
 ---------------------------------
 
