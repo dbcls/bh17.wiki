@@ -52,6 +52,7 @@ The model proposed encompasses a **value** assigned to each piece of data asset.
 Participants will get rewarded for their contributions. In this way, a digital economic model will run where "currency" retributions, known as Shō ("award" in Japanese), are going to be given to participants according to their contributions (e.g. the higher they curate data, the more rewards they get).
 
 ![SHŌ](https://user-images.githubusercontent.com/637508/30428227-b9a93fac-998d-11e7-9f85-072f940bda14.png)
+"_With shō coin you will show off_"
 
 ### Open source blockchain code bases
 
