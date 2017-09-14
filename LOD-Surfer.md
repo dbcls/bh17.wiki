@@ -33,3 +33,6 @@ See https://github.com/LODSurfer/lodsurfer-api
 
 ## Day 3 (Sep 13)
 hack hack hack & midterm wrapup
+
+## Day 4 (Sep 14)
+Hacking crawler and web API
