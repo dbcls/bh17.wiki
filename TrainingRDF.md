@@ -152,3 +152,6 @@ WHERE
   FILTER (?chr = ensmbl:hg19.1 && ?pos >= 100000 && ?pos <= 200000)
 } LIMIT 100
 ```
+
+# Read and try SPARQL in UniProt
+http://sparql.uniprot.org
