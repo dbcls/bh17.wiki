@@ -12,6 +12,7 @@ Capital-intensive life science R&D, whether in the red, green, or white domains,
 
 ### What is blockchain?
 ![blockchain](https://pbs.twimg.com/media/DJqHOnjUIAECVZ1.jpg:large)
+
 It is a distributed technology allowing users to transfer assets (e.g. data) without intermediaries. The transaction is recorded into a digital ledger shared among the users taking part in that deal. Such a ledger keeps transparent/open views (e.g. data owner) on each transaction, which would define a concrete block within the entire chain. Each transaction is recorded in such a decentralized ledger, which is replicated across the chain participants. Once a transaction is recorded, using cryptographic techniques, it cannot be modified. Thus, traceability and provenance are often associated with this technology model.
 ![blockchain](https://blockgeeks.com/wp-content/uploads/2016/09/infographics0517-01.png)
 
