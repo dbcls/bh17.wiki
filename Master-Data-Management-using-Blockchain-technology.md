@@ -45,7 +45,7 @@ The simplest application is perhaps a series of data exchange transactions where
 
 1. [create](https://hyperledger-fabric.readthedocs.io/en/latest/build_network.html) a decentralized network
 2. [query](https://hyperledger-fabric.readthedocs.io/en/latest/write_first_app.html#querying-the-ledger) the ledger ![query](https://hyperledger-fabric.readthedocs.io/en/latest/_images/QueryingtheLedger.png)
-3. [update](https://hyperledger-fabric.readthedocs.io/en/latest/write_first_app.html#updating-the-ledger) the ledger
+3. [update](https://hyperledger-fabric.readthedocs.io/en/latest/write_first_app.html#updating-the-ledger) the ledger ![update](https://hyperledger-fabric.readthedocs.io/en/latest/_images/RunningtheSample.png)
 
 ### Quantifying knowledge
 
