@@ -38,4 +38,4 @@ This task has innumerable possible sub-tasks, but the core one that we’d like 
 
 ### TODO
 
-- [ ] Talk to Sebastian and Kiyoko
+- [X] Talk to Sebastian and Kiyoko
