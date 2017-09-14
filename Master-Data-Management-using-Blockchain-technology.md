@@ -39,6 +39,10 @@ Timely processing: no overhead or less overhead as no (or minimal) third-party a
 Application: bio-blockchain
 ---------------------------
 
+### Exchanging data
+
+The simplest application is perhaps a series of data exchange transactions where the participants transform (enrich/analyze/filter) data in an agreed upon manner.
+
 ### Quantifying knowledge
 
 The model proposed encompasses a **value** assigned to each piece of data asset. This is inspired by the Bitcoin model where currency gets a **value** according to economic markets. Within the Life Science, value is typically associated with the quality of resources, e.g. highly-curated databases are of great value as they are the result of a quality assurance process.
@@ -51,13 +55,6 @@ Participants will get rewarded for their contributions. In this way, a digital e
 
 ### Open source blockchain code bases
 
-#### Ethereum
-<img align="right" src="https://avatars1.githubusercontent.com/u/6250754?v=4&s=100">
-"Ethereum is a decentralized platform that runs smart contracts: applications that run exactly as programmed without any possibility of downtime, censorship, fraud or third party interference. These apps run on a custom built blockchain, an enormously powerful shared global infrastructure that can move value around and represent the ownership of property. This enables developers to create markets, store registries of debts or promises, move funds in accordance with instructions given long in the past (like a will or a futures contract) and many other things that have not been invented yet, all without a middle man or counterparty risk."
-
-- https://github.com/ethereum
-- https://www.ethereum.org/ 
-
 #### Hyperledger
 <img align="right" src="https://avatars3.githubusercontent.com/u/7657900?v=4&s=100">
 "Hyperledger is an open source collaborative effort created to advance cross-industry blockchain technologies. It is a global collaboration, hosted by The Linux Foundation, including leaders in finance, banking, Internet of Things, supply chains, manufacturing and Technology. That is what Hyperledger is about – communities of software developers building blockchain frameworks and platforms."
@@ -65,6 +62,13 @@ Participants will get rewarded for their contributions. In this way, a digital e
 - https://github.com/hyperledger
 - https://hyperledger-fabric.readthedocs.io/en/latest/blockchain.html
 - https://www.hyperledger.org/
+
+#### Ethereum
+<img align="right" src="https://avatars1.githubusercontent.com/u/6250754?v=4&s=100">
+"Ethereum is a decentralized platform that runs smart contracts: applications that run exactly as programmed without any possibility of downtime, censorship, fraud or third party interference. These apps run on a custom built blockchain, an enormously powerful shared global infrastructure that can move value around and represent the ownership of property. This enables developers to create markets, store registries of debts or promises, move funds in accordance with instructions given long in the past (like a will or a futures contract) and many other things that have not been invented yet, all without a middle man or counterparty risk."
+
+- https://github.com/ethereum
+- https://www.ethereum.org/ 
 
 #### Storj
 <img align="right" src="https://avatars1.githubusercontent.com/u/6308081?v=4&s=100">
