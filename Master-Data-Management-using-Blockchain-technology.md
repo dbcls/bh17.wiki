@@ -76,6 +76,7 @@ Participants will get rewarded for their contributions. In this way, a digital e
 #### Sia
 <img align="right" src="https://avatars3.githubusercontent.com/u/7471422?v=4&s=100">
 "Sia splits apart, encrypts, and distributes your files across a decentralized network. Since you hold the keys, you own your data. No outside company can access or control your files, unlike traditional cloud storage providers. Using the Sia blockchain, Sia creates a decentralized storage marketplace in which hosts compete for your business – this leads to the lowest possible prices. Renters pay using Siacoin, which can also be mined and traded."
+
 - https://github.com/nebulouslabs
 - https://sia.tech/
 
