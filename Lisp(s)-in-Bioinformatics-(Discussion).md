@@ -15,8 +15,8 @@ Xena Browser allows one to send in scheme to a HTTP endpoint to perform queries.
 ### Goals
 
 - [ ] Touch bases with other lispers about what they are doing
-- [ ] Ask about what is going on in the Hunter Lab
+- [X] Ask about what is going on in the Hunter Lab
 
 ### Afterwards
 
-TODO
+TODO: summary pending
