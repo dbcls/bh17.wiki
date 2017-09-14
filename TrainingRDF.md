@@ -4,6 +4,8 @@ See http://wiki.lifesciencedb.jp/mw/BH12.12/SPARQLthon8/TogoGenome-Virtuoso7
 
 # Obtain test data
 * Original data 
+　　　Methylation variation dataset for monocytes http://imethyl.iwate-megabank.org/downloads/Mono.WGBS.stats.txt.gz
+     Methylation variation dataset for CD4+ T cells http://imethyl.iwate-megabank.org/downloads/CD4T.WGBS.stats.txt.gz
 * Small data
 
 # 
@@ -150,5 +152,4 @@ WHERE
   FILTER (?chr = ensmbl:hg19.1 && ?pos >= 100000 && ?pos <= 200000)
 } LIMIT 100
 ```
-
 
