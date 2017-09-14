@@ -157,7 +157,7 @@ WHERE
 http://sparql.uniprot.org
 
 ### Try to use ICGC-RDF data at NBDC RDF Portal　
-## No.1
+#### No.1
 https://integbio.jp/rdf/sparql  
 
 ```
@@ -194,7 +194,7 @@ WHERE {
 } 
 ```
 
-## ICGC No.2 : 型のキャスト
+#### ICGC No.2 : 型のキャスト
 ```
 prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -213,7 +213,7 @@ WHERE {
 } LIMIT 10
 ```
 
-## ICGC No.3 : 正規表現でフィルタリング
+#### ICGC No.3 : 正規表現でフィルタリング
 
 ```
 prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
@@ -234,7 +234,7 @@ WHERE {
 } 
 ```
 
-### ICGC No.3 : 複数の条件を組み合わせて表示する
+#### ICGC No.4 : 複数の条件を組み合わせて表示する
 
 ```
 prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
