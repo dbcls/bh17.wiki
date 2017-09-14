@@ -4,7 +4,7 @@ Master Data Management for Life Sciences using the Blockchain
 - Rutger Vos
 
 ### Keywords
-master data, ontologies, semantic web, blockchain, FAIR, data governance, data stewardship.
+master data, ontologies, semantic web, linked data, blockchain, FAIR, data governance, data stewardship.
 
 Background
 ----------
@@ -102,10 +102,9 @@ Open source blockchain code bases
 ---
 ### Other solution providers
 
-- https://qtum.org/en/
+- QTUM: https://qtum.org/en/
 - https://ripple.com/
 - https://boscoin.io/en/home/
-- https://www.bigchaindb.com/
 
 ### Tested during the BH17
 - https://hyperledger-fabric.readthedocs.io
