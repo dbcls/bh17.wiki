@@ -123,4 +123,32 @@ WHERE
 } LIMIT 100
 ```
 
+### Query 7
+```
+prefix imt: <http://iwate-megabank.org/imethyl/>
+prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+prefix faldo:  <http://biohackathon.org/resource/faldo#>
+prefix ensmbl:   <http://identifiers.org/ensembl/>
+
+SELECT ?chr ?pos ?riVal ?medVal
+FROM <http://iwate-megabank.org/imethyl>
+WHERE
+{
+  ?met rdf:type imt:CpGMethylation ; 
+    imt:hasRI ?riVal ;
+    imt:hasMedian ?medVal ;
+    faldo:location [
+      a faldo:Region;
+      faldo:begin [
+        a faldo:Position,
+          faldo:ExactPosition;
+        faldo:position ?pos;
+        faldo:reference ?chr
+      ]
+    ]
+  FILTER (?riVal >= 30)
+  FILTER (?chr = ensmbl:hg19.1 && ?pos >= 100000 && ?pos <= 200000)
+} LIMIT 100
+```
+
 
