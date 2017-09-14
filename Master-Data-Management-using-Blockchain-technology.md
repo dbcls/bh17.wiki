@@ -3,20 +3,27 @@
 **Motivation**: agricultural data has a strong need to trace biological material (e.g. seeds, samples, plants) for not only R&D purposes but also to comply to regulations while commercializing biotech products. Nowadays, there are too many databases, which are not typically integrated, storing traceable data around agricultural data (e.g. to trace contaminants by driving down the time to find out its origin). Those databases keep different degrees of detail (e.g. data owner, type of data, status of the data); this fact complicates the querybility potential and further data analysis (e.g. QA, labelling). Moreover, keeping trace of biological material and their data from the very beginning (lab experiment) till it makes it to the market is very relevant as the IDs typically change, the actions are not well traced, the users are not recorded, and so forth. Thus, having a technology that could decentralise the management of “transactions” is vital. Such a resource should not rely on a central body that manages the “trust” of information but on the community around it, who should be able to transparently access the data details including the owners of the data details as well as its attributes (e.g. location, degree of completeness, degree of quality, specifications, data ownership). 
 
 **Users**: different users might benefit from this technology indirectly and transparently.  
+
 **Architecture**:
+
 **Roles**: 
+
 **Discussion**: 
+
 **Pros**:
+
 * **Empowered users**: data scientists have been typically asking for better controlling their assets: data, results, analysis, reports, … and they prefer to have such a control instead of trusting a third-party.
 Timely processing: no overhead or less overhead as no (or minimal) third-party acknowledgement is needed to confirm a transaction.
 * **Transparent logs**: all actions are recorded and no one can alter or delete them
 * **Less transaction costs** due to less parties involved in the process
+
 **Cons:**
 * ****Security**** aspects have been highlighted as a risk users wouldnt like to face (over 1 bllion bitcoins were stolen/hacked in the last 5 years). 
 * **Performance** of transactions could be an issue while dealing with a large blockchains expected to support several actions per second.
 * **Privacy** of transactions: people might want to keep their actions (and data assets) not known by others.
 * No **use cases** showing real benefit are available
 * It is **not a well understood **technology: there is minimal effort to get this  technology concepts digestible by newcomers. Thus, many people don’t trust it.	
+
 **Conclusion**:
 
  
