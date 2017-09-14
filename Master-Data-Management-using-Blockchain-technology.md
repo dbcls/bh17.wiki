@@ -102,9 +102,10 @@ Open source blockchain code bases
 ---
 ### Other solution providers
 
-- QTUM: https://qtum.org/en/
+- https://qtum.org/en/
 - https://ripple.com/
 - https://boscoin.io/en/home/
+- https://www.bigchaindb.com/
 
 ### Tested during the BH17
 - https://hyperledger-fabric.readthedocs.io
