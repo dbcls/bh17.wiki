@@ -6,7 +6,7 @@
 
 **What is blockchain?**
 
-It is a technology allowing users to deal assets (e.g. data) without intermediaries. The deal is recorded in a digital ledger shared among the users taking part in that deal. Such a ledger keeps transparent/open views (e.g. data owner) on each transaction (which would define a concrete block within the entire chain).
+It is a distributed technology allowing users to deal assets (e.g. data) without intermediaries. The deal is recorded into a digital ledger shared among the users taking part in that deal. Such a ledger keeps transparent/open views (e.g. data owner) on each transaction (which would define a concrete block within the entire chain). Each transaction is recorded in such a descentralised ledger, which is replicated across the chain participants. Once a transaction is recorded, using cryptographic techniques, it cannot be modified. Thus, traceability and provenance are often associated to this technology model.
 
 **Users**: different users might benefit from this technology indirectly and transparently.  
 
@@ -39,7 +39,7 @@ Timely processing: no overhead or less overhead as no (or minimal) third-party a
 * **Performance** of transactions could be an issue while dealing with a large blockchains expected to support several actions per second.
 * **Privacy** of transactions: people might want to keep their actions (and data assets) not known by others.
 * No **use cases** showing real benefit are available
-* It is **not a well understood **technology: there is minimal effort to get this  technology concepts digestible by newcomers. Thus, many people don’t trust it.	
+* It is **not a well understood** technology: there is minimal effort to get this  technology concepts digestible by newcomers. Thus, many people don’t trust it.	
 
 **Open questions and not yet tackled issues:**
 
