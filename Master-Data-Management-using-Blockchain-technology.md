@@ -1,5 +1,5 @@
-Master Data Management for Capital-Intensive Life Science using Blockchains
----------------------------------------------------------------------------
+Master Data Management for Life Sciences using the Blockchain
+-------------------------------------------------------------
 - Erick Antezana
 - Rutger Vos
 
@@ -8,7 +8,6 @@ master data, ontologies, semantic web, blockchain, FAIR, data governance, data s
 
 Background
 ----------
-
 Capital-intensive life science R&D, whether in the red, green, or white domains, has a strong need to trace biological materials such as seeds, samples, tissues, specimens, or plants not only for R&D purposes but also to comply with regulations while commercializing biotech products. Nowadays, there are too many databases, which are not typically integrated, storing traceable data around R&D data (e.g. to trace contaminants by driving down the time to find out its origin). Those databases keep different degrees of detail (e.g. data owner, type of data, status of the data); this fact complicates the querybility potential and further data analysis (e.g. QA, labeling). Moreover, keeping trace of biological material and their data from the very beginning - i.e. any form of capture, such as in the lab or in the field - until it makes it to the market is very relevant as the IDs typically change, the actions are not well traced, the users are not recorded, and so forth. Thus, having a technology that could decentralize the management of “transactions” is vital. Such a resource should not rely on a central body that manages the “trust” of information but on the community around it, who should be able to transparently access the data details including the owners of the data as well as its attributes (e.g. location, degree of completeness, degree of quality, specifications, data ownership, IP, privacy regulations). 
 
 ### What is blockchain?
