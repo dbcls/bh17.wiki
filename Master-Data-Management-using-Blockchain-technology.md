@@ -18,15 +18,7 @@ It is a distributed technology allowing users to transfer assets (e.g. data) wit
 
 Smart contracts are digital contracts, agreed upon by the chain participants, that provide controlled manipulation of the ledger. A **consensus** is said to be reached when the ledger contents are in sync in all participants chains. Participants are the ones approving transactions, which will make it into the entire chain. Different users might benefit from this technology indirectly and transparently.  
 
-### Current solution providers
-
-- Ethereum: https://www.ethereum.org/ 
-- QTUM: https://qtum.org/en/
-- https://ripple.com/
-- https://boscoin.io/en/home/
-- https://hyperledger-fabric.readthedocs.io/en/latest/blockchain.html
-
-### Discussion
+### Evaluation as of late 2017
 
 #### Pros
 
@@ -44,33 +36,38 @@ Timely processing: no overhead or less overhead as no (or minimal) third-party a
 - No **use cases** showing real benefit are available
 - It is **not a well understood** technology: there is minimal effort to get this technology concepts digestible by newcomers. Thus, many people don’t trust it.	
 
-### Literature
-https://www.mendeley.com/community/blockchain4ls/
-
 Application
 -----------
 
-**Quantifying knowledge:** The model proposed encompasses a **value** assigned to each piece of data asset. This is inspired by the Bitcoin model where currency gets a **value** according to economic markets. Within the Life Science, value is typically associated with the quality of resources, e.g. highly-curated databases are of great value as they are the result of a quality assurance process.
+### Current solution providers
 
-**Awarding for knowledge:**
+- Ethereum: https://www.ethereum.org/ 
+- QTUM: https://qtum.org/en/
+- https://ripple.com/
+- https://boscoin.io/en/home/
+- https://hyperledger-fabric.readthedocs.io/en/latest/blockchain.html
+
+### Quantifying knowledge
+
+The model proposed encompasses a **value** assigned to each piece of data asset. This is inspired by the Bitcoin model where currency gets a **value** according to economic markets. Within the Life Science, value is typically associated with the quality of resources, e.g. highly-curated databases are of great value as they are the result of a quality assurance process.
+
+### Awarding for knowledge
 
 Participants will get rewarded for their contributions. In this way, a digital economic model will run where "currency" retributions, known as Shō ("award" in Japanese), are going to be given to participants according to their contributions (e.g. the higher they curate data, the more rewards they get).
 
 ![SHŌ](https://user-images.githubusercontent.com/637508/30428227-b9a93fac-998d-11e7-9f85-072f940bda14.png)
 
-**Tested during the BH17**
+### Tested during the BH17
+- https://hyperledger-fabric.readthedocs.io
 
-* https://hyperledger-fabric.readthedocs.io
+### Open questions and not yet tackled issues
+- Define a reward strategy and model for each major data asset
+- How to deal with data assets speculation?
+- Trends (e.g. new technologies, new discoveries) will influence the way this "knowledge currency" evolves over time. Which are the variables to take into account?
+- Should there be a global governing body (e.g. analogous to stock exchange) around this "currency"?
 
-**Open questions and not yet tackled issues:**
-
-* Define a reward strategy and model for each major data asset
-* How to deal with data assets speculation?
-* Trends (e.g. new technologies, new discoveries) will influence the way this "knowledge currency" evolves over time. Which are the variables to take into account?
-* Should there be a global governing body (e.g. analogous to stock exchange) around this "currency"?
-* ...
-
-**Conclusion**:
-
+### Conclusion
 Blockchain technology is nowadays more than a buzzword that has been attracting communities who were looking for innovative ways to solve certain problems such as the traceability of data assets. Agriculture is one of those communities that is also expecting to better manage data assets. 
 
+### Literature
+https://www.mendeley.com/community/blockchain4ls/
