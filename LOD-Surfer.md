@@ -35,4 +35,8 @@ See https://github.com/LODSurfer/lodsurfer-api
 hack hack hack & midterm wrapup
 
 ## Day 4 (Sep 14)
-Hacking crawler and web API
+### Hacking crawler and web API
+- crawler
+  - a bug found in search of class-class relationships and fixed (we hope!)
+- Web API
+  - a query is decomposed to triple patterns 
