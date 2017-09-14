@@ -40,9 +40,9 @@
   * "Mean": mean methylation value (%) among >100 Japanese subjects  
   * "SD": standard deviation value (%) among >100 Japanese subjects  
   * "cgID": some CpG sites have cgID  
-* We have 2 dataset table 
-  * Monocyte http://purl.obolibrary.org/obo/CL_0000576
-  * CD4+ T cell http://purl.obolibrary.org/obo/CL_0000624
+* We have 2 dataset tables
+  * Monocyte http://purl.obolibrary.org/obo/CL_0000576 (23,941,843 CpGs)
+  * CD4+ T cell http://purl.obolibrary.org/obo/CL_0000624 (24,037,541 CpGs)
 
 ## Scheme
 * Use faldo to describe chromosomal position
