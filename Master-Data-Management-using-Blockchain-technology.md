@@ -52,7 +52,7 @@ Participants will get rewarded for their contributions. In this way, a digital e
 ### Open source blockchain code bases
 
 #### Ethereum
-![Ethereum](https://avatars1.githubusercontent.com/u/6250754?v=4&s=100)
+<img align="left" src="https://avatars1.githubusercontent.com/u/6250754?v=4&s=100">
 - https://github.com/ethereum
 - https://www.ethereum.org/ 
 
