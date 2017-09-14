@@ -28,6 +28,7 @@ SQL > checkpoint;
 http://localhost:8890/sparql
 
 ### Query 1
+全体の件数をカウントする
 ```
 SELECT (COUNT(*) AS ?count)  
 FROM <http://iwate-megabank.org/imethyl>  
@@ -38,19 +39,21 @@ WHERE
 ```
 
 ### Query 2
+Methylationのリストを取得する
 ```
 prefix imt: <http://iwate-megabank.org/imethyl/>  
 prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>  
   
-SELECT ?s  
+SELECT ?met
 FROM <http://iwate-megabank.org/imethyl>  
 WHERE  
 {  
-  ?s rdf:type imt:CpGMethylation  
+  ?met rdf:type imt:CpGMethylation  
 } LIMIT 100  
 ```
 
 ### Query 3
+各MethylationのRIとMedianの値を取得する
 ```
 prefix imt: <http://iwate-megabank.org/imethyl/>
 prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
@@ -66,6 +69,7 @@ WHERE
 ```
 
 ### Query 4
+RIの値が30以上のMethylationのRIとMedianの値を取得する
 ```
 prefix imt: <http://iwate-megabank.org/imethyl/>
 prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
@@ -82,6 +86,7 @@ WHERE
 ```
 
 ### Query 5
+RIの値が30以上のMethylationについて、Medianの平均値を取得する
 ```
 prefix imt: <http://iwate-megabank.org/imethyl/>
 prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
@@ -98,6 +103,7 @@ WHERE
 ```
 
 ### Query 6
+RIの値が30以上であり、染色体1番のポジションが100000〜200000の間にあるMethylationについて、ポジションとRI, Medianの値を取得する
 ```
 prefix imt: <http://iwate-megabank.org/imethyl/>
 prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
@@ -126,6 +132,7 @@ WHERE
 ```
 
 ### Query 7 (主語の省略)
+Query6の簡易表記版
 ```
 prefix imt: <http://iwate-megabank.org/imethyl/>
 prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
