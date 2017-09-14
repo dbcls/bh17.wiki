@@ -1,6 +1,6 @@
 
 # Install virtuoso
-
+See http://wiki.lifesciencedb.jp/mw/BH12.12/SPARQLthon8/TogoGenome-Virtuoso7
 
 
 # Obtain test data
@@ -48,6 +48,5 @@ WHERE
   ?s rdf:type imt:CpGMethylation  
 } LIMIT 100  
 ```
-
 
 
