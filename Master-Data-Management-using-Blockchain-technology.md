@@ -66,7 +66,7 @@ Timely processing: no overhead or less overhead as no (or minimal) third-party a
 
 **Awarding for knowledge:**
 
-
+Participants will get rewarded for their contributions. In this way, a digital economic model will run where "currency" retributions, known as Shō ("award" in Japanese), are going to be given to participants according to their contributions (e.g. the higher they curate data, the more rewards they get).
 
 **Conclusion**:
 
