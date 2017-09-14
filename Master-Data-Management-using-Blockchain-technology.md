@@ -68,7 +68,7 @@ Participants will get rewarded for their contributions. In this way, a digital e
 
 #### Storj
 <img align="left" src="https://avatars1.githubusercontent.com/u/6308081?v=4&s=100">
-"Our mission is to rethink cloud storage, to provide the security, privacy, and transparency it’s missing. That's why we are building an open-source cloud platform, that aim to fundamentally change the way people and devices own data."
+"We are passionate about decentralization, and we love free and open-source software. Our mission is to rethink cloud storage, to provide the security, privacy, and transparency it’s missing. That's why we are building an open-source cloud platform, that aim to fundamentally change the way people and devices own data."
 
 - https://github.com/Storj
 - http://storj.io/
