@@ -16,6 +16,7 @@
 Timely processing: no overhead or less overhead as no (or minimal) third-party acknowledgement is needed to confirm a transaction.
 * **Transparent logs**: all actions are recorded and no one can alter or delete them
 * **Less transaction costs** due to less parties involved in the process
+* **Blockchains** make your data [F.A.I.R.](https://www.nature.com/articles/sdata201618) 
 
 **Cons:**
 * ****Security**** aspects have been highlighted as a risk users wouldnt like to face (over 1 bllion bitcoins were stolen/hacked in the last 5 years). 
