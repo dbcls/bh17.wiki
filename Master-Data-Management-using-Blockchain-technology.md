@@ -6,6 +6,7 @@
 
 **What is blockchain?**
 
+It is a technology allowing users to deal assets (e.g. data) without intermediaries. The deal is recorded in a digital ledger shared among the users taking part in that deal. Such a ledger keeps transparent/open views (e.g. data owner) on each transaction (which would define a concrete block within the entire chain).
 
 **Users**: different users might benefit from this technology indirectly and transparently.  
 
