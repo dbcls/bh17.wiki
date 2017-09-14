@@ -49,13 +49,33 @@ Participants will get rewarded for their contributions. In this way, a digital e
 
 ![SHŌ](https://user-images.githubusercontent.com/637508/30428227-b9a93fac-998d-11e7-9f85-072f940bda14.png)
 
-### Current solution providers
+### Open source blockchain code bases
 
-- Ethereum: https://www.ethereum.org/ 
+#### Ethereum
+![Ethereum](https://avatars1.githubusercontent.com/u/6250754?v=4&s=200)
+- https://github.com/ethereum
+- https://www.ethereum.org/ 
+
+#### Hyperledger
+![Hyperledger](https://avatars3.githubusercontent.com/u/7657900?v=4&s=200)
+- https://github.com/hyperledger
+- https://hyperledger-fabric.readthedocs.io/en/latest/blockchain.html
+- https://www.hyperledger.org/
+
+#### Storj
+![Storj](https://avatars1.githubusercontent.com/u/6308081?v=4&s=200)
+- https://github.com/Storj
+- http://storj.io/
+
+#### Nebulous
+![Nebulous](https://avatars3.githubusercontent.com/u/7471422?v=4&s=200)
+- https://github.com/nebulouslabs
+
+### Other solution providers
+
 - QTUM: https://qtum.org/en/
 - https://ripple.com/
 - https://boscoin.io/en/home/
-- https://hyperledger-fabric.readthedocs.io/en/latest/blockchain.html
 
 ### Tested during the BH17
 - https://hyperledger-fabric.readthedocs.io
