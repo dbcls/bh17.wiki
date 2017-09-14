@@ -52,23 +52,23 @@ Participants will get rewarded for their contributions. In this way, a digital e
 ### Open source blockchain code bases
 
 #### Ethereum
-![Ethereum](https://avatars1.githubusercontent.com/u/6250754?v=4&s=200)
+![Ethereum](https://avatars1.githubusercontent.com/u/6250754?v=4&s=100)
 - https://github.com/ethereum
 - https://www.ethereum.org/ 
 
 #### Hyperledger
-![Hyperledger](https://avatars3.githubusercontent.com/u/7657900?v=4&s=200)
+![Hyperledger](https://avatars3.githubusercontent.com/u/7657900?v=4&s=100)
 - https://github.com/hyperledger
 - https://hyperledger-fabric.readthedocs.io/en/latest/blockchain.html
 - https://www.hyperledger.org/
 
 #### Storj
-![Storj](https://avatars1.githubusercontent.com/u/6308081?v=4&s=200)
+![Storj](https://avatars1.githubusercontent.com/u/6308081?v=4&s=100)
 - https://github.com/Storj
 - http://storj.io/
 
 #### Nebulous
-![Nebulous](https://avatars3.githubusercontent.com/u/7471422?v=4&s=200)
+![Nebulous](https://avatars3.githubusercontent.com/u/7471422?v=4&s=100)
 - https://github.com/nebulouslabs
 
 ### Other solution providers
