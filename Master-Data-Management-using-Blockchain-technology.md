@@ -6,11 +6,14 @@
 
 **What is blockchain?**
 
+
 **Users**: different users might benefit from this technology indirectly and transparently.  
 
 **Architecture**:
 
 **Roles**: 
+
+**Quantifying knowledge:** The model proposed encompasses a **value** assigned to each piece of data asset. This is inspired by the Bitcoin model where currency gets a **value** according to economic markets. Within the Life Science, value is typically associated to the quality resources, e.g. highly-curated databases are of great value as they are the result of a quality assurance process.
 
 **Discussion**: 
 
@@ -28,6 +31,14 @@ Timely processing: no overhead or less overhead as no (or minimal) third-party a
 * **Privacy** of transactions: people might want to keep their actions (and data assets) not known by others.
 * No **use cases** showing real benefit are available
 * It is **not a well understood **technology: there is minimal effort to get this  technology concepts digestible by newcomers. Thus, many people don’t trust it.	
+
+**Open questions and not yet tackled issues:**
+
+* Define a reward strategy and model for each major data asset
+* How to deal with data assets speculation?
+* Trends (e.g. new technologies, new discoveries) will influence the way this "knowledge currency" evolves over time. Which are the variables to take into account?
+* Should there be a global governing body (e.g. analogous to stock exchange) around this "currency"?
+* ...
 
 **Conclusion**:
 
