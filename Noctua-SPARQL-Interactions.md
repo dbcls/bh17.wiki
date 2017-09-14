@@ -18,6 +18,7 @@ This task has innumerable possible sub-tasks, but the core one that we’d like 
 #### Tickets
 
 - https://github.com/geneontology/noctua/issues/494 CLOSED Day 2
+- https://github.com/geneontology/noctua/issues/496 WORKING
 - https://github.com/geneontology/noctua/issues/308 WORKING, BLOCKED by #399
 - https://github.com/geneontology/noctua/issues/426 WORKING, BLOCKED by #399
 - https://github.com/geneontology/noctua/issues/465 OPEN
