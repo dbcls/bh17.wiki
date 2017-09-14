@@ -21,7 +21,7 @@ Smart contracts are digital contracts, agreed upon by the chain participants, th
 
 ### What are cryptocurrencies?
 
-Cryptocurrencies are just a convention where the participants agree that the transactions on a ledger represent money, i.e., the characteristics of the blockchain, which is supposed to protect against fraud, make it so that the trust issues that normally exist around banking (requiring a lot of government regulations and backing) are addressed algorithmically. BitCoin is the big example, but there are other such cryptocurrencies.
+Cryptocurrencies are just a convention where the participants agree that the transactions on a ledger represent money. The characteristics of the blockchain, which protect against fraud, make it so that the trust issues that normally exist around banking (requiring a lot of government regulations and backing) are addressed algorithmically. BitCoin is most well known cryptocurrency, but there are others.
 
 ### Evaluation as of late 2017
 
