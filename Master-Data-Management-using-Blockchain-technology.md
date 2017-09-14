@@ -115,7 +115,8 @@ Open source blockchain code bases
 
 Open questions and not yet tackled issues
 -----------------------------------------
-- Define a reward strategy and model for each major data asset
+- What are the characteristics of a simple case where the blockchain is useful for life scientists? 
+- How would a reward strategy work for data assets?
 - How to deal with data assets speculation?
 - Trends (e.g. new technologies, new discoveries) will influence the way this "knowledge currency" evolves over time. Which are the variables to take into account?
 - Should there be a global governing body (e.g. analogous to stock exchange) around this "currency"?
