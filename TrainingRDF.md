@@ -153,5 +153,42 @@ WHERE
 } LIMIT 100
 ```
 
-# Read and try SPARQL in UniProt
+### Read and try SPARQL in UniProt
 http://sparql.uniprot.org
+
+### Try to use ICGC-RDF data
+```
+prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix owl: <http://www.w3.org/2002/07/owl#>
+prefix dct: <http://purl.org/dc/terms/>
+prefix icgc-class: <http://icgc.link/>
+prefix icgc: <http://icgc.link/vocab/>
+
+SELECT ?donor_id ?vital_status ?project_code ?primary_site ?seq_strategy ?chr ?start ?end ?strand ?gene_label ?consequence_type ?aa_mutation
+WHERE {
+  ?donor a icgc-class:Donor ;
+           icgc:donor_id ?donor_id ;
+           icgc:vital_status ?vital_status ;
+           icgc:project ?project .
+  ?project icgc:project_code ?project_code ;
+           icgc:primary_site ?primary_site .
+  FILTER( ?primary_site = "Prostate" )
+  ?detection icgc:donor ?donor ;
+             icgc:sequencing_strategy ?seq_strategy ;
+             icgc:mutation ?mutation .
+  ?mutation icgc:chromosome ?chr ;
+            icgc:chromosome_start ?start ;
+            icgc:chromosome_end ?end ;
+            icgc:chromosome_strand ?strand .
+  OPTIONAL { 
+    ?effect icgc:mutation ?mutation ;
+            icgc:gene_affected ?gene ;
+            icgc:consequence_type ?consequence_type ;
+            icgc:aa_mutation ?aa_mutation . 
+    ?gene rdfs:label ?gene_label
+    }
+} 
+```
+
+
