@@ -1,6 +1,10 @@
-**Master Data Management for Agriculture, Food and Nutrition (author: Erick Antezana)**
+**Master Data Management for Agriculture, Food and Nutrition using Blockchains (author: Erick Antezana)**
+
+**Keywords:** master data, ontologies, semantic web, blockchain, FAIR, data governance, data stewardship.
 
 **Motivation**: agricultural data has a strong need to trace biological material (e.g. seeds, samples, plants) for not only R&D purposes but also to comply to regulations while commercializing biotech products. Nowadays, there are too many databases, which are not typically integrated, storing traceable data around agricultural data (e.g. to trace contaminants by driving down the time to find out its origin). Those databases keep different degrees of detail (e.g. data owner, type of data, status of the data); this fact complicates the querybility potential and further data analysis (e.g. QA, labelling). Moreover, keeping trace of biological material and their data from the very beginning (lab experiment) till it makes it to the market is very relevant as the IDs typically change, the actions are not well traced, the users are not recorded, and so forth. Thus, having a technology that could decentralise the management of “transactions” is vital. Such a resource should not rely on a central body that manages the “trust” of information but on the community around it, who should be able to transparently access the data details including the owners of the data details as well as its attributes (e.g. location, degree of completeness, degree of quality, specifications, data ownership). 
+
+**What is blockchain?**
 
 **Users**: different users might benefit from this technology indirectly and transparently.  
 
