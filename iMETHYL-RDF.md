@@ -12,9 +12,10 @@
 ![](http://imethyl.iwate-megabank.org/img/ex3.png)
 ![](http://imethyl.iwate-megabank.org/img/ex7.png)
 
-## Goal 
+## Aim of this BH
 
-Currently summary data of inter-individually variable CpGs based on whole-genome bisulfite sequencing of ~100 Japanese is publicly available. In this Hackathon, we will create the RDFized summary data and submit it to the NBDC RDF Portal.
+* Currently the iMethyl database can be accessed via JBrowse. 
+* In this Hackathon, we will create the RDFized summary data and submit it to the NBDC RDF Portal.
 
 
 ## Data
