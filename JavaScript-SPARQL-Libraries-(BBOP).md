@@ -31,4 +31,4 @@ N/A
 
 #### TODO
 
-- [ ] touch bases with Hirokazu Chiba (of SPANG) about SPARQL templates
+- [ ] Touch bases with Hirokazu Chiba (of SPANG) about SPARQL templates
