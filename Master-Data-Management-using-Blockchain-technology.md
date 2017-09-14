@@ -28,6 +28,10 @@ A **consensus** is said to be reached when the ledger contents are in sync in al
 
 **Roles**: 
 
+* Data owner
+* Data steward
+* ...
+
 **Quantifying knowledge:** The model proposed encompasses a **value** assigned to each piece of data asset. This is inspired by the Bitcoin model where currency gets a **value** according to economic markets. Within the Life Science, value is typically associated with the quality of resources, e.g. highly-curated databases are of great value as they are the result of a quality assurance process.
 
 ### Current solution providers
