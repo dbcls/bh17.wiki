@@ -77,6 +77,16 @@ FILTER(?evidence IN (eco:269, eco:314 ,eco:353, eco:315, eco:316, eco:270, eco:2
   }
 }
 ```
+### Bugs
+
+Many!
+
+Known bugs include:
+* head of SPARQL JSON not complete
+* datatypes not properly types in SPARQL results
+* very slow for large result sets (>1500 rows)
+* still slow for smaller result sets
+
 
 ## Background
 
