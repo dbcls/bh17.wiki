@@ -36,7 +36,7 @@ Feel free to use this to meet people or ask anything to the organizers.
 
 * [[Master Data Management using Blockchain technology]]
 
-* [[MLWG]]
+* [[LODVectors]]
 
 * [[Noctua SPARQL Interactions]]
 
