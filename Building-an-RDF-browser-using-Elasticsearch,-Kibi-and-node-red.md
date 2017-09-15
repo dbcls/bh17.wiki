@@ -47,8 +47,8 @@ http://vps146209.vps.ovh.ca/goto/cec8f5d474926905c6b5ae2aaad5f3ba
 
 ### Activating Kibi relational connection between DisGeNet index and Wikidata index based on ncbigene identifier, to find Paget disease related associations.
 
-![](https://lh6.googleusercontent.com/4BV7fX_jXcj81koRXBDvW7PtamxXi_zSoZAF_QCooeu8JZM6PDhAj7u51IV2EB5TSZdJv-MnQtmOuPg=w1291-h894-rw)
+![](https://lh3.googleusercontent.com/HmF3maPQnK-ClM2gCptCQCJmJYEAFQ7kJkJ4ROGEiooqNTEDIV8GNv_bFeuxWv5rCOUPg9VtAi27UXI=w1160-h883)
 
 #### Corresponding documents are selected in the Wikidata index !
 
-![](https://lh6.googleusercontent.com/4BV7fX_jXcj81koRXBDvW7PtamxXi_zSoZAF_QCooeu8JZM6PDhAj7u51IV2EB5TSZdJv-MnQtmOuPg=w1291-h894-rw)
+![](https://lh3.googleusercontent.com/FNVsVrJ9yp-nYhIdeTU8sJApQg5gc1F7hEIj2pPd0AtiA2E7hpIg6r-07HppvpCz1_QAT8vAzVg-6DU=w1160-h883)
