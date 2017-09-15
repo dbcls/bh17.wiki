@@ -22,7 +22,7 @@
 
 ## Day 2
 
-- Disucussed GlycoSuite RDF development (daisuke, julien, jerven) 
+- ### Disucussed GlycoSuite RDF development (daisuke, julien, jerven) 
   - Glycosylation site including in Glycosuite database.
   - We drew position graph for make sample RDF.
 
@@ -30,7 +30,7 @@
 <img src="https://user-images.githubusercontent.com/4487545/30324048-8bdc0d96-97fa-11e7-9d10-6f23db21b2dc.JPG" width="420px">
 <img src="https://user-images.githubusercontent.com/4487545/30324283-721b6658-97fb-11e7-8bcc-cf46288de2f6.JPG" width="420px">
 
-- Development sample RDF (Saccharide, Glycosylation site, Protein)
+- ### Development sample RDF (Saccharide, Glycosylation site, Protein)
 
 ```
 @prefix glycan: <http://purl.jp/bio/12/glyco/glycan#> .
@@ -93,12 +93,12 @@ gcp:730
 
 <img src="https://user-images.githubusercontent.com/4487545/30335134-7efe883e-981c-11e7-9aea-9cec167c3c07.png" width="520px">
 
-- SNFG Legend Generator
+- ### SNFG Legend Generator
   - Create Legend Generator docker image done
   - Generator can create PowerPoint file, but all function does not work
   - Sample System deploy at [RINGS2](https://rings.glycoinfo.org/snfg_legend_generator/new)
 
-- Immune Epitope Database (IEDB) links to GlyuTouCan
+- ### Immune Epitope Database (IEDB) links to GlyuTouCan
   1. convert to WURCS done. 
   2. mapping ChEBI and GlyTouCan done.
 
