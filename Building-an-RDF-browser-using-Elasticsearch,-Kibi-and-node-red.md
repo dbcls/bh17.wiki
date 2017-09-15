@@ -1,3 +1,6 @@
+## Participants
+François Belleau, 2010 Biohacker
+
 # Objective
 
 For year we have been building data store exposed as linked data.  One main problem about semantic web adoption by researchers is the lack of convivial software to analyse life science data in RDF. The goal of this project is to illustrate the potential of the popular data analysis tool Kibana and Elasticsearch.
