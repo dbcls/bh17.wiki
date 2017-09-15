@@ -52,7 +52,7 @@
 * We plan to release the initial version via NBD RDF portal by the end of this year.
 
 ### The scheme of the iMethyl RDF
-![](https://user-images.githubusercontent.com/3634902/30468733-d80d5efc-9a27-11e7-8e81-2bc28650758f.png)
+![](https://user-images.githubusercontent.com/3634902/30470521-0e2a35e8-9a30-11e7-8719-633b49a84ed8.png)
 
 
 
