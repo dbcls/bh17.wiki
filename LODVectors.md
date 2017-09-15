@@ -138,7 +138,7 @@ The response is structured in two parts: meta and results. The meta field contai
       "prov:generatedAt": "2017-09-15T02:15:04+0000",
       "api:errors": [],
       "api:warnings": ["No results found."],
-      "sapi:resultCount": 0
+      "api:resultCount": 0
      }
 
 Additionally, we developed a [JSON-LD context file](https://github.com/bio-ontology-research-group/lodvectors/blob/master/apidocs/lodvector.jsonld) in order to expand this JSON response into triples. 
