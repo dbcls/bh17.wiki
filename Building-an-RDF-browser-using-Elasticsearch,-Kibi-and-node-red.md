@@ -20,11 +20,13 @@ The first thing to be done was installing...
 
 # Day 2, Upload DisGeNet associations and Wikidata Homo sapiens gene in ES
 
-# Day 3, Upload GO and Geneid from Bio2RDF into ES
+# Day 3, Upload GO from Ontobee and OMIM from Bio2RDF into ES
 
-# day 4 Build Kibana user interface
+# day 4 Build Kib user interface
 
-http://vps146209.vps.ovh.ca/goto/422d25e4e8a9ddeb080a3ba1bf7fc46b
+http://vps146209.vps.ovh.ca/goto/cec8f5d474926905c6b5ae2aaad5f3ba
+
+![](https://lh4.googleusercontent.com/II243VFKha4sZIUzZTLnOudiYU5vHsj5NOUPDu-_eMaHNea09jX2iJHNeVr0ztwqDePVgdk1=w1920-h947)
 
 
 
