@@ -265,7 +265,7 @@ SNFG Legend Generator prototype done! [click here](https://rings.glycoinfo.org/s
 - Using the same dataset of glycoproteins from UniProt, mapped to Reactome pathways: 
     - 7446 Genes
     - 1771 Pathways
-
+![Reactome Pathways](https://www.dropbox.com/s/14ypg1zkf26kizl/reactomePathways091817.png?raw=1)
 
 ### Analysis of metagenome glycogenes
 
