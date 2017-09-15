@@ -58,7 +58,7 @@ SNFG Legend Generator prototype done! [click here](https://rings.glycoinfo.org/s
 
 ### KEGG Pathways and genes (Kiyoko, with help from Susumu Goto)
 
-- Extracted [33,134 glycoproteins(glycoproteinlist) from UniProt (SPARQL'd entries with Glycosylation annotations)
+- Extracted [33,134 glycoproteins](glycoproteinlist) from UniProt (SPARQL'd entries with Glycosylation annotations)
 - Mapped them to KEGG Genes: 9674 unmapped
 - Extracted the pathways with which the mapped KEGG genes were associated
 
