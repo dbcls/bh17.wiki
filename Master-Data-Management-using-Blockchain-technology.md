@@ -79,7 +79,7 @@ Open source blockchain code bases
 ---------------------------------
 
 #### Hyperledger
-<img align="right" src="https://avatars3.githubusercontent.com/u/7657900?v=4&s=100">
+<img align="right" alt="(c) hyperledger" src="https://avatars3.githubusercontent.com/u/7657900?v=4&s=100">
 "Hyperledger is an open source collaborative effort created to advance cross-industry blockchain technologies. It is a global collaboration, hosted by The Linux Foundation, including leaders in finance, banking, Internet of Things, supply chains, manufacturing and Technology. That is what Hyperledger is about – communities of software developers building blockchain frameworks and platforms."
 
 - https://github.com/hyperledger
@@ -89,7 +89,7 @@ Open source blockchain code bases
 
 ---
 #### Ethereum
-<img align="right" src="https://avatars1.githubusercontent.com/u/6250754?v=4&s=100">
+<img align="right" alt="(c) ethereum" src="https://avatars1.githubusercontent.com/u/6250754?v=4&s=100">
 "Ethereum is a decentralized platform that runs smart contracts: applications that run exactly as programmed without any possibility of downtime, censorship, fraud or third party interference. These apps run on a custom built blockchain, an enormously powerful shared global infrastructure that can move value around and represent the ownership of property. This enables developers to create markets, store registries of debts or promises, move funds in accordance with instructions given long in the past (like a will or a futures contract) and many other things that have not been invented yet, all without a middle man or counterparty risk."
 
 - https://github.com/ethereum
@@ -97,7 +97,7 @@ Open source blockchain code bases
 
 ---
 #### Storj
-<img align="right" src="https://avatars1.githubusercontent.com/u/6308081?v=4&s=100">
+<img align="right" alt="(c) storj" src="https://avatars1.githubusercontent.com/u/6308081?v=4&s=100">
 "We are passionate about decentralization, and we love free and open-source software. Our mission is to rethink cloud storage, to provide the security, privacy, and transparency it’s missing. That's why we are building an open-source cloud platform, that aim to fundamentally change the way people and devices own data."
 
 - https://github.com/Storj
@@ -105,7 +105,7 @@ Open source blockchain code bases
 
 ---
 #### Sia
-<img align="right" src="https://avatars3.githubusercontent.com/u/7471422?v=4&s=100">
+<img align="right" alt="(c) sia" src="https://avatars3.githubusercontent.com/u/7471422?v=4&s=100">
 "Sia splits apart, encrypts, and distributes your files across a decentralized network. Since you hold the keys, you own your data. No outside company can access or control your files, unlike traditional cloud storage providers. Using the Sia blockchain, Sia creates a decentralized storage marketplace in which hosts compete for your business – this leads to the lowest possible prices. Renters pay using Siacoin, which can also be mined and traded."
 
 - https://github.com/nebulouslabs
