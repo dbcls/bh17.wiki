@@ -220,6 +220,11 @@ gcp:285
 
 ## GlyTouCan updates
 
+### PubChem integration TODO
+- add WURCS 2.0 strings into PubChem
+- analysis of saccharides to determine definition of "what is a glycan?"
+
+
 ### Immune Epitope Database (IEDB), ChEBI integration
 
 <img src="https://user-images.githubusercontent.com/2530360/30465347-904d493a-9a11-11e7-84c1-e451b9f14c15.png">
