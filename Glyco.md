@@ -203,9 +203,9 @@ gcp:285
 
 # **[Summary](#summary)**
 ## Participants
- - Kiyoko F. Aoki-Kinoshita, Masaaki Shiota, Shinichi Higashimoto, Julien Mariethoz, Daisuke Shinmachi, Issaku Yamada, Evan Bolton
+ - Kiyoko F. Aoki-Kinoshita, Masaaki (Marcus) Shiota, Shinichi Higashimoto, Julien Mariethoz, Daisuke Shinmachi, Issaku Yamada, Evan Bolton
 
-## GlyConnect RDFization
+## GlyConnect RDFization (Julien, Daisuke, with help from Kiyoko, Issaku, Jerven and Nuria)
 - Data model is defined, incl. templates
 - Linking to GlyTouCan, Uniprot, Uberon, DiseaseOntology, Pubmed, Cellosaurus
   - Discussed with Jerven express fuzzy glycosylation site by FALDO
@@ -214,7 +214,7 @@ gcp:285
 
 <img src="https://user-images.githubusercontent.com/4487545/30466815-6d5e020c-9a1b-11e7-8d50-27eb321026b1.png" width="600px">
 
-## SNFG Legend Generator
+## SNFG Legend Generator (Shinichi)
 
 SNFG Legend Generator prototype done! [click here](https://rings.glycoinfo.org/snfg_legend_generator/new)
 1. Select symbols, options( rows, cols, name format ) 
@@ -224,7 +224,7 @@ SNFG Legend Generator prototype done! [click here](https://rings.glycoinfo.org/s
 <img src="https://user-images.githubusercontent.com/18185831/30467699-8d3a91c0-9a21-11e7-93e7-fec0141a730f.png" width="500px">
 
 
-## GlyCosmos server setup
+## GlyCosmos server setup (Marcus)
 
 - build the website prototype for GlyCosmos Portal with the Ruby on Rails
     - User Login system (added social network authentication)
@@ -237,12 +237,12 @@ SNFG Legend Generator prototype done! [click here](https://rings.glycoinfo.org/s
 
 ## Omics integration
 
-### PubChem integration TODO
+### PubChem integration Plan (Evan, Issaku, Kiyoko)
 - add WURCS 2.0 strings into PubChem
 - analysis of saccharides to determine definition of "what is a glycan?"
 
 
-### Immune Epitope Database (IEDB), ChEBI integration
+### Immune Epitope Database (IEDB), ChEBI integration (Issaku, Kiyoko)
 #### ChEBI ID <-> GlyTouCan ID
 1. Download SDFile from ChEBI website
 2. Modify SDFile (replace “*, R1, R2, R3, R4, R5, R6” to “R”)
@@ -251,17 +251,18 @@ SNFG Legend Generator prototype done! [click here](https://rings.glycoinfo.org/s
   
 * Registered structures: 18,067 glycan structures
 
-#### IEDB ID <-> GlyTouCan ID
-* 1,908 entries were mapped.
+#### IEDB ID <-> GlyTouCan ID <-> GlycoEpitope ID (Issaku, Kiyoko)
+* 1,908 entries were mapped to GlyTouCan IDs.
 
 <img src="https://user-images.githubusercontent.com/2530360/30467555-526d043e-9a20-11e7-9b80-ad95ec95005a.png">
 
+* Among those, 78 GlycoEpitope entries were mapped.
 
-### GlycoEpitope 
+### GlycoEpitope (Kiyoko, Shujiro)
  
 - now provides links to GlyTouCan [example](http://www.glycoepitope.jp/epitopes/1)
 
-### KEGG Pathways and genes
+### KEGG Pathways and genes (Kiyoko, with help from Susumu Goto)
 
 - Extracted 33,134 glycoproteins from UniProt (SPARQL'd entries with Glycosylation annotations)
 - Mapped them to KEGG Genes: 9674 unmapped
@@ -277,15 +278,15 @@ SNFG Legend Generator prototype done! [click here](https://rings.glycoinfo.org/s
 01212  |Fatty acid metabolism
 01230  |Biosynthesis of amino acids
 
-### Reactome pathways and genes
+### Reactome pathways and genes (Kiyoko)
 - Using the same dataset of glycoproteins from UniProt, mapped to Reactome pathways: 
     - 7446 Genes
     - 1771 Pathways
 ![Reactome Pathways](https://www.dropbox.com/s/14ypg1zkf26kizl/reactomePathways091817.png?raw=1)
 
-### Analysis of metagenome glycogenes
+### Analysis of metagenome glycogenes (Kiyoko, Shujiro)
 
-- Okuda obtained table of glycogenes and metagenome samples containing them from MicrobeDB.jp
+- Shujiro obtained table of glycogenes and metagenome samples containing them from MicrobeDB.jp
 - Used ClustVis (with pain) to cluster the glycogenes and samples
 ![PCA](https://www.dropbox.com/s/d3zq9nvibtt5uua/clustvisPCA.png?raw=1)
 ![heatmap](https://www.dropbox.com/s/yxxgi930erszr2y/metagenome_heatmap.png?raw=1)
@@ -332,20 +333,20 @@ K12982
 01110  |Biosynthesis of secondary metabolites
 
 
-### Noctua
+### Noctua (Kiyoko, Seth)
 
 - Discussed with Seth usage of [Noctua](https://github.com/geneontology/noctua) 
 - Consider as Glycan-related Pathway editor/visualizer for GlyCosmos
 
-### Lipids
+### Lipids (Kiyoko, Jerven)
 
 - Discussed with Jerven possibility of linking with SwissLipids once it is RDFized
 
-### PubAnnotation
+### PubAnnotation (Kiyoko, Jin-Dong)
 
 - [GlycoGene DataBase (GGDB)](http://acgg.asia/db/ggdb/) data and PubAnnotation
 
-## Protocols
+## Protocols (Kiyoko, Alex)
 
 - [GlycoPOD](http://jcggdb.jp/GlycoPOD/protocolListShow) and SmartProtocols
 
