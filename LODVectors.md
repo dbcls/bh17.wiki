@@ -15,6 +15,8 @@ https://github.com/bio-ontology-research-group/lodvectors/
 
 http://biohackathon.org/d3sparql/d3lod4ml.html
 
+(Please do not run large queries on this; please don't use during presentation)
+
 ### Queries to run
 
 Use some high-level BP classes as labels (`sensory perception`, `glycolisation`, `apoptosis`, `behavior`):
