@@ -217,7 +217,7 @@ gcp:285
 
 ### Immune Epitope Database (IEDB), ChEBI integration
 
-<img src="https://user-images.githubusercontent.com/2530360/30464863-067539ae-9a0f-11e7-8bc9-1cf555b25b8f.png">
+<img src="https://user-images.githubusercontent.com/2530360/30465347-904d493a-9a11-11e7-84c1-e451b9f14c15.png">
 
 
 ### GlycoEpitope 
