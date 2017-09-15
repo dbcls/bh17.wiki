@@ -228,8 +228,8 @@ gcp:285
 - Okuda obtained table of glycogenes and metagenome samples containing them from MicrobeDB.jp
 - Used ClustVis (with pain) to cluster the glycogenes and samples
 - Among the results, PCA found, for example, the following samples that were close:
--- [SRS257021](http://microbedb.jp/MDB/search/?q1=SRS257021&q1_cat=sample&q1_param_srs_id=SRS257021)
--- [SRS265996](http://microbedb.jp/MDB/search/?q1=SRS265996&q1_cat=sample&q1_param_srs_id=SRS265996)
+* [SRS257021](http://microbedb.jp/MDB/search/?q1=SRS257021&q1_cat=sample&q1_param_srs_id=SRS257021)
+* [SRS265996](http://microbedb.jp/MDB/search/?q1=SRS265996&q1_cat=sample&q1_param_srs_id=SRS265996)
 
 ### Noctua
 
