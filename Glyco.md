@@ -231,6 +231,8 @@ gcp:285
 
 - Okuda obtained table of glycogenes and metagenome samples containing them from MicrobeDB.jp
 - Used ClustVis (with pain) to cluster the glycogenes and samples
+![PCA](https://www.dropbox.com/s/d3zq9nvibtt5uua/clustvisPCA.png?raw=1)
+![heatmap](https://www.dropbox.com/s/yxxgi930erszr2y/metagenome_heatmap.png?raw=1)
 - Among the results, PCA found, for example, the following samples that were close, both having "Biosynthesis of amino acids" and
 "Carbon metabolism" as high-scoring functions:
     - [SRS257021](http://microbedb.jp/MDB/search/?q1=SRS257021&q1_cat=sample&q1_param_srs_id=SRS257021)
