@@ -80,7 +80,7 @@ SNFG Legend Generator prototype done! [click here](https://rings.glycoinfo.org/s
 
 ### Analysis of metagenome glycogenes (Kiyoko, Shujiro)
 
-- Shujiro obtained table of glycogenes and metagenome samples containing them from MicrobeDB.jp
+- Shujiro obtained [table](microbeDBglycogenes) of glycogenes and metagenome samples containing them from MicrobeDB.jp
 - Used [ClustVis](http://biit.cs.ut.ee/clustvis/) (with some frustration) to cluster the glycogenes and samples
 ![PCA](https://www.dropbox.com/s/d3zq9nvibtt5uua/clustvisPCA.png?raw=1)
 ![heatmap](https://www.dropbox.com/s/yxxgi930erszr2y/metagenome_heatmap.png?raw=1)
