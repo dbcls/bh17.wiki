@@ -123,6 +123,7 @@ Open source blockchain code bases
 - https://hyperledger-fabric.readthedocs.io
 - Easy to install
 - Very good documentation (e.g. tutorials, videos, examples) -- non-Life Science example :-(
+- Examples simulating a blockchain network
 - Supported by Linux Foundation
 - Network is implemented using Go language, clients are (for example) in JavaScript/Node.js
 
