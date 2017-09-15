@@ -16,6 +16,8 @@ https://github.com/bio-ontology-research-group/lodvectors/
 http://biohackathon.org/d3sparql/d3lod4ml.html
 
 ### Queries to run
+
+Use some high-level BP classes as labels (`sensory perception`, `glycolisation`, `apoptosis`, `behavior`):
 ```
 PREFIX up:<http://purl.uniprot.org/core/> 
 PREFIX rdf:<http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
