@@ -38,9 +38,9 @@ Feel free to use this to meet people or ask anything to the organizers.
 
 * [[LOD Surfer]]
 
-* [[Master Data Management using Blockchain technology]]
-
 * [[LODVectors]]
+
+* [[Master Data Management using Blockchain technology]]
 
 * [[ML-Phenotype-Data]]
 
