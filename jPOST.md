@@ -15,11 +15,12 @@
 ![screenshot2](https://www.dropbox.com/s/bf2ube7z0iazoel/admin_04.png?raw=1)
 - Develop a TogoStanza to map the quantitative values of proteins to the KEGG Pathway map: underway (Yuki Moriya)
 ![screenshot](https://drive.google.com/uc?export=view&id=0B_NAUKeuU1pmM296a25tekxvcFE)
+
 ## Day 4
 * Discuss proteogenomics interface for the jPOST database
 * Possibility using IVG for BAM and proBAM/proBED
 * Discuss missing protein search
-![developed interfaces](https://www.dropbox.com/s/co97og1ghlh9azq/jPOSTdb_slice.pptx?dl=0)
+[developed interfaces](https://www.dropbox.com/s/co97og1ghlh9azq/jPOSTdb_slice.pptx?dl=0)
 
 ## Day 5
 - Leave for the HUPO conference in Dublin
