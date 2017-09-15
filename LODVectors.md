@@ -7,6 +7,10 @@
 * Michel Dumontier (SMART API, Elasticsearch index/vector search)
 * Robert Hoehndorf (backend)
 
+### Aim
+
+Determine if Knowledge Graph Embeddings can enable novel, useful applications in the Semantic Web.
+
 ### Code
 
 https://github.com/bio-ontology-research-group/lodvectors/
