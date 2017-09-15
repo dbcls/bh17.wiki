@@ -54,6 +54,8 @@ Feel free to use this to meet people or ask anything to the organizers.
 
 * [[Data  Integration of Geological Science and Genome Science ]]
 
+*[[https://github.com/NuriaQueralt/BioHackathon/tree/master/bh17/rare_disease_graph]]
+
 - Create your project page on this wiki and put a link here
 
 ## Schedule at a glance
