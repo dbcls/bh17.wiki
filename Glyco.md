@@ -219,6 +219,10 @@ gcp:285
 
 ### Noctua
 
+### PubAnnotation
+
+- [GlycoGene DataBase (GGDB)](http://acgg.asia/db/ggdb/) data and PubAnnotation
+
 ## Protocols
 
 - [GlycoPOD](http://jcggdb.jp/GlycoPOD/protocolListShow) and SmartProtocols
