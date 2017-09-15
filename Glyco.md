@@ -214,3 +214,11 @@ gcp:285
 - now provides links to GlyTouCan [example](http://www.glycoepitope.jp/epitopes/1)
 
 ## Glyco-Pathway and glyco-gene integration
+
+### KEGG
+
+### Noctua
+
+## Protocols
+
+- [GlycoPOD](http://jcggdb.jp/GlycoPOD/protocolListShow) and SmartProtocols
