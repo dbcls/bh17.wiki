@@ -1,5 +1,3 @@
-# MEO-EnvO Summary
-
 2017-09-15 by Shinya Suzuki
 
 # Urgent need (Note for Mori-san)
