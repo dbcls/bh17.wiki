@@ -7,8 +7,6 @@
 
 ## Projects
 
-* Images
-  * plant trait recognition and FLOPO
-
+* Plant trait image recognition
 * [[LODVectors]]
 
