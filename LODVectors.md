@@ -130,15 +130,15 @@ We hold vectors in an Elasticsearch instance with the [Elastic Vector Scoring](h
 
 We used the [smartAPI specification](https://github.com/SmartAPI/smartAPI-Specification/blob/OpenAPI.next/versions/3.0.0.md) to generate an Open API v3 compatible description: [file](https://raw.githubusercontent.com/bio-ontology-research-group/lodvectors/master/apidocs/smartapi3.yaml). We added this file to the [v3 compatible smartAPI registry](http://dev.smart-api.info/registry). The lodvector api can be now opened and tested with the [swagger UI](http://dev.smart-api.info/ui/?url=https://raw.githubusercontent.com/bio-ontology-research-group/lodvectors/master/apidocs/smartapi3.yaml). Try out the [example query](https://raw.githubusercontent.com/bio-ontology-research-group/lodvectors/master/apidocs/api_query_example.sparql) or just see the [response](https://raw.githubusercontent.com/bio-ontology-research-group/lodvectors/master/apidocs/api_response_example.json).
 
-The response is structured in two parts: meta and results. The meta field contains x elements
+The response is structured in two parts: meta and results. The meta field contains 6 elements
 
-     "meta": {
-      "smartapi:URLcalled": "http://...",
+     "api:meta": {
+      "api:URLcalled": "http://...",
       "prov:wasGeneratedBy": "https://github.com/bio-ontology-research-group/lodvectors/blob/master/tsne.groovy",
       "prov:generatedAt": "2017-09-15T02:15:04+0000",
-      "smartapi:errors": [],
-      "smartapi:warnings": ["No results found."],
-      "smartapi:resultCount": 0
+      "api:errors": [],
+      "api:warnings": ["No results found."],
+      "sapi:resultCount": 0
      }
 
 Additionally, we developed a [JSON-LD context file](https://github.com/bio-ontology-research-group/lodvectors/blob/master/apidocs/lodvector.jsonld) in order to expand this JSON response into triples. 
