@@ -176,6 +176,10 @@ gcp:285
 	foaf:primaryTopic <http://identifiers.org/uniprot/P19823>;
 	rdfs:seeAlso <http://purl.uniprot.org/uniprot/P19823>.
 ```
+- ### WURCS: Web3 Unique Representation of Carbohydrate Structures
+  - Testing MolFileToWURCS software with PubChem (Evan, Issaku)
+    - we discussed to see what in PubChem can have a computed WURCS2 string to better support Glycomics.
+      - (https://github.com/glycoinfo/MolfileToWURCS2.0/issues)
 
 ## Day 4
 
