@@ -89,7 +89,7 @@ API Documentation is available [here](http://dev.smart-api.info/ui/?url=https://
 
 ### Bugs
 
-Many!
+Many (it's a hackathon)!
 
 Known bugs include:
 * head of SPARQL JSON not complete
