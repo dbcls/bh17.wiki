@@ -1,5 +1,15 @@
 # jPOST project
 
+## Member
+- Shujiro Okuda
+- Yu Watanabe
+- Yuki Moriya
+- Shin Kawano
+- Akiyasu Yoshizawa
+- Satoshi Tanaka
+- Susumu Goto
+
+
 ## Day 1
 
 - Discussed GlyComb development integrating GlyTouCan and jPOST
@@ -25,3 +35,7 @@
 ## Day 5
 - Leave for the HUPO conference in Dublin
 - Print posters at DBCLS
+
+## Side work
+- Create KEGG DRUG & DISEASE RDF
+- diesase-gene, disease-drug, drug-target informaion
