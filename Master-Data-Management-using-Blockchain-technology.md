@@ -4,7 +4,7 @@ Master Data Management for Life Sciences using the Blockchain
 - Rutger Vos
 
 ### Keywords
-master data, ontologies, semantic web, linked data, blockchain, FAIR, data governance, data stewardship, life sciences.
+master data, ontologies, semantic web, linked data, blockchain, FAIR, data governance, data stewardship, life sciences, ownership
 
 Background
 ----------
