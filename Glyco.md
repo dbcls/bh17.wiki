@@ -208,7 +208,11 @@ gcp:285
 ## GlyConnect RDFization
 - Data model is defined, incl. templates
 - Linking to GlyTouCan, Uniprot, Uberon, DiseaseOntology, Pubmed, Cellosaurus
+  - Discussed with Jerven express fuzzy glycosylation site by FALDO
+  - Discussed with Nuria express disease that related glycan 
 - Scripting converter rdb2rdf
+
+<img src="https://user-images.githubusercontent.com/4487545/30466815-6d5e020c-9a1b-11e7-8d50-27eb321026b1.png" width="600px">
 
 ## SNFG Legend Generator
 
