@@ -205,6 +205,8 @@ gcp:285
 
 ## GlyCosmos server setup
 
+- User Login system
+
 ## GlyTouCan updates
 
 ### IEDB integration
@@ -213,9 +215,13 @@ gcp:285
  
 - now provides links to GlyTouCan [example](http://www.glycoepitope.jp/epitopes/1)
 
-## Glyco-Pathway and glyco-gene integration
+## Omics integration
 
-### KEGG
+### KEGG Pathways and genes
+
+- Extracted 33,134 glycoproteins from UniProt (SPARQL'd entries with Glycosylation annotations)
+- Mapped them to KEGG Genes: 9674 unmapped
+- Extracted the pathways with which the mapped KEGG genes were associated
 
 ### Noctua
 
