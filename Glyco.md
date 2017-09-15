@@ -206,7 +206,7 @@ gcp:285
  - Kiyoko F. Aoki-Kinoshita, Masaaki Shiota, Shinichi Higashimoto, Julien Mariethoz, Daisuke Shinmachi, Issaku Yamada, Evan Bolton
 
 ## GlyConnect RDFization
-- Data model is defined
+- Data model is defined, incl. templates
 - Linking to GlyTouCan, Uniprot, Uberon, DiseaseOntology, Pubmed, Cellosaurus
 - Scripting converter rdb2rdf
 
