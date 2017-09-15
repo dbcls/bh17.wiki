@@ -28,7 +28,5 @@ N/A
   - working on informal template spec for use in Noctua and GO
     - Examples: https://github.com/berkeleybop/bbop-manager-sparql/tree/master/examples
   - examples released in package
-
-#### TODO
-
-- [ ] Touch bases with Hirokazu Chiba (of SPANG) about SPARQL templates
+- [X] Touch bases with Hirokazu Chiba (of SPANG) about SPARQL templates
+  - Summary at: https://github.com/geneontology/go-graphstore/issues/9#issuecomment-329679387
