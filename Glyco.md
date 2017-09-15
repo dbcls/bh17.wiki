@@ -242,6 +242,16 @@ SNFG Legend Generator prototype done! [click here](https://rings.glycoinfo.org/s
 
 
 ### Immune Epitope Database (IEDB), ChEBI integration
+#### ChEBI ID <-> GlyTouCan ID
+1. Download SDFile from ChEBI website
+2. Modify SDFile (replace “*, R1, R2, R3, R4, R5, R6” to “R”)
+3. SDFile -> WURCS using "MolfileToWURCS" software
+4. WURCS -> GlyTouCan ID using GlyTouCan Client CLI (GTCC(http://code.glytoucan.org/system/cli/#glytoucan-client-cli))
+  
+* Registered structures: 18,067 glycan structures
+
+#### IEDB ID <-> GlyTouCan ID
+* 1,908 entries were mapped.
 
 <img src="https://user-images.githubusercontent.com/2530360/30467555-526d043e-9a20-11e7-9b80-ad95ec95005a.png">
 
