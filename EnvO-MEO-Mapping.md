@@ -46,7 +46,8 @@
 
 1. Folk [EnvO](https://github.com/EnvironmentOntology/envo)
 2. Open a file like ```foodon_terms.txt``` in```/src/envo/imports/```
-2-1. If there is no corresponding file for the ontology, submit an issue to EnvO and get authorization
+
+    2-1. If there is no corresponding file for the ontology, submit an issue to EnvO and get authorization
 3. Enter the URI of the target ontology and its own label in the file
 4. Submit PullRequests
 5. Make it Merge on EnvO side
