@@ -237,11 +237,6 @@ SNFG Legend Generator prototype done! [click here](https://rings.glycoinfo.org/s
 
 ## Omics integration
 
-### PubChem integration Plan (Evan, Issaku, Kiyoko)
-- add WURCS 2.0 strings into PubChem
-- analysis of saccharides to determine definition of "what is a glycan?"
-
-
 ### Immune Epitope Database (IEDB), ChEBI integration (Issaku, Kiyoko)
 #### ChEBI ID <-> GlyTouCan ID
 1. Download SDFile from ChEBI website
@@ -332,6 +327,10 @@ K12982
 |----|----|
 01100  |Metabolic pathways
 01110  |Biosynthesis of secondary metabolites
+
+### PubChem integration Plan (Evan, Issaku, Kiyoko)
+- add WURCS 2.0 strings into PubChem
+- analysis of saccharides to determine definition of "what is a glycan?"
 
 
 ### Noctua (Kiyoko, Seth)
