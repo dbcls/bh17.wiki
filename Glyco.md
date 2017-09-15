@@ -219,6 +219,9 @@ gcp:285
 
 ### Noctua
 
+- Discussed with Seth usage of [Noctua](https://github.com/geneontology/noctua) 
+- Consider as Glycan-related Pathway editor/visualizer for GlyCosmos
+
 ### PubAnnotation
 
 - [GlycoGene DataBase (GGDB)](http://acgg.asia/db/ggdb/) data and PubAnnotation
