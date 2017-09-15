@@ -1,5 +1,5 @@
 ## Member
-* Tsuyoshi Hachiiya
+* Tsuyoshi Hachiya
 * Natsuko O. Shinozaki
 * Yoko Okabbeppu
 * Shuichi Kawashima
