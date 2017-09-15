@@ -36,9 +36,8 @@ http://vps146209.vps.ovh.ca/goto/cec8f5d474926905c6b5ae2aaad5f3ba
 
 The tabulated, text oriented and graphic user interface for the 4 database mashup.
 
-![](https://lh4.googleusercontent.com/II243VFKha4sZIUzZTLnOudiYU5vHsj5NOUPDu-_eMaHNea09jX2iJHNeVr0ztwqDePVgdk1=w1920-h947)
-
+![](https://lh5.googleusercontent.com/OQjaG0NfpZiPj6NF32F-gfD1I6jN_bNzULlN9zgT1czxjQQ1zQYjyz_QYko1CTm98pfTMEm5=w1920-h947)
 Node-red workflow to copy Bio2RDF's OMIM into ES
 
-![](https://lh5.googleusercontent.com/ixSN4-ZSbSXbTkOJ3vr8VQUtIKHbqXZ_VhyfX9_WavPSOqPcz4Z2h0gnZsahc9x1bmcGnTOC=w1920-h947)
+![](https://lh3.googleusercontent.com/0DFkzjoFxWrmot1mxB2rMpVLaGSxpB8liekgUU4oCD-WIWkEsTPDKB-TqNj3UXOaJQIqOb7L=w1920-h947)
 
