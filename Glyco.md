@@ -8,6 +8,7 @@
 - Linking to GlyTouCan, Uniprot, Uberon, DiseaseOntology, Pubmed, Cellosaurus
   - Discussed with Jerven express fuzzy glycosylation site by FALDO
   - Discussed with Nuria express disease that related glycan 
+  - [figure link](https://drive.google.com/file/d/0B7nGV-AVo-dmTWE4SnExWXNrMlU/view?usp=sharing)
 - Scripting converter rdb2rdf
 
 <img src="https://user-images.githubusercontent.com/4487545/30466815-6d5e020c-9a1b-11e7-8d50-27eb321026b1.png" width="600px">
