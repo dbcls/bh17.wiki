@@ -213,7 +213,10 @@ gcp:285
 
 ## GlyTouCan updates
 
-### IEDB integration
+### GlyTouCan, Immune Epitope Database (IEDB), ChEBI integration
+
+<img src="https://user-images.githubusercontent.com/2530360/30464863-067539ae-9a0f-11e7-8bc9-1cf555b25b8f.png">
+
 
 ### GlycoEpitope 
  
