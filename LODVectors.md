@@ -22,6 +22,10 @@ Similarity is computed using [cosine similarity](https://en.wikipedia.org/wiki/C
 
 We hold vectors in an Elasticsearch instance with the [Elastic Vector Scoring](https://github.com/MLnick/elasticsearch-vector-scoring) plugin. Cosine similarity and retrieval of most similar vectors is performed through an Elasticsearch query.
 
-### Implementation
+### Generation of meta-data
 
-Most code implemented in Groovy and available at https://github.com/bio-ontology-research-group/lodvectors
+Michel: please add 
+
+### Implementation and availability
+
+Most code implemented in Groovy and available at https://github.com/bio-ontology-research-group/lodvectors under 2-clause BSD license.
