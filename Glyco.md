@@ -201,7 +201,7 @@ gcp:285
 
 #### Assessment of KEGG Pathways and related metadata to integrate into GlyCosmos
 
-# **Summary**
+# **[Summary](#summary)**
 ## Participants
  - Kiyoko F. Aoki-Kinoshita, Masaaki Shiota, Shinichi Higashimoto, Julien Mariethoz, Daisuke Shinmachi, Issaku Yamada, Evan Bolton
 
