@@ -98,7 +98,7 @@ gcp:730
   - Generator can create PowerPoint file, but all function does not work
   - Sample System deploy at [RINGS2](https://rings.glycoinfo.org/snfg_legend_generator/new)
 
-- ### Immune Epitope Database (IEDB) links to GlyuTouCan
+- ### Immune Epitope Database (IEDB) links to GlyTouCan
   1. convert to WURCS done. 
   2. mapping ChEBI and GlyTouCan done.
 
@@ -236,6 +236,9 @@ SNFG Legend Generator prototype done! [click here](https://rings.glycoinfo.org/s
       - (https://github.com/glycoinfo/MolfileToWURCS2.0/issues)
 
 ## Omics integration
+### GlycoEpitope (Kiyoko, Shujiro)
+ 
+- now provides links to GlyTouCan [example](http://www.glycoepitope.jp/epitopes/1)
 
 ### Immune Epitope Database (IEDB), ChEBI integration (Issaku, Kiyoko)
 #### ChEBI ID <-> GlyTouCan ID
@@ -253,9 +256,6 @@ SNFG Legend Generator prototype done! [click here](https://rings.glycoinfo.org/s
 
 * Among those, 78 GlycoEpitope entries were mapped to 248 IEDB entries (duplicates because same epitopes in different organisms)
 
-### GlycoEpitope (Kiyoko, Shujiro)
- 
-- now provides links to GlyTouCan [example](http://www.glycoepitope.jp/epitopes/1)
 
 ### KEGG Pathways and genes (Kiyoko, with help from Susumu Goto)
 
