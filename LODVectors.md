@@ -15,10 +15,6 @@ https://github.com/bio-ontology-research-group/lodvectors/
 
 http://biohackathon.org/d3sparql/d3lod4ml.html
 
-### Documentation
-
-API Documentation is available [here](http://dev.smart-api.info/ui/?url=https://raw.githubusercontent.com/bio-ontology-research-group/lodvectors/master/apidocs/smartapi3.yaml)
-
 ### Queries to run
 
 Use some high-level BP classes as labels (`sensory perception`, `glycolisation`, `apoptosis`, `behavior`):
@@ -81,6 +77,16 @@ FILTER(?evidence IN (eco:269, eco:314 ,eco:353, eco:315, eco:316, eco:270, eco:2
   }
 }
 ```
+
+### Documentation
+
+API Documentation is available [here](http://dev.smart-api.info/ui/?url=https://raw.githubusercontent.com/bio-ontology-research-group/lodvectors/master/apidocs/smartapi3.yaml)
+
+### Example API call
+
+* [live](http://jagannath.pdn.cam.ac.uk:31337/sim.groovy?query=http://purl.uniprot.org/uniprot/Q8IUI3&type=sim&smart=true)
+* [cached response](https://raw.githubusercontent.com/bio-ontology-research-group/lodvectors/master/apidocs/api_response_example.json)
+
 ### Bugs
 
 Many!
