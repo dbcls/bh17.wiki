@@ -226,7 +226,7 @@ SNFG Legend Generator prototype done! [click here](https://rings.glycoinfo.org/s
 
 ## GlyCosmos server setup (Marcus)
 
-- build the website prototype for GlyCosmos Portal with the Ruby on Rails
+- build the website prototype for GlyCosmos Portal with Ruby on Rails
     - User Login system (added social network authentication)
     - GlyComb Repository prototype (able to upload an Excel or CSV file)
 
@@ -282,7 +282,7 @@ SNFG Legend Generator prototype done! [click here](https://rings.glycoinfo.org/s
 ### Analysis of metagenome glycogenes (Kiyoko, Shujiro)
 
 - Shujiro obtained table of glycogenes and metagenome samples containing them from MicrobeDB.jp
-- Used ClustVis (with pain) to cluster the glycogenes and samples
+- Used [ClustVis](http://biit.cs.ut.ee/clustvis/) (with some frustration) to cluster the glycogenes and samples
 ![PCA](https://www.dropbox.com/s/d3zq9nvibtt5uua/clustvisPCA.png?raw=1)
 ![heatmap](https://www.dropbox.com/s/yxxgi930erszr2y/metagenome_heatmap.png?raw=1)
 - Among the results, PCA found, for example, the following samples that were close, both having "Biosynthesis of amino acids" and
