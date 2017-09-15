@@ -226,7 +226,8 @@ SNFG Legend Generator prototype done! [click here](https://rings.glycoinfo.org/s
 
 ## GlyCosmos server setup
 
-- User Login system
+- build the website prototype for GlyCosmos Portal with the Ruby on Rails
+    - User Login system
 
 ## WURCS: Web3 Unique Representation of Carbohydrate Structures
   - Testing MolFileToWURCS software with PubChem (Evan, Issaku)
