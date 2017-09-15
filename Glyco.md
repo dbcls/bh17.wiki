@@ -215,7 +215,7 @@ gcp:285
 
 ## GlyTouCan updates
 
-### GlyTouCan, Immune Epitope Database (IEDB), ChEBI integration
+### Immune Epitope Database (IEDB), ChEBI integration
 
 <img src="https://user-images.githubusercontent.com/2530360/30464863-067539ae-9a0f-11e7-8bc9-1cf555b25b8f.png">
 
@@ -288,6 +288,12 @@ K12982
 
 - [GlycoGene DataBase (GGDB)](http://acgg.asia/db/ggdb/) data and PubAnnotation
 
+## WURCS: Web3 Unique Representation of Carbohydrate Structures
+  - Testing MolFileToWURCS software with PubChem (Evan, Issaku)
+    - we discussed to see what in PubChem can have a computed WURCS2 string to better support Glycomics.
+      - (https://github.com/glycoinfo/MolfileToWURCS2.0/issues)
+
 ## Protocols
 
 - [GlycoPOD](http://jcggdb.jp/GlycoPOD/protocolListShow) and SmartProtocols
+
