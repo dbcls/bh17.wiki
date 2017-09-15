@@ -16,17 +16,29 @@ Finally, I will use Kibi stack from the Siren company instead of Kibana, because
 
 # Day 1, Install a KIBI + Elasticsearch (ES) and node-red server
 
-The first thing to be done was installing...
+The first thing to be done was installing the tools 
+* https://support.siren.solutions/support/solutions/folders/17000068159
+*https://nodered.org/docs/getting-started/installation
 
 # Day 2, Upload DisGeNet associations and Wikidata Homo sapiens gene in ES
 
+Data extracted with node-red from DisGeNet sparql endpoint and Wikidata LDF API.
+
 # Day 3, Upload GO from Ontobee and OMIM from Bio2RDF into ES
 
-# day 4 Build Kib user interface
+Data extracted with node-red from Bio2RDF and Ontobee SPARQL endpoints.
+
+# day 4 Build Kibana user interface in Kibi
+
+The demo web site 
 
 http://vps146209.vps.ovh.ca/goto/cec8f5d474926905c6b5ae2aaad5f3ba
 
+The tabulated, text oriented and graphic user interface for the 4 database mashup.
+
 ![](https://lh4.googleusercontent.com/II243VFKha4sZIUzZTLnOudiYU5vHsj5NOUPDu-_eMaHNea09jX2iJHNeVr0ztwqDePVgdk1=w1920-h947)
 
+Node-red workflow to copy Bio2RDF's OMIM into ES
 
+![](https://lh5.googleusercontent.com/ixSN4-ZSbSXbTkOJ3vr8VQUtIKHbqXZ_VhyfX9_WavPSOqPcz4Z2h0gnZsahc9x1bmcGnTOC=w1920-h947)
 
