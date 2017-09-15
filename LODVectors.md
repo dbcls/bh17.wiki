@@ -84,7 +84,7 @@ API Documentation is available [here](http://dev.smart-api.info/ui/?url=https://
 
 ### Example API call
 
-* [live](http://jagannath.pdn.cam.ac.uk:31337/sim.groovy?query=http://purl.uniprot.org/uniprot/Q8IUI3&type=sim&smart=true)
+* [live similarity search](http://jagannath.pdn.cam.ac.uk:31337/sim.groovy?query=http://purl.uniprot.org/uniprot/Q8IUI3&type=sim&smart=true)
 * [cached response](https://raw.githubusercontent.com/bio-ontology-research-group/lodvectors/master/apidocs/api_response_example.json)
 
 ### Bugs
