@@ -49,8 +49,8 @@ Application: bio-blockchain
 The simplest application is perhaps a series of data exchange transactions where the participants transform (enrich/analyze/filter) data in an agreed upon manner. This will involve the following steps:
 
 1. [create](https://hyperledger-fabric.readthedocs.io/en/latest/build_network.html) a decentralized network
-2. [query](https://hyperledger-fabric.readthedocs.io/en/latest/write_first_app.html#querying-the-ledger) the ledger ![query](https://hyperledger-fabric.readthedocs.io/en/latest/_images/QueryingtheLedger.png)
-3. [update](https://hyperledger-fabric.readthedocs.io/en/latest/write_first_app.html#updating-the-ledger) the ledger ![update](https://hyperledger-fabric.readthedocs.io/en/latest/_images/RunningtheSample.png)
+2. [query](https://hyperledger-fabric.readthedocs.io/en/latest/write_first_app.html#querying-the-ledger) the ledger ![query](https://hyperledger-fabric.readthedocs.io/en/latest/_images/QueryingtheLedger.png) _(source: [hyperledger](https://www.hyperledger.org/))_
+3. [update](https://hyperledger-fabric.readthedocs.io/en/latest/write_first_app.html#updating-the-ledger) the ledger ![update](https://hyperledger-fabric.readthedocs.io/en/latest/_images/RunningtheSample.png) _(source: [hyperledger](https://www.hyperledger.org/))_
 
 ### Quantifying knowledge
 
