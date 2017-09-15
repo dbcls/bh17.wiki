@@ -25,4 +25,4 @@ This is a continuation of work from BH16, BLAH3, and other previous work. Docume
 
 ### Afterward
 
-User/authorization transference continue to be issues in online annotation apps. It seems that some of the use cases of PubAnnotation are somewhat closer to Noctua use cases than previously; there may be more opportunity to work towards a loose affiliation along the lines of LALA (i.e. fruitful talk with Jin-Dong and Seth about what their doing these days and why).
+User/authorization transference continues to be an issue in online annotation apps. It seems that some of the use cases of PubAnnotation are somewhat closer to Noctua use cases than previously; there may be more opportunity to work towards a loose affiliation along the lines of LALA (i.e. fruitful talk with Jin-Dong and Seth about what their doing these days and why).
