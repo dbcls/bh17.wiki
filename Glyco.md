@@ -218,7 +218,7 @@ gcp:285
     - we discussed to see what in PubChem can have a computed WURCS2 string to better support Glycomics.
       - (https://github.com/glycoinfo/MolfileToWURCS2.0/issues)
 
-## GlyTouCan updates
+## Omics integration
 
 ### PubChem integration TODO
 - add WURCS 2.0 strings into PubChem
@@ -233,8 +233,6 @@ gcp:285
 ### GlycoEpitope 
  
 - now provides links to GlyTouCan [example](http://www.glycoepitope.jp/epitopes/1)
-
-## Omics integration
 
 ### KEGG Pathways and genes
 
