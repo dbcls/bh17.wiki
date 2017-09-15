@@ -56,6 +56,8 @@ Feel free to use this to meet people or ask anything to the organizers.
 
 * [Variant Facts](https://github.com/buske/variant-subscription-service)
 
+* [[Building an RDF browser using Elasticsearch, Kibi and node red]]
+
 - Create your project page on this wiki and put a link here
 
 ## Schedule at a glance
