@@ -8,9 +8,19 @@
 * Employ Machine Learning to extract trait data from on a plant image collection [(ImageClef/LifeClef contest data 2014)](http://www.imageclef.org/2014/lifeclef/plant)
 * Avoid training an entire DL net from the scratch by using ConvNet pretrained on a generic, sufficiently large and feature-rich data set (e.g. [ImageNet contest data](http://www.image-net.org)
 * For a demo within the technical limitations of the BioHackathon, use _light-weight _ architectures like ResNet-18 and SqueezeNet with a comparatively small number of parameters as provided by pytorch's [torchvision.models package](https://github.com/pytorch/vision/tree/master/torchvision/models)
-### reset classifier layer to cover problem domain (views of close-up, fruit, flower etc.)
 
-### Using ConvNet as a fixed feature vector
+### Reset classifier layer to cover problem domain (views of close-up, fruit, flower etc.)
+    (layer4): Sequential (
+          (0): BasicBlock (
+             (conv1): Conv2d(256, 512, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)
+         
+          [...]
+  
+       (avgpool): AvgPool2d (size=7, stride=7, padding=0, ceil_mode=False, count_include_pad=True)
+         (fc): Linear (512 -> 6)
+      )
+
+### Using ConvNet as a fixed feature extractor
 (ImageClef 2014 PlantTrait Data / Distro after removement of Scans)
 
     ('Entire', Counter({'Flower': 264, 'Leaf': 136, 'Entire': 98, 'Fruit': 37, 'Stem': 26, 'Branch': 18}))
