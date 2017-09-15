@@ -243,7 +243,7 @@ SNFG Legend Generator prototype done! [click here](https://rings.glycoinfo.org/s
 
 ### Immune Epitope Database (IEDB), ChEBI integration
 
-<img src="https://user-images.githubusercontent.com/2530360/30465347-904d493a-9a11-11e7-84c1-e451b9f14c15.png">
+<img src="https://user-images.githubusercontent.com/2530360/30467555-526d043e-9a20-11e7-9b80-ad95ec95005a.png">
 
 
 ### GlycoEpitope 
