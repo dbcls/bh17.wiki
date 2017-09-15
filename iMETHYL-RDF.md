@@ -45,6 +45,8 @@
   * CD4+ T cell http://purl.obolibrary.org/obo/CL_0000624 (24,037,541 CpGs)
 
 ## Scheme
+![](https://user-images.githubusercontent.com/3634902/30468733-d80d5efc-9a27-11e7-8e81-2bc28650758f.png)
+
 * Use faldo to describe chromosomal position
 * bbb
 * ccc
