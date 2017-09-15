@@ -20,7 +20,7 @@
 * Discuss proteogenomics interface for the jPOST database
 * Possibility using IVG for BAM and proBAM/proBED
 * Discuss missing protein search
-[developed interfaces](https://www.dropbox.com/s/co97og1ghlh9azq/jPOSTdb_slice.pptx?dl=0)
+* [developed interfaces (ppt)](https://www.dropbox.com/s/co97og1ghlh9azq/jPOSTdb_slice.pptx?dl=0)
 
 ## Day 5
 - Leave for the HUPO conference in Dublin
