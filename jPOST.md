@@ -10,10 +10,10 @@
 - Susumu Goto
 
 ## Summary
-- Repository admin mode: almost done (Yu Watanabe) (Day 3)
-- TogoStanza to map the quantitative values of proteins to the KEGG Pathway map (Yuki Moriya) (Day 3)
+- Repository admin mode (Yu Watanabe) (Day 3)
+- Database interface (Yuki Moriya)
+-- [developed interfaces (ppt)](https://www.dropbox.com/s/co97og1ghlh9azq/jPOSTdb_slice.pptx?raw=1)
 - Discussed with Glycoinformatics group about integrating ms data repositories (Day 1)
-- [developed interfaces (ppt)](https://www.dropbox.com/s/co97og1ghlh9azq/jPOSTdb_slice.pptx?raw=1)
 
 
 ## Day 1
