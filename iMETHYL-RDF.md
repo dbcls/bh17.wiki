@@ -15,7 +15,7 @@
 ## Aim of this BH
 
 * Currently the iMethyl database can be accessed via JBrowse. 
-* In this Hackathon, we will create the RDFized summary data and submit it to the NBDC RDF Portal.
+* We will create the RDFized summary data and submit it to the NBDC RDF Portal.
 
 
 ## Data
@@ -44,12 +44,19 @@
   * Monocyte http://purl.obolibrary.org/obo/CL_0000576 (23,941,843 CpGs)
   * CD4+ T cell http://purl.obolibrary.org/obo/CL_0000624 (24,037,541 CpGs)
 
-## Scheme
+
+## Results
+
+* We discussed how to represent the summary data of CpG methylation and created the draft RDF model like below.
+* The draft version of the RDF has been developed based on the RDF model.
+* We plan to release the initial version vis NBD RDF portal by the end of this year.
+
+### The scheme of the iMethyl RDF
 ![](https://user-images.githubusercontent.com/3634902/30468733-d80d5efc-9a27-11e7-8e81-2bc28650758f.png)
 
-* Use faldo to describe chromosomal position
-* bbb
-* ccc
+* Use purl.jp for the resource of iMethyl.
+* Use FALDO to describe chromosomal position
+* We 
 
 ## Learning about RDF
 * Thanks to Okabeppu-san, we learned about RDF as described in the below link  
