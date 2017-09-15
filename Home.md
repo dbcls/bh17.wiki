@@ -52,6 +52,8 @@ Feel free to use this to meet people or ask anything to the organizers.
 
 * [Variant Facts](https://github.com/buske/variant-subscription-service)
 
+* [[Data  Integration of Geological Science and Genome Science ]]
+
 - Create your project page on this wiki and put a link here
 
 ## Schedule at a glance
