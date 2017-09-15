@@ -12,6 +12,8 @@ Our aim was to explore some of the novel applications that vector-based represen
 
 We use the t-SNE method to project a set of vectors into 2D space so that they can be plotted. If labels are provided for the nodes (and their corresponding vectors), the labels can be visualized through node colors.
 
-For visualization, we use D3SPARQL.
+For visualization, we use the [D3SPARQL](http://biohackathon.org/d3sparql/) Scatterplot package.
 
-### 
+### Similarity
+
+Similarity is computed using [cosine similarity](https://en.wikipedia.org/wiki/Cosine_similarity) between vectors.
