@@ -7,6 +7,6 @@
 
 ## Projects
 
-* Plant trait image recognition
+* [[ML Phenotype Data]]
 * [[LODVectors]]
 
