@@ -16,6 +16,8 @@ Feel free to use this to meet people or ask anything to the organizers.
 
 * [BH17 topics](http://tinyurl.com/bh17topics)
 
+* [[Data  Integration of Geological Science and Genome Science ]]
+
 * [[EnvO MEO Mapping]]
 
 * [[FAIR metrics|fairmetrics]]
@@ -40,6 +42,10 @@ Feel free to use this to meet people or ask anything to the organizers.
 
 * [[LODVectors]]
 
+* [[ML-Phenotype-Data]]
+
+* [[Neuro-symbolic learning on a rare disease oriented graph for drug repurposing]]
+
 * [[Noctua SPARQL Interactions]]
 
 * [[Open Data Journal]]
@@ -48,13 +54,7 @@ Feel free to use this to meet people or ask anything to the organizers.
 
 * [[TrainingRDF]]
 
-* [[ML-Phenotype-Data]]
-
 * [Variant Facts](https://github.com/buske/variant-subscription-service)
-
-* [[Data  Integration of Geological Science and Genome Science ]]
-
-* [[Neuro-symbolic learning on a rare disease oriented graph for drug repurposing]]
 
 - Create your project page on this wiki and put a link here
 
