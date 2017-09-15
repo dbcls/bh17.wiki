@@ -4,7 +4,7 @@
 
 * **Upload the ontology file of MEO to** http://purl.jp **so that it can be referenced from the URI**
 * Although MEO's classes are referred from EnvO, its URIs are dead link
-* Map classes relation with [Google Spread Sheet (only visible for Mori-san, Pier and me)](https://docs.google.com/spreadsheets/d/1UZ4Wk322_Jy3u6f7EEoUyJCMhD1SvY_KXyVKFe8Ojtk/edit#gid=1461191841)
+* Map classes relation with [Google Spread Sheet (only visible for Mori-san, Pier and me for now)](https://docs.google.com/spreadsheets/d/1UZ4Wk322_Jy3u6f7EEoUyJCMhD1SvY_KXyVKFe8Ojtk/edit#gid=1461191841)
 
 # About the system
 
@@ -12,61 +12,62 @@
 
 ![ENVO-MEO.png](https://lh3.googleusercontent.com/lRyoBgBrbdP5qvpyD_EywbgbrtwbOhgsqT5t278rVJP7wLOSE3jVTsubJ0aclEoJjaaTgMfcbq6u5A=s0)
 
-* Manage word semantics with EnvO
-* Words used in MEO are separated from EnvO and exported to
-* These exported words are able to restructure as MEO for analysis and research purposes
-* At this time, each class of MEO has ID of both MEO and EnvO
-* If there are words we want to add, EnvO-team can exports these words from EnvO or other ontologies like FoodOn
+* Manage the strict semantics and cross-linking with other ontologies with EnvO
+* EnvO will maintain a subset for MEO, sharing governance / co-developing with the MEO team
+* MEO will import and restructure this subset, relaxing the strict semantics to better suit the analytical objectives in MicrobeDB.jp. It will maintain EnvO URIs on the terms, to allow it to remain linked to the domain ontology and all other resources that link to it. 
+* At this time, each class of MEO has ID/URI of both MEO and EnvO
+* If there are classes we want to add, EnvO-team/MEO-EnvO-team can create these classes in EnvO or import them from other ontologies like FoodOn.
 
-## Add words
+## Adding classes
 
 * We add new words not only to MEO but to EnvO
     * Submitting an issue to github
-* Since EnvO focuses on the macro environment mainly, sometimes we have to submit issue to other ontologies for habitat that  is specific to microorganisms
+* Some of the classes we need will be available in other domain ontologies so we will submit issues to their trackers and import their content into the envoMeo subset. For example:
     * Food: [FoodOn](https://github.com/FoodOntology/foodon)
-    * Animal part: [UBERON](https://github.com/obophenotype/uberon)
-        * [FAO](http://sig.biostr.washington.edu/projects/fm/AboutFM.html) may also be good, but it seems that it is not suitable because there is no upper ontology
-    * UBERON and FAO are likely to be merged in the future
+    * Animal parts: [UBERON](https://github.com/obophenotype/uberon)
+    * Fungal parts: [FAO](http://sig.biostr.washington.edu/projects/fm/AboutFM.html) may also be good, but it lacks alignment to an upper ontology
     * Plant parts: [PO](https://github.com/Planteome/plant-ontology)
-* State classes classified by MEO are handled as quality classes by EnvO
+* State classes classified by MEO are likely to be handled as quality (or maybe disposition) classes by OBO ontologies
 
 ## Specific procedure
 
 ### Google SpreadSheet
 
-* Write the URI of the external ontology in uri column
+* Relative to MEO, write the URI of the external ontology in uri column
 * NA value are inputted for classes not in EnvO
-    * If it is in EnvO and the semantics looks same, but the words are different, manually input the corresponding URI
+    * If it is in EnvO and the semantics looks same, but the labels are different, manually input the corresponding URI or simply import the term
     * If you can find it in an external ontology other than EnvO, please reference to ```Import / Export``` section
     * If you cannot find out it in external ontology, please reference to ```Issue submit``` section
 
 ### Import / Export
 
-* For words on other ontologies that you would like EnvO to include, follow the steps below to add it
+During this process, ENVO will concern itself with maintaining stricter semantics than MEO, and interlinking with other ontologies. This may take some time. Thus, temporary classes in MEO may be created (and later merged with requested ENVO classes, when they are created).
 
-1. Folk [EnvO](https://github.com/EnvironmentOntology/envo)
-2. Open a file like ```foodon_terms.txt``` in```/src/envo/imports/```
+* For classes in other ontologies that you would like EnvO to include, follow the steps below to add it
 
-    2-1. If there is no corresponding file for the ontology, submit an issue to EnvO and get authorization
-3. Enter the URI of the target ontology and its own label in the file
+1. Fork [EnvO](https://github.com/EnvironmentOntology/envo)
+2. Open a the files that drive the import routines, like ```foodon_terms.txt``` in```/src/envo/imports/```
+
+    2-1. If there is no corresponding file for the ontology, either submit an issue to EnvO to add it, or fork/submit a PR with the changes to the makefile and catalogue.
+3. In the respective terms.txt file, enter the URI of the target class and its own label as a comment
 4. Submit PullRequests
-5. Make it Merge on EnvO side
-6. Pier built EnvO, and corresponding classes are extracted from each ontology and become available through EnvO.
+5. Await review and it merge on EnvO side.
+6. Either wait for next EnvO release or, if classes are needed urgently, request an pre-release.
 7. You can import new classes to MEO!
 
 ### Issue submit
 
-* If you do not have it on other ontologies, submit Issue and have it added
-    * This is necessary for guaranteeing the validity of semantics (it makes the paper easier to write)
+* If you do not have a class that is in the domain of other ontologies, submit an Issue to those ontologies and have it added
+    * This is more likely to produce valid of semantics as the domain ontologists can work with it (it makes the paper easier to write)
 * Submit the issue in the following format.
     * [NTR: yokan and friends](https://github.com/FoodOntology/foodon/issues/30) : Submitted by Pier
 * For each element, the phrase to be described is as follows (the essential one is bold)
     * Issue title: NTR should be attached
     * **label**: Phrase to add
-    * **definition**: Definition of words
-        * You do not have to think about the definition yourself, you seem to be able to copy from public domain resources like Wikipedia (in the case of Yokan it did)
+    * **definition**: Textual definition in the genus differentia form (An A is a B which Cs)
+        * You do not have to think too deeply about the definition yourself, as the ontology developers will assist. Most of the time, a definition from public domain resources like Wikipedia (in the case of Yokan it did) or textbook definitions would be enough to start the issue.
         * Make it as Generic and accurate as possible
-    * xdbref: definition source that looks suitable to be annotated in the ontology
+    * dbxref: definition source that looks suitable to be annotated in the ontology
         * Decrease indent by one
     * exact / broad / narrow synonym: synonyms
     * subClassOf: expected superClass
