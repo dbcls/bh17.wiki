@@ -15,6 +15,10 @@ https://github.com/bio-ontology-research-group/lodvectors/
 
 http://biohackathon.org/d3sparql/d3lod4ml.html
 
+### Documentation
+
+API Documentation is available [here](http://dev.smart-api.info/ui/?url=https://raw.githubusercontent.com/bio-ontology-research-group/lodvectors/master/apidocs/smartapi3.yaml)
+
 ### Queries to run
 
 Use some high-level BP classes as labels (`sensory perception`, `glycolisation`, `apoptosis`, `behavior`):
