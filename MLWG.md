@@ -5,6 +5,7 @@
 [Please add your name here]
 * Rob
 * Michel
+* Núria
 
 ## Projects
 
@@ -12,4 +13,4 @@
 
 * [[ML Phenotype Data]]
 * [[LODVectors]]
-
+* [[Neuro-symbolic learning on a rare disease oriented graph for drug repurposing]]
