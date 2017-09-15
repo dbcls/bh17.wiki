@@ -1,4 +1,4 @@
-## View
+
 
 * Plant biodiversity data can only be used to their fullest potential when they are discoverable, effectively mobilised, referenceable, transparently cross-linked and employable for different purposes. 
 * Prospect of the task is automatically extracting trait data and linking these data, ontologies and vocabularies; and applying them to the representation and integration of plant traits.
@@ -34,6 +34,7 @@ Low layer feature vectors of the pre-trained ConvNet, which provide the basic bl
     ('Branch', Counter({'Flower': 290, 'Leaf': 217, 'Fruit': 109, 'Entire': 98, 'Stem': 79, 'Branch': 46}))
 
 ### 
-
+Now retrain model & evaluate on GPU for 24 epochs:
+![](https://github.com/cp-weiland/bh17/blob/master/accuracy.png)## View
       
 
