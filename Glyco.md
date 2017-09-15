@@ -327,6 +327,7 @@ K03693
 K03429
 K12982
 - These KOs map to the following pathways:
+
 |Pathway ID | Name |
 |----|----|
 01100  |Metabolic pathways
