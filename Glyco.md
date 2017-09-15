@@ -232,6 +232,8 @@ gcp:285
 - Mapped them to KEGG Genes: 9674 unmapped
 - Extracted the pathways with which the mapped KEGG genes were associated
 
+|Pathway ID | Name |
+|----|----|
 01100  |Metabolic pathways
 01110  |Biosynthesis of secondary metabolites
 01130  |Biosynthesis of antibiotics
