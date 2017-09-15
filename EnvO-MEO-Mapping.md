@@ -6,9 +6,9 @@
 * Although MEO's classes are referred from EnvO, its URIs are dead link
 * Map classes relation with [Google Spread Sheet (only visible for Mori-san, Pier and me)](https://docs.google.com/spreadsheets/d/1UZ4Wk322_Jy3u6f7EEoUyJCMhD1SvY_KXyVKFe8Ojtk/edit#gid=1461191841)
 
-## About the system
+# About the system
 
-### Overall picture
+## Overall picture
 
 ![ENVO-MEO.png](https://lh3.googleusercontent.com/lRyoBgBrbdP5qvpyD_EywbgbrtwbOhgsqT5t278rVJP7wLOSE3jVTsubJ0aclEoJjaaTgMfcbq6u5A=s0)
 
@@ -18,7 +18,7 @@
 * At this time, each class of MEO has ID of both MEO and EnvO
 * If there are words we want to add, EnvO-team can exports these words from EnvO or other ontologies like FoodOn
 
-### Add words
+## Add words
 
 * We add new words not only to MEO but to EnvO
     * Submitting an issue to github
@@ -89,9 +89,9 @@
 * I submitted [issue about new word addition](https://github.com/obo-behavior/behavior-ontology/issues/44) to NBO (with Pier)
     * [PR issued, merged](https://github.com/obo-behavior/behavior-ontology/pull/46)
 
-## What is likely to be needed in the foreseeable future
+# What is likely to be needed in the foreseeable future
 
-### Organize new data structure
+## Organize new data structure
 
 * Not all words in MEO are mapped to EnvO at 1:1
     * In the case of dice pork bacon, it will be told to use ```diced``` and ```pork bacon``` classed in FoodOn
@@ -110,7 +110,7 @@ It is correct. We have to develop proper data structure.
 
 ```
 
-### Building an automatic deploy system to purl.jp
+## Building an automatic deploy system to purl.jp
 
 * In order to be able to refer to the ontology file from Web, it would be better to automatically upload the latest version of MEO to purl.jp
 * If there is an API on purl.jp operated by NBDC, we can use git, CI system like TravisCI, jenkins or etc...
