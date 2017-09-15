@@ -207,7 +207,7 @@ gcp:285
 
 ## GlyTouCan updates
 
-### GlycoEpitope integration
+### IEDB integration
 
 ### GlycoEpitope 
  
