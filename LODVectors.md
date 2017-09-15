@@ -29,3 +29,11 @@ Michel: please add
 ### Implementation and availability
 
 Most code implemented in Groovy and available at https://github.com/bio-ontology-research-group/lodvectors under 2-clause BSD license.
+
+## Results
+
+### Visualization of SPARQL query results: visual classification of proteins
+
+### Similarity-based search
+
+### A FAIR and SMART API
