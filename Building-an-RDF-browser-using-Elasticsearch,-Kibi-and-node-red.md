@@ -37,10 +37,18 @@ The demo web site
 
 http://vps146209.vps.ovh.ca/goto/cec8f5d474926905c6b5ae2aaad5f3ba
 
-The tabulated, text oriented and graphic user interface for the 4 database mashup.
+#### The tabulated, text oriented and graphic user interface for the 4 database mashup.
 
 ![](https://lh5.googleusercontent.com/OQjaG0NfpZiPj6NF32F-gfD1I6jN_bNzULlN9zgT1czxjQQ1zQYjyz_QYko1CTm98pfTMEm5=w1920-h947)
-Node-red workflow to copy Bio2RDF's OMIM into ES
+
+### Node-red workflow to copy Bio2RDF's OMIM into ES
 
 ![](https://lh3.googleusercontent.com/0DFkzjoFxWrmot1mxB2rMpVLaGSxpB8liekgUU4oCD-WIWkEsTPDKB-TqNj3UXOaJQIqOb7L=w1920-h947)
 
+### Activating Kibi relational connection between DisGeNet index and Wikidata index based on ncbigene identifier, to find Paget disease related associations.
+
+![](https://lh6.googleusercontent.com/BcEV31ArYVn40W8V1vr3Q_RdulWwgHIZg9WqkoFrpLyWDkGRCl5GpHxj9m2Ox3COl-clJBqxP8EvZmA=w1291-h894-rw)
+
+#### Corresponding documents are selected in the Wikidata index !
+
+![](4BV7fX_jXcj81koRXBDvW7PtamxXi_zSoZAF_QCooeu8JZM6PDhAj7u51IV2EB5TSZdJv)
