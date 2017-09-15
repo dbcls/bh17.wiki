@@ -130,7 +130,11 @@ Additionally, we developed a [JSON-LD context file](https://github.com/bio-ontol
 
 ### Implementation and availability
 
-Most code implemented in Groovy and available at https://github.com/bio-ontology-research-group/lodvectors under 2-clause BSD license.
+Most code implemented in Groovy and available at https://github.com/bio-ontology-research-group/lodvectors under 2-clause BSD license. The code relies on the GroovySparql package, Elasticsearch and Elastic Vector Search, [t-SNE-JAVA](https://github.com/lejon/T-SNE-Java/tree/master/tsne-core), and Jetty as container for servlets.
+
+The API endpoints are
+* http://jagannath.pdn.cam.ac.uk:31337/sim.groovy
+* http://jagannath.pdn.cam.ac.uk:31337/tsne.groovy
 
 ## Results
 
