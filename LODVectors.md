@@ -133,12 +133,12 @@ We used the [smartAPI specification](https://github.com/SmartAPI/smartAPI-Specif
 The response is structured in two parts: meta and results. The meta field contains x elements
 
      "meta": {
+      "smartapi:URLcalled": "http://...",
       "prov:wasGeneratedBy": "https://github.com/bio-ontology-research-group/lodvectors/blob/master/tsne.groovy",
       "prov:generatedAt": "2017-09-15T02:15:04+0000",
-      "errors": [],
-      "warnings": ["No results found."],
-      "resultCount": 0,
-      "URLcalled": "http://..."
+      "smartapi:errors": [],
+      "smartapi:warnings": ["No results found."],
+      "smartapi:resultCount": 0
      }
 
 Additionally, we developed a [JSON-LD context file](https://github.com/bio-ontology-research-group/lodvectors/blob/master/apidocs/lodvector.jsonld) in order to expand this JSON response into triples. 
