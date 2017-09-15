@@ -16,7 +16,7 @@ https://github.com/bio-ontology-research-group/lodvectors/
 http://biohackathon.org/d3sparql/d3lod4ml.html
 
 ### Queries to run
-`
+```
 PREFIX up:<http://purl.uniprot.org/core/> 
 PREFIX rdf:<http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
 PREFIX rdfs:<http://www.w3.org/2000/01/rdf-schema#> 
@@ -74,7 +74,7 @@ FILTER(?evidence IN (eco:269, eco:314 ,eco:353, eco:315, eco:316, eco:270, eco:2
     }
   }
 }
-`
+```
 
 ## Background
 
