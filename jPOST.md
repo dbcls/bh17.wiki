@@ -13,9 +13,14 @@
 - Repository admin mode (Yu Watanabe) (Day 3)
 - Database interface (Yuki Moriya)
 -- [developed interfaces (ppt)](https://www.dropbox.com/s/co97og1ghlh9azq/jPOSTdb_slice.pptx?raw=1)
-- Discussed with Glycoinformatics group about integrating ms data repositories (Day 1)
+- Discussed with glycome info group about integrating ms data repositories (Day 1)
 
+### Side tasks related to KEGG
+- KEGG DRUG & DISEASE RDF
+- diesase-gene, disease-drug, drug-target informaion for disease-gene network machine learning
+- KEGG GLYCAN related collaboration with glycome info group
 
+ 
 ## Day 1
 
 - Discussed GlyComb development integrating GlyTouCan and jPOST
@@ -41,7 +46,3 @@
 ## Day 5
 - Leave for the HUPO conference in Dublin
 - Print posters at DBCLS
-
-## Side work
-- Create KEGG DRUG & DISEASE RDF
-- diesase-gene, disease-drug, drug-target informaion
