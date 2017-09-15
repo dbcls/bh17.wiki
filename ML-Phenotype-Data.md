@@ -21,6 +21,9 @@
       )
 
 ### Using ConvNet as a fixed feature extractor
+Low layer feature vectors of the pre-trained ConvNet, which provide the basic blocks of feature detection.
+![](https://github.com/cp-weiland/bh17/blob/master/vectors.png)
+
 (ImageClef 2014 PlantTrait Data / Distro after removement of Scans)
 
     ('Entire', Counter({'Flower': 264, 'Leaf': 136, 'Entire': 98, 'Fruit': 37, 'Stem': 26, 'Branch': 18}))
