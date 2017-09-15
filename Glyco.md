@@ -201,7 +201,7 @@ gcp:285
 
 #### Assessment of KEGG Pathways and related metadata to integrate into GlyCosmos
 
-# Summary
+# **Summary**
 ## Participants
  - Kiyoko F. Aoki-Kinoshita, Masaaki Shiota, Shinichi Higashimoto, Julien Mariethoz, Daisuke Shinmachi, Issaku Yamada, Evan Bolton
 
@@ -212,6 +212,11 @@ gcp:285
 ## GlyCosmos server setup
 
 - User Login system
+
+## WURCS: Web3 Unique Representation of Carbohydrate Structures
+  - Testing MolFileToWURCS software with PubChem (Evan, Issaku)
+    - we discussed to see what in PubChem can have a computed WURCS2 string to better support Glycomics.
+      - (https://github.com/glycoinfo/MolfileToWURCS2.0/issues)
 
 ## GlyTouCan updates
 
@@ -297,11 +302,6 @@ K12982
 ### PubAnnotation
 
 - [GlycoGene DataBase (GGDB)](http://acgg.asia/db/ggdb/) data and PubAnnotation
-
-## WURCS: Web3 Unique Representation of Carbohydrate Structures
-  - Testing MolFileToWURCS software with PubChem (Evan, Issaku)
-    - we discussed to see what in PubChem can have a computed WURCS2 string to better support Glycomics.
-      - (https://github.com/glycoinfo/MolfileToWURCS2.0/issues)
 
 ## Protocols
 
