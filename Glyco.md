@@ -228,6 +228,10 @@ gcp:285
 - Discussed with Seth usage of [Noctua](https://github.com/geneontology/noctua) 
 - Consider as Glycan-related Pathway editor/visualizer for GlyCosmos
 
+### Lipids
+
+- Discussed with Jerven possibility of linking with SwissLipids once it is RDFized
+
 ### PubAnnotation
 
 - [GlycoGene DataBase (GGDB)](http://acgg.asia/db/ggdb/) data and PubAnnotation
