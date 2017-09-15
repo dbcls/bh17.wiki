@@ -14,7 +14,7 @@
   - create Web Page done
   - creating generator docker image  
 
-- Immune Epitope Database (IEDB) links to GlyuTouCan
+- Immune Epitope Database (IEDB) links to GlyTouCan
   1. download molecular structure (sdfile) from ChEBI ftp-site (ftp://ftp.ebi.ac.uk/pub/databases/chebi/SDF/).
   2. convert to WURCS. 
   - ChEBI SDFile is not standard format, modified atomic symbols (R1, R2, R3, R4, R5, R#).
@@ -197,3 +197,20 @@ gcp:285
 
 #### Assessment of KEGG Pathways and related metadata to integrate into GlyCosmos
 
+# Summary
+
+## GlyConnect RDFization
+
+## SNFG Legend Generator
+
+## GlyCosmos server setup
+
+## GlyTouCan updates
+
+### GlycoEpitope integration
+
+### GlycoEpitope 
+ 
+- now provides links to GlyTouCan [example](http://www.glycoepitope.jp/epitopes/1)
+
+## Glyco-Pathway and glyco-gene integration
