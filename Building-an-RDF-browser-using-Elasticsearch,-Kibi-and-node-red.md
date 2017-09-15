@@ -18,7 +18,7 @@ Finally, I will use Kibi stack from the Siren company instead of Kibana, because
 
 The first thing to be done was installing the tools 
 * https://support.siren.solutions/support/solutions/folders/17000068159
-*https://nodered.org/docs/getting-started/installation
+* https://nodered.org/docs/getting-started/installation
 
 # Day 2, Upload DisGeNet associations and Wikidata Homo sapiens gene in ES
 
