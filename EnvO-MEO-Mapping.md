@@ -3,7 +3,7 @@
 # Urgent need (Note for Mori-san)
 
 * **Upload the ontology file of MEO to** http://purl.jp **so that it can be referenced from the URI**
-* Although MEO's classes are referred from EnvO, its URIs are dead link
+    * Although MEO's classes are referred from EnvO, its URIs are dead link
 * Map classes relation with [Google Spread Sheet (only visible for Mori-san, Pier and me for now)](https://docs.google.com/spreadsheets/d/1UZ4Wk322_Jy3u6f7EEoUyJCMhD1SvY_KXyVKFe8Ojtk/edit#gid=1461191841)
 
 # About the system
