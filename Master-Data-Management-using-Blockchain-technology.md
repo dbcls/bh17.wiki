@@ -122,9 +122,10 @@ Open source blockchain code bases
 ### Tested during the BH17
 - https://hyperledger-fabric.readthedocs.io
 - Easy to install
-- Very good documentation (e.g. tutorials, videos, examples)
+- Very good documentation (e.g. tutorials, videos, examples) -- non-Life Science example :-(
 - Supported by Linux Foundation
 - Network is implemented using Go language, clients are (for example) in JavaScript/Node.js
+
 
 Open questions and not yet tackled issues
 -----------------------------------------
