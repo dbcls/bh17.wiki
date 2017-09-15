@@ -8,7 +8,7 @@
 
 ## Projects
 
-[Please add your project here (indicate if this is a separate presentation of part of the joint presentation)]
+[Please add your project here (indicate if this is a separate presentation or should be part of the joint presentation)]
 
 * [[ML Phenotype Data]]
 * [[LODVectors]]
