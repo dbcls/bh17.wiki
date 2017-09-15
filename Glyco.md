@@ -1,4 +1,154 @@
-# Glyco BioHackathon Page
+# **[Glyco Summary](#summary)**
+
+## Participants
+ - Kiyoko F. Aoki-Kinoshita, Masaaki (Marcus) Shiota, Shinichi Higashimoto, Julien Mariethoz, Daisuke Shinmachi, Issaku Yamada, Evan Bolton
+
+## GlyConnect RDFization (Julien, Daisuke, with help from Kiyoko, Issaku, Jerven and Nuria)
+- Data model is defined, incl. templates
+- Linking to GlyTouCan, Uniprot, Uberon, DiseaseOntology, Pubmed, Cellosaurus
+  - Discussed with Jerven express fuzzy glycosylation site by FALDO
+  - Discussed with Nuria express disease that related glycan 
+- Scripting converter rdb2rdf
+
+<img src="https://user-images.githubusercontent.com/4487545/30466815-6d5e020c-9a1b-11e7-8d50-27eb321026b1.png" width="600px">
+
+## SNFG Legend Generator (Shinichi)
+
+SNFG Legend Generator prototype done! [click here](https://rings.glycoinfo.org/snfg_legend_generator/new)
+1. Select symbols, options( rows, cols, name format ) 
+<img src="https://user-images.githubusercontent.com/18185831/30439675-67af7c12-99af-11e7-9364-c586510e7b91.png" width="500px">
+
+2. Click submit. Legend PowerPoint file download!
+<img src="https://user-images.githubusercontent.com/18185831/30467699-8d3a91c0-9a21-11e7-93e7-fec0141a730f.png" width="500px">
+
+
+## GlyCosmos server setup (Marcus)
+
+- build the website prototype for GlyCosmos Portal with Ruby on Rails
+    - User Login system (added social network authentication)
+    - GlyComb Repository prototype (able to upload an Excel or CSV file)
+
+## WURCS: Web3 Unique Representation of Carbohydrate Structures
+  - Testing MolFileToWURCS software with PubChem (Evan, Issaku)
+    - we discussed to see what in PubChem can have a computed WURCS2 string to better support Glycomics.
+      - (https://github.com/glycoinfo/MolfileToWURCS2.0/issues)
+
+## Omics integration
+### GlycoEpitope (Kiyoko, Shujiro)
+ 
+- now provides links to GlyTouCan [example](http://www.glycoepitope.jp/epitopes/1)
+
+### Immune Epitope Database (IEDB), ChEBI integration (Issaku, Kiyoko)
+#### ChEBI ID <-> GlyTouCan ID
+1. Download SDFile from ChEBI website
+2. Modify SDFile (replace “*, R1, R2, R3, R4, R5, R6” to “R”)
+3. SDFile -> WURCS using "MolfileToWURCS" software
+4. WURCS -> GlyTouCan ID using GlyTouCan Client CLI (GTCC(http://code.glytoucan.org/system/cli/#glytoucan-client-cli))
+  
+* Registered structures: 18,067 glycan structures
+
+#### IEDB ID <-> GlyTouCan ID <-> GlycoEpitope ID (Issaku, Kiyoko)
+* 1,908 entries were mapped to GlyTouCan IDs.
+
+<img src="https://user-images.githubusercontent.com/2530360/30467555-526d043e-9a20-11e7-9b80-ad95ec95005a.png">
+
+* Among those, 78 GlycoEpitope entries were mapped to 248 IEDB entries (duplicates because same epitopes in different organisms)
+
+
+### KEGG Pathways and genes (Kiyoko, with help from Susumu Goto)
+
+- Extracted 33,134 glycoproteins from UniProt (SPARQL'd entries with Glycosylation annotations)
+- Mapped them to KEGG Genes: 9674 unmapped
+- Extracted the pathways with which the mapped KEGG genes were associated
+
+|Pathway ID | Name |
+|----|----|
+01100  |Metabolic pathways
+01110  |Biosynthesis of secondary metabolites
+01130  |Biosynthesis of antibiotics
+01200  |Carbon metabolism
+01210  |2-Oxocarboxylic acid metabolism
+01212  |Fatty acid metabolism
+01230  |Biosynthesis of amino acids
+
+### Reactome pathways and genes (Kiyoko)
+- Using the same dataset of glycoproteins from UniProt, mapped to Reactome pathways: 
+    - 7446 Genes
+    - 1771 Pathways
+![Reactome Pathways](https://www.dropbox.com/s/14ypg1zkf26kizl/reactomePathways091817.png?raw=1)
+
+### Analysis of metagenome glycogenes (Kiyoko, Shujiro)
+
+- Shujiro obtained table of glycogenes and metagenome samples containing them from MicrobeDB.jp
+- Used [ClustVis](http://biit.cs.ut.ee/clustvis/) (with some frustration) to cluster the glycogenes and samples
+![PCA](https://www.dropbox.com/s/d3zq9nvibtt5uua/clustvisPCA.png?raw=1)
+![heatmap](https://www.dropbox.com/s/yxxgi930erszr2y/metagenome_heatmap.png?raw=1)
+- Among the results, PCA found, for example, the following samples that were close, both having "Biosynthesis of amino acids" and
+"Carbon metabolism" as high-scoring functions:
+    - [SRS257021](http://microbedb.jp/MDB/search/?q1=SRS257021&q1_cat=sample&q1_param_srs_id=SRS257021)
+    - [SRS265996](http://microbedb.jp/MDB/search/?q1=SRS265996&q1_cat=sample&q1_param_srs_id=SRS265996)
+- KO List:
+K16153
+K00712
+K02853
+K11936
+K05946
+K12555
+K02844
+K03669
+K02841
+K02843
+K05365
+K12582
+K00721
+K16148
+K02846
+K00703
+K02527
+K07264
+K00748
+K03814
+K16055
+K02851
+K00694
+K05366
+K05367
+K00697
+K13688
+K02852
+K03693
+K03429
+K12982
+- These KOs map to the following pathways:
+
+|Pathway ID | Name |
+|----|----|
+01100  |Metabolic pathways
+01110  |Biosynthesis of secondary metabolites
+
+### PubChem integration Plan (Evan, Issaku, Kiyoko)
+- add WURCS 2.0 strings into PubChem
+- analysis of saccharides to determine definition of "what is a glycan?"
+
+
+### Noctua (Kiyoko, Seth)
+
+- Discussed with Seth usage of [Noctua](https://github.com/geneontology/noctua) 
+- Consider as Glycan-related Pathway editor/visualizer for GlyCosmos
+
+### Lipids (Kiyoko, Jerven)
+
+- Discussed with Jerven possibility of linking with SwissLipids once it is RDFized
+
+### PubAnnotation (Kiyoko, Jin-Dong)
+
+- [GlycoGene DataBase (GGDB)](http://acgg.asia/db/ggdb/) data and PubAnnotation
+
+### Protocols (Kiyoko, Alex)
+
+- [GlycoPOD](http://jcggdb.jp/GlycoPOD/protocolListShow) and SmartProtocols
+
+
 
 ## Day 1
 
@@ -200,153 +350,4 @@ gcp:285
   - 1,908 entries were mapped.
 
 #### Assessment of KEGG Pathways and related metadata to integrate into GlyCosmos
-
-# **[Summary](#summary)**
-## Participants
- - Kiyoko F. Aoki-Kinoshita, Masaaki (Marcus) Shiota, Shinichi Higashimoto, Julien Mariethoz, Daisuke Shinmachi, Issaku Yamada, Evan Bolton
-
-## GlyConnect RDFization (Julien, Daisuke, with help from Kiyoko, Issaku, Jerven and Nuria)
-- Data model is defined, incl. templates
-- Linking to GlyTouCan, Uniprot, Uberon, DiseaseOntology, Pubmed, Cellosaurus
-  - Discussed with Jerven express fuzzy glycosylation site by FALDO
-  - Discussed with Nuria express disease that related glycan 
-- Scripting converter rdb2rdf
-
-<img src="https://user-images.githubusercontent.com/4487545/30466815-6d5e020c-9a1b-11e7-8d50-27eb321026b1.png" width="600px">
-
-## SNFG Legend Generator (Shinichi)
-
-SNFG Legend Generator prototype done! [click here](https://rings.glycoinfo.org/snfg_legend_generator/new)
-1. Select symbols, options( rows, cols, name format ) 
-<img src="https://user-images.githubusercontent.com/18185831/30439675-67af7c12-99af-11e7-9364-c586510e7b91.png" width="500px">
-
-2. Click submit. Legend PowerPoint file download!
-<img src="https://user-images.githubusercontent.com/18185831/30467699-8d3a91c0-9a21-11e7-93e7-fec0141a730f.png" width="500px">
-
-
-## GlyCosmos server setup (Marcus)
-
-- build the website prototype for GlyCosmos Portal with Ruby on Rails
-    - User Login system (added social network authentication)
-    - GlyComb Repository prototype (able to upload an Excel or CSV file)
-
-## WURCS: Web3 Unique Representation of Carbohydrate Structures
-  - Testing MolFileToWURCS software with PubChem (Evan, Issaku)
-    - we discussed to see what in PubChem can have a computed WURCS2 string to better support Glycomics.
-      - (https://github.com/glycoinfo/MolfileToWURCS2.0/issues)
-
-## Omics integration
-### GlycoEpitope (Kiyoko, Shujiro)
- 
-- now provides links to GlyTouCan [example](http://www.glycoepitope.jp/epitopes/1)
-
-### Immune Epitope Database (IEDB), ChEBI integration (Issaku, Kiyoko)
-#### ChEBI ID <-> GlyTouCan ID
-1. Download SDFile from ChEBI website
-2. Modify SDFile (replace “*, R1, R2, R3, R4, R5, R6” to “R”)
-3. SDFile -> WURCS using "MolfileToWURCS" software
-4. WURCS -> GlyTouCan ID using GlyTouCan Client CLI (GTCC(http://code.glytoucan.org/system/cli/#glytoucan-client-cli))
-  
-* Registered structures: 18,067 glycan structures
-
-#### IEDB ID <-> GlyTouCan ID <-> GlycoEpitope ID (Issaku, Kiyoko)
-* 1,908 entries were mapped to GlyTouCan IDs.
-
-<img src="https://user-images.githubusercontent.com/2530360/30467555-526d043e-9a20-11e7-9b80-ad95ec95005a.png">
-
-* Among those, 78 GlycoEpitope entries were mapped to 248 IEDB entries (duplicates because same epitopes in different organisms)
-
-
-### KEGG Pathways and genes (Kiyoko, with help from Susumu Goto)
-
-- Extracted 33,134 glycoproteins from UniProt (SPARQL'd entries with Glycosylation annotations)
-- Mapped them to KEGG Genes: 9674 unmapped
-- Extracted the pathways with which the mapped KEGG genes were associated
-
-|Pathway ID | Name |
-|----|----|
-01100  |Metabolic pathways
-01110  |Biosynthesis of secondary metabolites
-01130  |Biosynthesis of antibiotics
-01200  |Carbon metabolism
-01210  |2-Oxocarboxylic acid metabolism
-01212  |Fatty acid metabolism
-01230  |Biosynthesis of amino acids
-
-### Reactome pathways and genes (Kiyoko)
-- Using the same dataset of glycoproteins from UniProt, mapped to Reactome pathways: 
-    - 7446 Genes
-    - 1771 Pathways
-![Reactome Pathways](https://www.dropbox.com/s/14ypg1zkf26kizl/reactomePathways091817.png?raw=1)
-
-### Analysis of metagenome glycogenes (Kiyoko, Shujiro)
-
-- Shujiro obtained table of glycogenes and metagenome samples containing them from MicrobeDB.jp
-- Used [ClustVis](http://biit.cs.ut.ee/clustvis/) (with some frustration) to cluster the glycogenes and samples
-![PCA](https://www.dropbox.com/s/d3zq9nvibtt5uua/clustvisPCA.png?raw=1)
-![heatmap](https://www.dropbox.com/s/yxxgi930erszr2y/metagenome_heatmap.png?raw=1)
-- Among the results, PCA found, for example, the following samples that were close, both having "Biosynthesis of amino acids" and
-"Carbon metabolism" as high-scoring functions:
-    - [SRS257021](http://microbedb.jp/MDB/search/?q1=SRS257021&q1_cat=sample&q1_param_srs_id=SRS257021)
-    - [SRS265996](http://microbedb.jp/MDB/search/?q1=SRS265996&q1_cat=sample&q1_param_srs_id=SRS265996)
-- KO List:
-K16153
-K00712
-K02853
-K11936
-K05946
-K12555
-K02844
-K03669
-K02841
-K02843
-K05365
-K12582
-K00721
-K16148
-K02846
-K00703
-K02527
-K07264
-K00748
-K03814
-K16055
-K02851
-K00694
-K05366
-K05367
-K00697
-K13688
-K02852
-K03693
-K03429
-K12982
-- These KOs map to the following pathways:
-
-|Pathway ID | Name |
-|----|----|
-01100  |Metabolic pathways
-01110  |Biosynthesis of secondary metabolites
-
-### PubChem integration Plan (Evan, Issaku, Kiyoko)
-- add WURCS 2.0 strings into PubChem
-- analysis of saccharides to determine definition of "what is a glycan?"
-
-
-### Noctua (Kiyoko, Seth)
-
-- Discussed with Seth usage of [Noctua](https://github.com/geneontology/noctua) 
-- Consider as Glycan-related Pathway editor/visualizer for GlyCosmos
-
-### Lipids (Kiyoko, Jerven)
-
-- Discussed with Jerven possibility of linking with SwissLipids once it is RDFized
-
-### PubAnnotation (Kiyoko, Jin-Dong)
-
-- [GlycoGene DataBase (GGDB)](http://acgg.asia/db/ggdb/) data and PubAnnotation
-
-## Protocols (Kiyoko, Alex)
-
-- [GlycoPOD](http://jcggdb.jp/GlycoPOD/protocolListShow) and SmartProtocols
 
