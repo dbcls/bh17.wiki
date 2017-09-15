@@ -237,6 +237,38 @@ gcp:285
 "Carbon metabolism" as high-scoring functions:
     - [SRS257021](http://microbedb.jp/MDB/search/?q1=SRS257021&q1_cat=sample&q1_param_srs_id=SRS257021)
     - [SRS265996](http://microbedb.jp/MDB/search/?q1=SRS265996&q1_cat=sample&q1_param_srs_id=SRS265996)
+- KO List:
+K16153
+K00712
+K02853
+K11936
+K05946
+K12555
+K02844
+K03669
+K02841
+K02843
+K05365
+K12582
+K00721
+K16148
+K02846
+K00703
+K02527
+K07264
+K00748
+K03814
+K16055
+K02851
+K00694
+K05366
+K05367
+K00697
+K13688
+K02852
+K03693
+K03429
+K12982
 
 ### Noctua
 
