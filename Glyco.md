@@ -104,7 +104,7 @@ gcp:730
 
 ## Day 3
 
-- Developed fuzzy glycosylation site RDF
+- ### Developed fuzzy glycosylation site RDF
 
 ```
 @prefix glycan: <http://purl.jp/bio/12/glyco/glycan#> .
