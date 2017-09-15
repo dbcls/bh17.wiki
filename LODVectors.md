@@ -106,6 +106,10 @@ Our aim was to explore some of the novel applications that vector-based represen
 
 ## Methods
 
+### Vectors
+
+We used the vectors generated from (human) UniProt entries by the lod4ml project.
+
 ### Visualization
 
 We use the t-SNE method to project a set of vectors into 2D space so that they can be plotted. If labels are provided for the nodes (and their corresponding vectors), the labels can be visualized through node colors.
