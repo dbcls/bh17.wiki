@@ -1,6 +1,4 @@
-Data Integration of Earth Science and Genome Science
-
-Participants: Takeshi Kawashima
+# Participants: Takeshi Kawashima
 Supported by Hirokazu Chiba, Susumu Goto, Shuichi Kawashima, Haruo Suzuki, Naohisa Goto, Julien Mariethoz
 
 Description: In order to elucidate the adaptation of the organisms to environmental changes on the earth, it is necessary to combine evolutionary biology and geological science from various viewpoints. In this project, following in the past BioHackathon, I will explore an method for integrally handling the branching age of genome sequence and stratigraphic age of geology. 
