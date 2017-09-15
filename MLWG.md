@@ -1,4 +1,4 @@
-# Machine Learning Working Group
+# Machine Learning and Applications
 
 ## Members
 
