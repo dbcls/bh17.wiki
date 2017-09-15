@@ -251,7 +251,7 @@ SNFG Legend Generator prototype done! [click here](https://rings.glycoinfo.org/s
 
 <img src="https://user-images.githubusercontent.com/2530360/30467555-526d043e-9a20-11e7-9b80-ad95ec95005a.png">
 
-* Among those, 78 GlycoEpitope entries were mapped.
+* Among those, 78 GlycoEpitope entries were mapped to 248 IEDB entries (duplicates because same epitopes in different organisms)
 
 ### GlycoEpitope (Kiyoko, Shujiro)
  
