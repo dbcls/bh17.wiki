@@ -253,6 +253,12 @@ gcp:285
 01212  |Fatty acid metabolism
 01230  |Biosynthesis of amino acids
 
+### Reactome pathways and genes
+- Using the same dataset of glycoproteins from UniProt, mapped to Reactome pathways: 
+    - 7446 Genes
+    - 1771 Pathways
+
+
 ### Analysis of metagenome glycogenes
 
 - Okuda obtained table of glycogenes and metagenome samples containing them from MicrobeDB.jp
