@@ -13,7 +13,8 @@
 - Repository admin mode (Yu Watanabe) (Day 3)
 - Database interface (Yuki Moriya)
 -- [developed interfaces (ppt)](https://www.dropbox.com/s/co97og1ghlh9azq/jPOSTdb_slice.pptx?raw=1)
-- Discussed with glycome info group about integrating ms data repositories (Day 1)
+- Proteogenomics: Possibility of using IGV for BAM, ProBAM and ProBED.
+- Glycoproteomics: Discussed with glycome info group about integrating ms data repositories (Day 1)
 
 ### Side tasks related to KEGG
 - KEGG DRUG & DISEASE RDF
