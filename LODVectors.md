@@ -17,3 +17,11 @@ For visualization, we use the [D3SPARQL](http://biohackathon.org/d3sparql/) Scat
 ### Similarity
 
 Similarity is computed using [cosine similarity](https://en.wikipedia.org/wiki/Cosine_similarity) between vectors.
+
+### Indexing and computation of similarity
+
+We hold vectors in an Elasticsearch instance with the [Elastic Vector Scoring](https://github.com/MLnick/elasticsearch-vector-scoring) plugin. Cosine similarity and retrieval of most similar vectors is performed through an Elasticsearch query.
+
+### Implementation
+
+Most code implemented in Groovy and available at https://github.com/bio-ontology-research-group/lodvectors
