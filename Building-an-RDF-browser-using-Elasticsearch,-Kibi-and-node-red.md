@@ -28,7 +28,7 @@ Data extracted with node-red from DisGeNet sparql endpoint and Wikidata LDF API.
 
 Data extracted with node-red from Bio2RDF and Ontobee SPARQL endpoints.
 
-# day 4 Build Kibana user interface in Kibi
+# Day 4 Build Kibana user interface in Kibi
 
 The demo web site 
 
