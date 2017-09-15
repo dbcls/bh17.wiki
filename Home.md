@@ -54,7 +54,7 @@ Feel free to use this to meet people or ask anything to the organizers.
 
 * [[TrainingRDF]]
 
-* [Variant Facts](https://github.com/buske/variant-subscription-service)
+* [Variant Facts](https://github.com/buske/variant-subscription-service) - live at (http://variantfacts.com)
 
 * [[Building an RDF browser using Elasticsearch, Kibi and node red]]
 
