@@ -232,6 +232,14 @@ gcp:285
 - Mapped them to KEGG Genes: 9674 unmapped
 - Extracted the pathways with which the mapped KEGG genes were associated
 
+01100  |Metabolic pathways
+01110  |Biosynthesis of secondary metabolites
+01130  |Biosynthesis of antibiotics
+01200  |Carbon metabolism
+01210  |2-Oxocarboxylic acid metabolism
+01212  |Fatty acid metabolism
+01230  |Biosynthesis of amino acids
+
 ### Analysis of metagenome glycogenes
 
 - Okuda obtained table of glycogenes and metagenome samples containing them from MicrobeDB.jp
