@@ -11,7 +11,7 @@
   - [figure link](https://drive.google.com/file/d/0B7nGV-AVo-dmTWE4SnExWXNrMlU/view?usp=sharing)
 - Scripting converter rdb2rdf
 
-<img src="https://user-images.githubusercontent.com/4487545/30466815-6d5e020c-9a1b-11e7-8d50-27eb321026b1.png" width="600px">
+<img src="https://user-images.githubusercontent.com/4487545/30468557-01ebd42a-9a27-11e7-8828-c37626bca14a.png" width="600px">
 
 ## SNFG Legend Generator (Shinichi)
 
