@@ -60,7 +60,7 @@ SNFG Legend Generator prototype done! [click here](https://rings.glycoinfo.org/s
 
 - Extracted [33,134 glycoproteins](glycoproteinlist) from UniProt (SPARQL'd entries with Glycosylation annotations)
 - [Mapped](KEGGglycoproteins) them to KEGG Genes: [9674 unmapped](KEGGunmapped)
-- Extracted the pathways with which the mapped KEGG genes were associated
+- Extracted 330 pathways with which the mapped KEGG genes were associated:
 
 |Category|Sub-category|Pathway name
 |---|----|---
@@ -446,10 +446,20 @@ K03429
 K12982
 - These KOs map to the following pathways:
 
-|Pathway ID | Name |
-|----|----|
-01100  |Metabolic pathways
-01110  |Biosynthesis of secondary metabolites
+|Category|Sub-category|Pathway name
+|---|----|---
+Metabolism | Carbohydrate metabolism | 00500  Starch and sucrose metabolism
+Metabolism | Glycan biosynthesis and metabolism | 00510  N-Glycan biosynthesis
+Metabolism | Glycan biosynthesis and metabolism | 00540  Lipopolysaccharide biosynthesis
+Metabolism | Glycan biosynthesis and metabolism | 00550  Peptidoglycan biosynthesis
+Metabolism | Lipid metabolism | 00561  Glycerolipid metabolism
+Metabolism | Global and overview maps | 01100  Metabolic pathways
+Metabolism | Global and overview maps | 01110  Biosynthesis of secondary metabolites
+Human Diseases | Drug resistance: Antimicrobial | 01501  beta-Lactam resistance
+Human Diseases | Drug resistance: Antimicrobial | 01503  Cationic antimicrobial peptide (CAMP) resistance
+Cellular Processes | Cellular community - prokaryotes | 02026  Biofilm formation - Escherichia coli
+Cellular Processes | Cellular community - prokaryotes | 05111  Biofilm formation - Vibrio cholerae
+
 
 ### PubChem integration Plan (Evan, Issaku, Kiyoko)
 - add WURCS 2.0 strings into PubChem
