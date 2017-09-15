@@ -2,7 +2,7 @@
 
 ## Members
 
-[Please add your name here:]
+[Please add your name here: ]
 * Rob
 * Michel
 
