@@ -56,7 +56,7 @@ SNFG Legend Generator prototype done! [click here](https://rings.glycoinfo.org/s
 * Among those, 78 GlycoEpitope entries were mapped to 248 IEDB entries (duplicates because same epitopes in different organisms)
 
 
-### KEGG Pathways and genes (Kiyoko, with help from Susumu Goto)
+### [KEGG Pathways and genes](#KEGGglycopathways) (Kiyoko, with help from Susumu Goto)
 
 - Extracted [33,134 glycoproteins](glycoproteinlist) from UniProt (SPARQL'd entries with Glycosylation annotations)
 - [Mapped](KEGGglycoproteins) them to KEGG Genes: [9674 unmapped](KEGGunmapped)
@@ -72,7 +72,7 @@ SNFG Legend Generator prototype done! [click here](https://rings.glycoinfo.org/s
 01212  |Fatty acid metabolism
 01230  |Biosynthesis of amino acids
 
-### Reactome pathways and genes (Kiyoko)
+### [Reactome pathways and genes](#reactome) (Kiyoko)
 - Using the same dataset of glycoproteins from UniProt, mapped to Reactome pathways: 
     - 7446 Genes
     - 1771 Pathways
