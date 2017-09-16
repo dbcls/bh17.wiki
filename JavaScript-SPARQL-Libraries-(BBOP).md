@@ -30,3 +30,7 @@ N/A
   - examples released in package
 - [X] Touch bases with Hirokazu Chiba (of SPANG) about SPARQL templates
   - Summary at: https://github.com/geneontology/go-graphstore/issues/9#issuecomment-329679387
+
+### Afterwards
+
+https://docs.google.com/document/d/1crF_fVt-9ZMnRSGTO9OLt6AmJ86F9zWjtjuxqU8cI7M/edit#heading=h.r95oew3je8m4
