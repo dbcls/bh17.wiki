@@ -130,7 +130,7 @@ Feel free to use this to meet people or ask anything to the organizers.
 
 #### Sat, Sep 16 - Writethon
 
-- 09:00 Write up a draft paper
+- 09:00 Write up a [draft paper](http://tinyurl.com/bh17draft)
 - 12:30 Bus to the Morioka station
 - 13:00 Lunch around the station
 - 13:50 Shinkansen super express (Hayabusa/Komachi #20)
