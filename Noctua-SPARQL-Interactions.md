@@ -39,3 +39,7 @@ This task has innumerable possible sub-tasks, but the core one that we’d like 
 ### TODO
 
 - [X] Talk to Sebastian and Kiyoko
+
+### Afterwards
+
+https://docs.google.com/document/d/1crF_fVt-9ZMnRSGTO9OLt6AmJ86F9zWjtjuxqU8cI7M/edit#heading=h.tqj2yk7k9t5z
