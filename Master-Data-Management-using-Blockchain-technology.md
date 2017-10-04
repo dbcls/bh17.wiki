@@ -1,7 +1,7 @@
 Master Data Management for Life Sciences using the Blockchain
 -------------------------------------------------------------
 - Erick Antezana
-- Rutger Vos
+- Rutger Vos, Naturalis Biodiversity Center, Leiden, the Netherlands. ORCiD: [0000-0001-9254-7318](http://orcid.org/0000-0001-9254-7318)
 
 ### Keywords
 master data, ontologies, semantic web, linked data, blockchain, FAIR, data governance, data stewardship, life sciences, ownership
