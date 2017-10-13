@@ -1,9 +1,9 @@
 ## Harnessing the Orthology Ontology for inferring new information
-Participants: Hirokazu Chiba, Tarcisio Mendes de Farias
+Hirokazu Chiba, Tarcisio Mendes de Farias
 
 Description: The shared genes among different species are evidence of evolution from a common ancestor. For example, we share approximately 90% of our genes with mice. These related genes are called orthologs. Currently, there are more than 50 Orthology databases available. In this context, end-users are typically interested in pairwise relationships (e.g. is orthologous to). However, today’s orthology information providers store all pairwise relationships, which grow quadratically with the number of genes or genomes. To address this problem, we propose a two-step approach. Firstly, we will extend and adapt the ORTH ontology to be compliant with Description Logics for the sake of decidability and availability of reasoning tools. Secondly, we capture the implicit information of pairwise relationships with an inference engine. This information is implicitly structured in Hierarchical Orthologous Groups. In doing so, the data to be stored and retrieved scales linearly. For example, we do not need to store pairwise orthologs between species because they can be inferred by applying a Horn-like rule (or by using some query rewriting approach). By doing so, we avoid the materialization of billions triples.  
 
-Goals:
+### Goals
 * Description Logic compliant orthology ontology to take advantage of automatic reasoning tools
 * Define a set of logical rules or stored queries for a query rewriting approach to avoid materialization 
 
