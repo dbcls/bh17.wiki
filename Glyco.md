@@ -4,6 +4,7 @@
  - Kiyoko F. Aoki-Kinoshita, Masaaki (Marcus) Shiota, Shinichi Higashimoto, Julien Mariethoz, Daisuke Shinmachi, Issaku Yamada, Evan Bolton
 
 ## GlyConnect RDFization (Julien, Daisuke, with help from Kiyoko, Issaku, Jerven and Nuria)
+- GitHub: [https://github.com/shinmachi/BH1709](https://github.com/shinmachi/BH1709)
 - Data model is defined, incl. templates
 - Linking to GlyTouCan, Uniprot, Uberon, DiseaseOntology, Pubmed, Cellosaurus
   - Discussed with Jerven express fuzzy glycosylation site by FALDO
