@@ -17,6 +17,8 @@ Feel free to use this to meet people or ask anything to the organizers.
 * [BH17 topics](http://tinyurl.com/bh17topics)
 * [BH17 wrap up](http://tinyurl.com/bh17final)
 * [BH17 award](http://tinyurl.com/bh17special)
+* [BH17 paper](https://tinyurl.com/bh17-writethon)
+* [BH17 comments](http://tinyurl.com/bh17comments)
 
 ## Projects
 
