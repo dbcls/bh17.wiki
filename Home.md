@@ -12,9 +12,13 @@ We've set up a slack team for the BioHackathon 2017. You will get an invitation 
 
 Feel free to use this to meet people or ask anything to the organizers.
 
-## Projects
+## Summary
 
 * [BH17 topics](http://tinyurl.com/bh17topics)
+* [BH17 wrap up](http://tinyurl.com/bh17final)
+* [BH17 award](http://tinyurl.com/bh17special)
+
+## Projects
 
 * [[Data  Integration of Geological Science and Genome Science ]]
 
